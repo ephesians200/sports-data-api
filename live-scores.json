@@ -2,17 +2,350 @@
   "success": true,
   "matches": [
     {
-      "homeTeam": "Liverpool",
-      "awayTeam": "Arsenal",
+      "homeTeam": "Beroe",
+      "awayTeam": "Chernomorets 1919 Burgas",
+      "homeScore": 0,
+      "awayScore": 1,
+      "status": "Live",
+      "league": "Second League",
+      "time": "34'"
+    },
+    {
+      "homeTeam": "Mbeya City",
+      "awayTeam": "Pamba Jiji",
+      "homeScore": 0,
+      "awayScore": 0,
+      "status": "Live",
+      "league": "Ligi kuu Bara",
+      "time": "34'"
+    },
+    {
+      "homeTeam": "Kelantan Red Warrior FC",
+      "awayTeam": "Negeri Sembilan",
+      "homeScore": 1,
+      "awayScore": 1,
+      "status": "Live",
+      "league": "Super League",
+      "time": "45'"
+    },
+    {
+      "homeTeam": "Highbury",
+      "awayTeam": "Venda FC",
+      "homeScore": 0,
+      "awayScore": 0,
+      "status": "Live",
+      "league": "1st Division",
+      "time": "21'"
+    },
+    {
+      "homeTeam": "Lerumo Lions",
+      "awayTeam": "Gomora United FC",
+      "homeScore": 0,
+      "awayScore": 0,
+      "status": "Live",
+      "league": "1st Division",
+      "time": "18'"
+    },
+    {
+      "homeTeam": "Casric Stars",
+      "awayTeam": "Orbit College",
+      "homeScore": 1,
+      "awayScore": 0,
+      "status": "Live",
+      "league": "1st Division",
+      "time": "20'"
+    },
+    {
+      "homeTeam": "Erbil",
+      "awayTeam": "Al Zawra'a",
+      "homeScore": 0,
+      "awayScore": 1,
+      "status": "Live",
+      "league": "Iraqi League",
+      "time": "33'"
+    },
+    {
+      "homeTeam": "Aluminium Arak",
+      "awayTeam": "Paykan",
+      "homeScore": 0,
+      "awayScore": 0,
+      "status": "Live",
+      "league": "Persian Gulf Pro League",
+      "time": "45'"
+    },
+    {
+      "homeTeam": "Al Shahaniya",
+      "awayTeam": "Al-Gharafa",
+      "homeScore": 1,
+      "awayScore": 1,
+      "status": "Live",
+      "league": "Stars League",
+      "time": "45'"
+    },
+    {
+      "homeTeam": "Mali U17",
+      "awayTeam": "Venezuela U17",
       "homeScore": 2,
+      "awayScore": 0,
+      "status": "Live",
+      "league": "World Cup - U17",
+      "time": "45'"
+    },
+    {
+      "homeTeam": "Kom",
+      "awayTeam": "Grbalj",
+      "homeScore": 1,
+      "awayScore": 1,
+      "status": "Live",
+      "league": "Second League",
+      "time": "90'"
+    },
+    {
+      "homeTeam": "Baladiyyat Al Mehalla",
+      "awayTeam": "Dayrout",
+      "homeScore": 0,
+      "awayScore": 0,
+      "status": "Live",
+      "league": "Second League",
+      "time": "49'"
+    },
+    {
+      "homeTeam": "Maleyet Kafr El Zayiat",
+      "awayTeam": "Itesalat",
+      "homeScore": 1,
+      "awayScore": 0,
+      "status": "Live",
+      "league": "Second League",
+      "time": "48'"
+    },
+    {
+      "homeTeam": "Proxy",
+      "awayTeam": "La Viena FC",
+      "homeScore": 1,
+      "awayScore": 0,
+      "status": "Live",
+      "league": "Second League",
+      "time": "52'"
+    },
+    {
+      "homeTeam": "Tersana",
+      "awayTeam": "El Entag EL Harby",
+      "homeScore": 1,
+      "awayScore": 0,
+      "status": "Live",
+      "league": "Second League",
+      "time": "53'"
+    },
+    {
+      "homeTeam": "Masar",
+      "awayTeam": "Mega Sport",
+      "homeScore": 0,
+      "awayScore": 0,
+      "status": "Live",
+      "league": "Second League",
+      "time": "47'"
+    },
+    {
+      "homeTeam": "Uskok Klis",
+      "awayTeam": "Križevci",
+      "homeScore": 3,
+      "awayScore": 1,
+      "status": "Live",
+      "league": "Second NL",
+      "time": "90'"
+    },
+    {
+      "homeTeam": "Rayong FC",
+      "awayTeam": "Sukhothai FC",
+      "homeScore": 5,
+      "awayScore": 1,
+      "status": "Live",
+      "league": "Thai League 1",
+      "time": "90'"
+    },
+    {
+      "homeTeam": "Nakhon Pathom",
+      "awayTeam": "Songkhla",
+      "homeScore": 0,
+      "awayScore": 1,
+      "status": "Live",
+      "league": "Thai League 2",
+      "time": "90'"
+    },
+    {
+      "homeTeam": "NEOM",
+      "awayTeam": "Al Kholood",
+      "homeScore": 0,
+      "awayScore": 1,
+      "status": "Live",
+      "league": "Pro League",
+      "time": "50'"
+    },
+    {
+      "homeTeam": "Dewa United",
+      "awayTeam": "Persepam Madura Utd",
+      "homeScore": 1,
+      "awayScore": 1,
+      "status": "Live",
+      "league": "Liga 1",
+      "time": "90'"
+    },
+    {
+      "homeTeam": "Bhayangkara FC",
+      "awayTeam": "Persija",
+      "homeScore": 0,
+      "awayScore": 0,
+      "status": "Live",
+      "league": "Liga 1",
+      "time": "90'"
+    },
+    {
+      "homeTeam": "Mebrat Hayl",
+      "awayTeam": "Welayta Dicha",
+      "homeScore": 0,
       "awayScore": 1,
       "status": "Live",
       "league": "Premier League",
-      "time": "Live"
+      "time": "61'"
     },
     {
-      "homeTeam": "Chelsea",
-      "awayTeam": "Man City",
+      "homeTeam": "Shabab Al Ghazieh",
+      "awayTeam": "Tadamon Sour",
+      "homeScore": 0,
+      "awayScore": 1,
+      "status": "Live",
+      "league": "Premier League",
+      "time": "74'"
+    },
+    {
+      "homeTeam": "Smail",
+      "awayTeam": "Sur",
+      "homeScore": 0,
+      "awayScore": 1,
+      "status": "Live",
+      "league": "Professional League",
+      "time": "49'"
+    },
+    {
+      "homeTeam": "Al Hamriyah",
+      "awayTeam": "Al Jazira Al Hamra",
+      "homeScore": 1,
+      "awayScore": 1,
+      "status": "Live",
+      "league": "Division 1",
+      "time": "50'"
+    },
+    {
+      "homeTeam": "Dibba Al Hisn",
+      "awayTeam": "Ittifaq",
+      "homeScore": 2,
+      "awayScore": 0,
+      "status": "Live",
+      "league": "Division 1",
+      "time": "48'"
+    },
+    {
+      "homeTeam": "Emirates Club",
+      "awayTeam": "Al Arabi",
+      "homeScore": 1,
+      "awayScore": 0,
+      "status": "Live",
+      "league": "Division 1",
+      "time": "48'"
+    },
+    {
+      "homeTeam": "Al Taliya",
+      "awayTeam": "Jaish",
+      "homeScore": 1,
+      "awayScore": 0,
+      "status": "Live",
+      "league": "Premier League",
+      "time": "89'"
+    },
+    {
+      "homeTeam": "Horriya",
+      "awayTeam": "Tishreen",
+      "homeScore": 3,
+      "awayScore": 1,
+      "status": "Live",
+      "league": "Premier League",
+      "time": "80'"
+    },
+    {
+      "homeTeam": "Nassaji Mazandaran",
+      "awayTeam": "Chadormalu SC",
+      "homeScore": 3,
+      "awayScore": 0,
+      "status": "Live",
+      "league": "Persian Gulf Pro League",
+      "time": "56'"
+    },
+    {
+      "homeTeam": "Hapoel Kfar Saba",
+      "awayTeam": "Hapoel Acre",
+      "homeScore": 0,
+      "awayScore": 0,
+      "status": "Live",
+      "league": "Liga Leumit",
+      "time": "HT"
+    },
+    {
+      "homeTeam": "Ironi Modi'in",
+      "awayTeam": "Hapoel Ra'anana",
+      "homeScore": 0,
+      "awayScore": 1,
+      "status": "Live",
+      "league": "Liga Leumit",
+      "time": "HT"
+    },
+    {
+      "homeTeam": "Kiryat Yam SC",
+      "awayTeam": "Hapoel Afula",
+      "homeScore": 0,
+      "awayScore": 0,
+      "status": "Live",
+      "league": "Liga Leumit",
+      "time": "HT"
+    },
+    {
+      "homeTeam": "Ashdod",
+      "awayTeam": "Maccabi Ahi Nazareth",
+      "homeScore": 0,
+      "awayScore": 0,
+      "status": "Live",
+      "league": "Liga Leumit",
+      "time": "HT"
+    },
+    {
+      "homeTeam": "Jezero",
+      "awayTeam": "Otrant-Olympic",
+      "homeScore": 0,
+      "awayScore": 1,
+      "status": "Live",
+      "league": "First League",
+      "time": "HT"
+    },
+    {
+      "homeTeam": "El Dakhleya",
+      "awayTeam": "Tanta SC",
+      "homeScore": 1,
+      "awayScore": 2,
+      "status": "Live",
+      "league": "Second League",
+      "time": "HT"
+    },
+    {
+      "homeTeam": "Al Khaleej Saihat",
+      "awayTeam": "Al-Ittihad FC",
+      "homeScore": 1,
+      "awayScore": 1,
+      "status": "Live",
+      "league": "Pro League",
+      "time": "HT"
+    },
+    {
+      "homeTeam": "Kitara",
+      "awayTeam": "BUL",
       "homeScore": 0,
       "awayScore": 1,
       "status": "Live",
@@ -20,65 +353,74 @@
       "time": "HT"
     },
     {
-      "homeTeam": "Barcelona",
-      "awayTeam": "Real Madrid",
-      "homeScore": 1,
-      "awayScore": 1,
-      "status": "Live",
-      "league": "La Liga",
-      "time": "Live"
-    },
-    {
-      "homeTeam": "Bayern Munich",
-      "awayTeam": "Borussia Dortmund",
-      "homeScore": 3,
-      "awayScore": 0,
-      "status": "FT",
-      "league": "Bundesliga",
-      "time": "90'"
-    },
-    {
-      "homeTeam": "PSG",
-      "awayTeam": "Marseille",
-      "homeScore": 2,
-      "awayScore": 2,
-      "status": "Live",
-      "league": "Ligue 1",
-      "time": "Live"
-    },
-    {
-      "homeTeam": "Juventus",
-      "awayTeam": "AC Milan",
-      "homeScore": 1,
-      "awayScore": 0,
-      "status": "Live",
-      "league": "Serie A",
-      "time": "Live"
-    },
-    {
-      "homeTeam": "Manchester United",
-      "awayTeam": "Tottenham",
+      "homeTeam": "Maroons",
+      "awayTeam": "Kigezi HomeBoyz",
       "homeScore": 0,
       "awayScore": 0,
-      "status": "Not Started",
+      "status": "Live",
       "league": "Premier League",
-      "time": "TBD"
+      "time": "HT"
     },
     {
-      "homeTeam": "Atletico Madrid",
-      "awayTeam": "Valencia",
-      "homeScore": 2,
+      "homeTeam": "Ajman",
+      "awayTeam": "Dubai United",
+      "homeScore": 1,
       "awayScore": 1,
-      "status": "FT",
-      "league": "La Liga",
-      "time": "90'"
+      "status": "Live",
+      "league": "Pro League",
+      "time": "HT"
+    },
+    {
+      "homeTeam": "Al Ain U23",
+      "awayTeam": "Al Jazira U23",
+      "homeScore": 1,
+      "awayScore": 2,
+      "status": "Live",
+      "league": "Pro League U23",
+      "time": "HT"
+    },
+    {
+      "homeTeam": "Al Wasl U23",
+      "awayTeam": "Al Wahda U23",
+      "homeScore": 1,
+      "awayScore": 1,
+      "status": "Live",
+      "league": "Pro League U23",
+      "time": "HT"
+    },
+    {
+      "homeTeam": "Mes Shahr-e Babak",
+      "awayTeam": "Gol Gohar",
+      "homeScore": 1,
+      "awayScore": 0,
+      "status": "Live",
+      "league": "Persian Gulf Pro League",
+      "time": "HT"
+    },
+    {
+      "homeTeam": "Persepolis FC",
+      "awayTeam": "Sepahan FC",
+      "homeScore": 1,
+      "awayScore": 0,
+      "status": "Live",
+      "league": "Persian Gulf Pro League",
+      "time": "HT"
+    },
+    {
+      "homeTeam": "Al Ramtha",
+      "awayTeam": "Shabab Al Ordon",
+      "homeScore": 0,
+      "awayScore": 0,
+      "status": "Live",
+      "league": "League",
+      "time": "HT"
     }
   ],
-  "lastUpdated": "2026-12-04T03:46:08.547Z",
+  "lastUpdated": "2026-12-04T13:50:34.781Z",
   "source": "api-football",
-  "totalMatches": 8,
-  "liveMatches": 5,
-  "finishedMatches": 2,
-  "upcomingMatches": 1,
-  "apiCalls": 1
+  "totalMatches": 46,
+  "liveMatches": 46,
+  "finishedMatches": 0,
+  "upcomingMatches": 0,
+  "apiCalls": 2
 }
