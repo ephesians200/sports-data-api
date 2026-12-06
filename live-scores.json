@@ -2,326 +2,461 @@
   "success": true,
   "matches": [
     {
-      "homeTeam": "Fortuna Sittard",
-      "awayTeam": "PEC Zwolle",
+      "homeTeam": "Auckland United",
+      "awayTeam": "Birkenhead United",
       "homeScore": 0,
       "awayScore": 0,
       "status": "Live",
-      "league": "Eredivisie",
-      "time": "43'"
+      "league": "National League - National",
+      "time": "29'"
     },
     {
-      "homeTeam": "Brentford",
-      "awayTeam": "Manchester City",
-      "homeScore": 0,
-      "awayScore": 0,
-      "status": "Live",
-      "league": "Premier League",
-      "time": "45'"
-    },
-    {
-      "homeTeam": "Tenerife",
-      "awayTeam": "Eldense",
-      "homeScore": 1,
+      "homeTeam": "Mount Pleasant Academy",
+      "awayTeam": "Portmore United",
+      "homeScore": 3,
       "awayScore": 1,
       "status": "Live",
-      "league": "Segunda División",
-      "time": "44'"
+      "league": "CONCACAF Caribbean Club Championship",
+      "time": "90'"
     },
     {
-      "homeTeam": "Barcelona",
-      "awayTeam": "Celta Vigo",
-      "homeScore": 0,
+      "homeTeam": "Inter",
+      "awayTeam": "Firpo",
+      "homeScore": 3,
       "awayScore": 0,
       "status": "Live",
-      "league": "La Liga",
-      "time": "41'"
+      "league": "Primera Division",
+      "time": "90'"
     },
     {
-      "homeTeam": "FC Cartagena",
-      "awayTeam": "Hércules",
-      "homeScore": 1,
-      "awayScore": 0,
-      "status": "Live",
-      "league": "Primera División RFEF - Group 2",
-      "time": "44'"
-    },
-    {
-      "homeTeam": "SC Braga",
-      "awayTeam": "Arouca",
-      "homeScore": 0,
-      "awayScore": 0,
-      "status": "Live",
-      "league": "Primeira Liga",
-      "time": "15'"
-    },
-    {
-      "homeTeam": "Paredes",
-      "awayTeam": "Pacos Ferreira",
-      "homeScore": 1,
-      "awayScore": 0,
-      "status": "Live",
-      "league": "Liga 3",
-      "time": "42'"
-    },
-    {
-      "homeTeam": "Italy W",
-      "awayTeam": "Finland W",
-      "homeScore": 0,
-      "awayScore": 0,
-      "status": "Live",
-      "league": "World Cup - Women - Qualification Europe",
-      "time": "31'"
-    },
-    {
-      "homeTeam": "France W",
-      "awayTeam": "Morocco W",
-      "homeScore": 1,
-      "awayScore": 0,
-      "status": "Live",
-      "league": "Friendlies Women",
-      "time": "34'"
-    },
-    {
-      "homeTeam": "Barrow",
-      "awayTeam": "Kidderminster Harriers",
-      "homeScore": 1,
-      "awayScore": 0,
-      "status": "Live",
-      "league": "FA Cup",
-      "time": "45'"
-    },
-    {
-      "homeTeam": "Talleres Remedios",
-      "awayTeam": "Deportivo Camioneros",
-      "homeScore": 0,
-      "awayScore": 0,
-      "status": "Live",
-      "league": "Primera B Metropolitana",
-      "time": "45'"
-    },
-    {
-      "homeTeam": "USA W",
-      "awayTeam": "Mexico W",
-      "homeScore": 1,
-      "awayScore": 1,
-      "status": "Live",
-      "league": "World Cup - Women - Qualification Concacaf",
-      "time": "45'"
-    },
-    {
-      "homeTeam": "AZ Alkmaar",
-      "awayTeam": "PSV Eindhoven",
-      "homeScore": 0,
-      "awayScore": 1,
-      "status": "Live",
-      "league": "Eredivisie",
-      "time": "76'"
-    },
-    {
-      "homeTeam": "GKS Katowice",
-      "awayTeam": "Legia Warszawa",
-      "homeScore": 0,
-      "awayScore": 1,
-      "status": "Live",
-      "league": "Ekstraklasa",
-      "time": "66'"
-    },
-    {
-      "homeTeam": "FC Zurich",
-      "awayTeam": "FC Lugano",
-      "homeScore": 1,
-      "awayScore": 0,
-      "status": "Live",
-      "league": "Super League",
-      "time": "57'"
-    },
-    {
-      "homeTeam": "Hannover 96",
-      "awayTeam": "Hertha BSC",
-      "homeScore": 0,
-      "awayScore": 2,
-      "status": "Live",
-      "league": "2. Bundesliga",
-      "time": "58'"
-    },
-    {
-      "homeTeam": "Albert Quévy-Mons",
-      "awayTeam": "RWDM",
-      "homeScore": 0,
-      "awayScore": 1,
-      "status": "Live",
-      "league": "First Amateur Division",
-      "time": "84'"
-    },
-    {
-      "homeTeam": "Tubize",
-      "awayTeam": "Standard Liège II",
-      "homeScore": 4,
-      "awayScore": 1,
-      "status": "Live",
-      "league": "First Amateur Division",
-      "time": "86'"
-    },
-    {
-      "homeTeam": "Hoogstraten",
-      "awayTeam": "Oud-Heverlee Leuven II",
+      "homeTeam": "Deportivo Cali",
+      "awayTeam": "America de Cali",
       "homeScore": 2,
-      "awayScore": 3,
-      "status": "Live",
-      "league": "First Amateur Division",
-      "time": "88'"
-    },
-    {
-      "homeTeam": "Mandel United",
-      "awayTeam": "Heist",
-      "homeScore": 4,
       "awayScore": 1,
       "status": "Live",
-      "league": "First Amateur Division",
-      "time": "85'"
-    },
-    {
-      "homeTeam": "Casa de Portugal",
-      "awayTeam": "Penya Encarnada",
-      "homeScore": 0,
-      "awayScore": 1,
-      "status": "Live",
-      "league": "1a Divisió",
+      "league": "Primera A",
       "time": "54'"
     },
     {
-      "homeTeam": "Maghreb Fès",
-      "awayTeam": "Al Hilal Omdurman",
+      "homeTeam": "New England Revolution",
+      "awayTeam": "Columbus Crew",
+      "homeScore": 1,
+      "awayScore": 1,
+      "status": "Live",
+      "league": "Major League Soccer",
+      "time": "55'"
+    },
+    {
+      "homeTeam": "Auckland City",
+      "awayTeam": "Ferrymead Bays",
+      "homeScore": 3,
+      "awayScore": 0,
+      "status": "Live",
+      "league": "National League - National",
+      "time": "HT"
+    },
+    {
+      "homeTeam": "Eastern Suburbs",
+      "awayTeam": "Auckland FC 2",
+      "homeScore": 1,
+      "awayScore": 0,
+      "status": "Live",
+      "league": "National League - National",
+      "time": "HT"
+    },
+    {
+      "homeTeam": "Wellington Olympic",
+      "awayTeam": "Napier City Rovers",
       "homeScore": 2,
-      "awayScore": 2,
+      "awayScore": 0,
       "status": "Live",
-      "league": "CAF Champions League",
-      "time": "81'"
+      "league": "National League - National",
+      "time": "HT"
     },
     {
-      "homeTeam": "Al Ahli Tripoli",
-      "awayTeam": "FAR Rabat",
+      "homeTeam": "CD Motagua",
+      "awayTeam": "Lobos Upnfm",
+      "homeScore": 1,
+      "awayScore": 0,
+      "status": "Live",
+      "league": "Liga Nacional",
+      "time": "HT"
+    },
+    {
+      "homeTeam": "Plaza Amador",
+      "awayTeam": "CD Arabe Unido",
+      "homeScore": 1,
+      "awayScore": 1,
+      "status": "Live",
+      "league": "Liga Panameña de Fútbol",
+      "time": "P"
+    },
+    {
+      "homeTeam": "Coronie Boys",
+      "awayTeam": "Notch",
+      "homeScore": 0,
+      "awayScore": 0,
+      "status": "Not Started",
+      "league": "Eerste Divisie",
+      "time": "24:00"
+    },
+    {
+      "homeTeam": "Bucaramanga",
+      "awayTeam": "Millonarios",
+      "homeScore": 1,
+      "awayScore": 0,
+      "status": "FT",
+      "league": "Primera A",
+      "time": "90'"
+    },
+    {
+      "homeTeam": "Managua",
+      "awayTeam": "UNAN Managua",
       "homeScore": 2,
       "awayScore": 0,
-      "status": "Live",
-      "league": "CAF Confederation Cup",
-      "time": "79'"
+      "status": "FT",
+      "league": "Primera Division",
+      "time": "90'"
     },
     {
-      "homeTeam": "CD IN San Juan FC",
-      "awayTeam": "Mineros Potosi",
-      "homeScore": 1,
+      "homeTeam": "Club Nacional",
+      "awayTeam": "Juventud",
+      "homeScore": 3,
       "awayScore": 0,
-      "status": "Live",
-      "league": "Nacional B",
-      "time": "78'"
+      "status": "FT",
+      "league": "Copa Uruguay",
+      "time": "90'"
     },
     {
-      "homeTeam": "Atenas",
-      "awayTeam": "Colón",
-      "homeScore": 1,
-      "awayScore": 1,
-      "status": "Live",
-      "league": "Segunda División",
-      "time": "49'"
-    },
-    {
-      "homeTeam": "Real Oruro",
-      "awayTeam": "Real Tomayapo",
-      "homeScore": 0,
-      "awayScore": 1,
-      "status": "Live",
-      "league": "Primera División",
-      "time": "56'"
-    },
-    {
-      "homeTeam": "Universitario de Vinto",
-      "awayTeam": "Oriente Petrolero",
+      "homeTeam": "Sporting",
+      "awayTeam": "RCA",
       "homeScore": 0,
       "awayScore": 0,
-      "status": "Live",
-      "league": "Primera División",
-      "time": "57'"
+      "status": "Not Started",
+      "league": "Division di Honor",
+      "time": "24:30"
     },
     {
-      "homeTeam": "Napoli",
-      "awayTeam": "Lecce",
-      "homeScore": 0,
-      "awayScore": 1,
-      "status": "Live",
-      "league": "Serie A",
-      "time": "HT"
-    },
-    {
-      "homeTeam": "Saint Etienne",
-      "awayTeam": "Nancy",
+      "homeTeam": "Miramar",
+      "awayTeam": "Wellington Phoenix II",
       "homeScore": 0,
       "awayScore": 0,
-      "status": "Live",
-      "league": "Ligue 2",
-      "time": "HT"
+      "status": "Not Started",
+      "league": "National League - National",
+      "time": "01:00"
     },
     {
-      "homeTeam": "Lens",
-      "awayTeam": "Le Havre",
-      "homeScore": 0,
-      "awayScore": 1,
-      "status": "Live",
-      "league": "Ligue 1",
-      "time": "HT"
-    },
-    {
-      "homeTeam": "Monaco",
-      "awayTeam": "Angers",
-      "homeScore": 1,
-      "awayScore": 1,
-      "status": "Live",
-      "league": "Ligue 1",
-      "time": "HT"
-    },
-    {
-      "homeTeam": "Paris FC",
-      "awayTeam": "Le Mans",
+      "homeTeam": "Wellington Phoenix",
+      "awayTeam": "Adelaide United",
       "homeScore": 0,
       "awayScore": 0,
-      "status": "Live",
-      "league": "Ligue 1",
-      "time": "HT"
+      "status": "Not Started",
+      "league": "A-League",
+      "time": "02:00"
     },
     {
-      "homeTeam": "Strasbourg",
-      "awayTeam": "Lorient",
+      "homeTeam": "FAS",
+      "awayTeam": "Isidro Metapán",
       "homeScore": 0,
       "awayScore": 0,
-      "status": "Live",
-      "league": "Ligue 1",
-      "time": "HT"
+      "status": "Not Started",
+      "league": "Primera Division",
+      "time": "02:00"
     },
     {
-      "homeTeam": "Beerschot VA",
-      "awayTeam": "Genk",
-      "homeScore": 0,
-      "awayScore": 4,
-      "status": "Live",
-      "league": "Cup",
-      "time": "HT"
-    },
-    {
-      "homeTeam": "RAAL La Louvière",
-      "awayTeam": "Standard Liege",
+      "homeTeam": "Cruz Azul",
+      "awayTeam": "Toluca",
       "homeScore": 0,
       "awayScore": 0,
-      "status": "Live",
-      "league": "Cup",
-      "time": "HT"
+      "status": "Not Started",
+      "league": "Liga MX",
+      "time": "03:00"
+    },
+    {
+      "homeTeam": "Parceiro Nagano",
+      "awayTeam": "Kanazawa",
+      "homeScore": 0,
+      "awayScore": 0,
+      "status": "Not Started",
+      "league": "J3 League",
+      "time": "04:00"
+    },
+    {
+      "homeTeam": "Montedio Yamagata",
+      "awayTeam": "Iwaki",
+      "homeScore": 0,
+      "awayScore": 0,
+      "status": "Not Started",
+      "league": "J2 League",
+      "time": "04:00"
+    },
+    {
+      "homeTeam": "Ehime FC",
+      "awayTeam": "FC Ryukyu",
+      "homeScore": 0,
+      "awayScore": 0,
+      "status": "Not Started",
+      "league": "J3 League",
+      "time": "05:00"
+    },
+    {
+      "homeTeam": "Gainare Tottori",
+      "awayTeam": "Kagoshima United",
+      "homeScore": 0,
+      "awayScore": 0,
+      "status": "Not Started",
+      "league": "J3 League",
+      "time": "05:00"
+    },
+    {
+      "homeTeam": "Kamatamare Sanuki",
+      "awayTeam": "Fukushima United",
+      "homeScore": 0,
+      "awayScore": 0,
+      "status": "Not Started",
+      "league": "J3 League",
+      "time": "05:00"
+    },
+    {
+      "homeTeam": "Nara Club",
+      "awayTeam": "Osaka",
+      "homeScore": 0,
+      "awayScore": 0,
+      "status": "Not Started",
+      "league": "J3 League",
+      "time": "05:00"
+    },
+    {
+      "homeTeam": "Renofa Yamaguchi",
+      "awayTeam": "Roasso Kumamoto",
+      "homeScore": 0,
+      "awayScore": 0,
+      "status": "Not Started",
+      "league": "J3 League",
+      "time": "05:00"
+    },
+    {
+      "homeTeam": "Sanfrecce Hiroshima",
+      "awayTeam": "Vissel Kobe",
+      "homeScore": 0,
+      "awayScore": 0,
+      "status": "Not Started",
+      "league": "J1 League",
+      "time": "05:00"
+    },
+    {
+      "homeTeam": "Kataller Toyama",
+      "awayTeam": "Omiya Ardija",
+      "homeScore": 0,
+      "awayScore": 0,
+      "status": "Not Started",
+      "league": "J2 League",
+      "time": "05:00"
+    },
+    {
+      "homeTeam": "Vegalta Sendai",
+      "awayTeam": "Shonan Bellmare",
+      "homeScore": 0,
+      "awayScore": 0,
+      "status": "Not Started",
+      "league": "J2 League",
+      "time": "05:00"
+    },
+    {
+      "homeTeam": "Daejeon Citizen",
+      "awayTeam": "Ulsan Hyundai FC",
+      "homeScore": 0,
+      "awayScore": 0,
+      "status": "Not Started",
+      "league": "K League 1",
+      "time": "05:00"
+    },
+    {
+      "homeTeam": "Gangwon FC",
+      "awayTeam": "FC Seoul",
+      "homeScore": 0,
+      "awayScore": 0,
+      "status": "Not Started",
+      "league": "K League 1",
+      "time": "05:00"
+    },
+    {
+      "homeTeam": "Jeonbuk Motors",
+      "awayTeam": "Incheon United",
+      "homeScore": 0,
+      "awayScore": 0,
+      "status": "Not Started",
+      "league": "K League 1",
+      "time": "05:00"
+    },
+    {
+      "homeTeam": "Gamba Osaka",
+      "awayTeam": "Yokohama F. Marinos",
+      "homeScore": 0,
+      "awayScore": 0,
+      "status": "Not Started",
+      "league": "J1 League",
+      "time": "06:00"
+    },
+    {
+      "homeTeam": "Sydney",
+      "awayTeam": "Melbourne Victory",
+      "homeScore": 0,
+      "awayScore": 0,
+      "status": "Not Started",
+      "league": "A-League",
+      "time": "06:00"
+    },
+    {
+      "homeTeam": "Imabari",
+      "awayTeam": "Oita Trinita",
+      "homeScore": 0,
+      "awayScore": 0,
+      "status": "Not Started",
+      "league": "J2 League",
+      "time": "06:00"
+    },
+    {
+      "homeTeam": "Kashiwa Reysol",
+      "awayTeam": "Avispa Fukuoka",
+      "homeScore": 0,
+      "awayScore": 0,
+      "status": "Not Started",
+      "league": "J1 League",
+      "time": "07:00"
+    },
+    {
+      "homeTeam": "Machida Zelvia",
+      "awayTeam": "Fagiano Okayama",
+      "homeScore": 0,
+      "awayScore": 0,
+      "status": "Not Started",
+      "league": "J1 League",
+      "time": "07:00"
+    },
+    {
+      "homeTeam": "Hang Yuen",
+      "awayTeam": "Tatung",
+      "homeScore": 0,
+      "awayScore": 0,
+      "status": "Not Started",
+      "league": "Taiwan Football Premier League",
+      "time": "07:00"
+    },
+    {
+      "homeTeam": "Hong Kong FC",
+      "awayTeam": "BC Rangers",
+      "homeScore": 0,
+      "awayScore": 0,
+      "status": "Not Started",
+      "league": "League Cup",
+      "time": "07:00"
+    },
+    {
+      "homeTeam": "Taipower",
+      "awayTeam": "Taichung Rock FC",
+      "homeScore": 0,
+      "awayScore": 0,
+      "status": "Not Started",
+      "league": "Taiwan Football Premier League",
+      "time": "07:30"
+    },
+    {
+      "homeTeam": "Marumo Gallants U23",
+      "awayTeam": "Chippa United U23",
+      "homeScore": 0,
+      "awayScore": 0,
+      "status": "Not Started",
+      "league": "Diski Challenge",
+      "time": "08:00"
+    },
+    {
+      "homeTeam": "Richards Bay U23",
+      "awayTeam": "Siwelele U23",
+      "homeScore": 0,
+      "awayScore": 0,
+      "status": "Not Started",
+      "league": "Diski Challenge",
+      "time": "08:00"
+    },
+    {
+      "homeTeam": "Sekhukhune United U23",
+      "awayTeam": "TS Galaxy U23",
+      "homeScore": 0,
+      "awayScore": 0,
+      "status": "Not Started",
+      "league": "Diski Challenge",
+      "time": "08:00"
+    },
+    {
+      "homeTeam": "Master 7",
+      "awayTeam": "Luangprabang FC",
+      "homeScore": 0,
+      "awayScore": 0,
+      "status": "Not Started",
+      "league": "Lao League",
+      "time": "08:00"
+    },
+    {
+      "homeTeam": "Champasak United",
+      "awayTeam": "Lao Toyota",
+      "homeScore": 0,
+      "awayScore": 0,
+      "status": "Not Started",
+      "league": "Lao League",
+      "time": "08:00"
+    },
+    {
+      "homeTeam": "Lao Army",
+      "awayTeam": "Oudomxay Entremets",
+      "homeScore": 0,
+      "awayScore": 0,
+      "status": "Not Started",
+      "league": "Lao League",
+      "time": "08:00"
+    },
+    {
+      "homeTeam": "Persebaya Surabaya",
+      "awayTeam": "Persib Bandung",
+      "homeScore": 0,
+      "awayScore": 0,
+      "status": "Not Started",
+      "league": "Liga 1",
+      "time": "08:30"
+    },
+    {
+      "homeTeam": "PSBS Biak Numfor",
+      "awayTeam": "Dejan",
+      "homeScore": 0,
+      "awayScore": 0,
+      "status": "Not Started",
+      "league": "Liga 2",
+      "time": "08:30"
+    },
+    {
+      "homeTeam": "Deltras",
+      "awayTeam": "Persipura Jayapura",
+      "homeScore": 0,
+      "awayScore": 0,
+      "status": "Not Started",
+      "league": "Liga 2",
+      "time": "08:30"
+    },
+    {
+      "homeTeam": "PSMS Medan",
+      "awayTeam": "Bekasi City",
+      "homeScore": 0,
+      "awayScore": 0,
+      "status": "Not Started",
+      "league": "Liga 2",
+      "time": "08:30"
     }
   ],
-  "lastUpdated": "2026-12-05T20:45:26.378Z",
+  "lastUpdated": "2026-12-06T01:59:05.926Z",
   "source": "api-football",
-  "totalMatches": 35,
-  "liveMatches": 35,
-  "finishedMatches": 0,
-  "upcomingMatches": 0,
+  "totalMatches": 50,
+  "liveMatches": 10,
+  "finishedMatches": 3,
+  "upcomingMatches": 37,
   "apiCalls": 2
 }
