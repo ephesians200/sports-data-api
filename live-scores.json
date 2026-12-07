@@ -2,157 +2,94 @@
   "success": true,
   "matches": [
     {
-      "homeTeam": "LD Alajuelense",
-      "awayTeam": "CS Cartagines",
-      "homeScore": 0,
-      "awayScore": 1,
-      "status": "Live",
-      "league": "CONCACAF Central American Cup",
-      "time": "42'"
-    },
-    {
-      "homeTeam": "Tristan Suarez",
-      "awayTeam": "Colon Santa Fe",
-      "homeScore": 1,
-      "awayScore": 0,
-      "status": "Live",
-      "league": "Primera Nacional",
-      "time": "45'"
-    },
-    {
-      "homeTeam": "Diriangén",
-      "awayTeam": "Real Estelí",
-      "homeScore": 0,
-      "awayScore": 0,
-      "status": "Live",
-      "league": "Primera Division",
-      "time": "45'"
-    },
-    {
-      "homeTeam": "Antofagasta",
-      "awayTeam": "San Marcos de Arica",
-      "homeScore": 0,
-      "awayScore": 0,
-      "status": "Live",
-      "league": "Primera B",
-      "time": "57'"
-    },
-    {
-      "homeTeam": "San Luis",
-      "awayTeam": "Recoleta",
-      "homeScore": 1,
-      "awayScore": 1,
-      "status": "Live",
-      "league": "Primera B",
-      "time": "58'"
-    },
-    {
-      "homeTeam": "Real Espana",
-      "awayTeam": "Estrella Roja",
-      "homeScore": 2,
-      "awayScore": 1,
-      "status": "Live",
-      "league": "Liga Nacional",
-      "time": "74'"
-    },
-    {
-      "homeTeam": "Olimpo Bahia Blanca",
-      "awayTeam": "Cipolletti",
-      "homeScore": 0,
-      "awayScore": 1,
-      "status": "Live",
-      "league": "Torneo Federal A",
-      "time": "52'"
-    },
-    {
-      "homeTeam": "Independiente Medellin",
-      "awayTeam": "Atletico Nacional",
-      "homeScore": 1,
-      "awayScore": 0,
-      "status": "Live",
-      "league": "Primera A",
-      "time": "56'"
-    },
-    {
-      "homeTeam": "Vancouver Whitecaps",
-      "awayTeam": "San Jose Earthquakes",
-      "homeScore": 1,
-      "awayScore": 2,
-      "status": "Live",
-      "league": "Major League Soccer",
-      "time": "48'"
-    },
-    {
-      "homeTeam": "Once Caldas",
-      "awayTeam": "Santa Fe",
-      "homeScore": 0,
-      "awayScore": 1,
-      "status": "Live",
-      "league": "Primera A",
-      "time": "HT"
-    },
-    {
-      "homeTeam": "Caiquetio",
-      "awayTeam": "River Plate",
-      "homeScore": 0,
-      "awayScore": 0,
-      "status": "Not Started",
-      "league": "Division di Honor",
-      "time": "24:00"
-    },
-    {
-      "homeTeam": "Rosario Central",
-      "awayTeam": "Boca Juniors",
-      "homeScore": 0,
-      "awayScore": 0,
-      "status": "Not Started",
-      "league": "Liga Profesional Argentina",
-      "time": "01:00"
-    },
-    {
-      "homeTeam": "Guadalajara Chivas",
-      "awayTeam": "Monterrey",
-      "homeScore": 0,
-      "awayScore": 0,
-      "status": "Not Started",
-      "league": "Liga MX",
-      "time": "02:07"
-    },
-    {
-      "homeTeam": "Persiku Kudus",
-      "awayTeam": "Sumsel United",
-      "homeScore": 0,
-      "awayScore": 0,
-      "status": "Not Started",
-      "league": "Liga 2",
-      "time": "08:30"
-    },
-    {
-      "homeTeam": "RANS Nusantara",
-      "awayTeam": "Barito Putera",
-      "homeScore": 0,
-      "awayScore": 0,
-      "status": "Not Started",
-      "league": "Liga 2",
-      "time": "08:30"
-    },
-    {
       "homeTeam": "Dagon",
       "awayTeam": "GFA",
       "homeScore": 0,
       "awayScore": 0,
-      "status": "Not Started",
+      "status": "Live",
       "league": "National League",
-      "time": "09:00"
+      "time": "16'"
     },
     {
       "homeTeam": "Yangon Royals",
       "awayTeam": "I.S.P.E",
       "homeScore": 0,
       "awayScore": 0,
-      "status": "Not Started",
+      "status": "Live",
       "league": "National League",
-      "time": "09:00"
+      "time": "16'"
+    },
+    {
+      "homeTeam": "Persiku Kudus",
+      "awayTeam": "Sumsel United",
+      "homeScore": 0,
+      "awayScore": 0,
+      "status": "Live",
+      "league": "Liga 2",
+      "time": "45'"
+    },
+    {
+      "homeTeam": "RANS Nusantara",
+      "awayTeam": "Barito Putera",
+      "homeScore": 2,
+      "awayScore": 0,
+      "status": "Live",
+      "league": "Liga 2",
+      "time": "45'"
+    },
+    {
+      "homeTeam": "Caiquetio",
+      "awayTeam": "River Plate",
+      "homeScore": 1,
+      "awayScore": 1,
+      "status": "FT",
+      "league": "Division di Honor",
+      "time": "90'"
+    },
+    {
+      "homeTeam": "LD Alajuelense",
+      "awayTeam": "CS Cartagines",
+      "homeScore": 3,
+      "awayScore": 1,
+      "status": "FT",
+      "league": "CONCACAF Central American Cup",
+      "time": "90'"
+    },
+    {
+      "homeTeam": "Tristan Suarez",
+      "awayTeam": "Colon Santa Fe",
+      "homeScore": 1,
+      "awayScore": 1,
+      "status": "FT",
+      "league": "Primera Nacional",
+      "time": "90'"
+    },
+    {
+      "homeTeam": "Diriangén",
+      "awayTeam": "Real Estelí",
+      "homeScore": 1,
+      "awayScore": 0,
+      "status": "FT",
+      "league": "Primera Division",
+      "time": "90'"
+    },
+    {
+      "homeTeam": "Rosario Central",
+      "awayTeam": "Boca Juniors",
+      "homeScore": 2,
+      "awayScore": 0,
+      "status": "FT",
+      "league": "Liga Profesional Argentina",
+      "time": "90'"
+    },
+    {
+      "homeTeam": "Guadalajara Chivas",
+      "awayTeam": "Monterrey",
+      "homeScore": 1,
+      "awayScore": 1,
+      "status": "FT",
+      "league": "Liga MX",
+      "time": "90'"
     },
     {
       "homeTeam": "Karaköprü Belediyespor",
@@ -161,6 +98,15 @@
       "awayScore": 0,
       "status": "Not Started",
       "league": "3. Lig - Group 3",
+      "time": "10:00"
+    },
+    {
+      "homeTeam": "Paynesville",
+      "awayTeam": "Golden Dream",
+      "homeScore": 0,
+      "awayScore": 0,
+      "status": "Not Started",
+      "league": "LFA First Division",
       "time": "10:00"
     },
     {
@@ -225,6 +171,15 @@
       "status": "Not Started",
       "league": "V.League 1",
       "time": "11:00"
+    },
+    {
+      "homeTeam": "Fard Alborz",
+      "awayTeam": "Novin Ahvaz",
+      "homeScore": 0,
+      "awayScore": 0,
+      "status": "Not Started",
+      "league": "Azadegan League",
+      "time": "11:30"
     },
     {
       "homeTeam": "Tikveš",
@@ -326,6 +281,51 @@
       "time": "12:30"
     },
     {
+      "homeTeam": "BEA Mountain",
+      "awayTeam": "Downtown",
+      "homeScore": 0,
+      "awayScore": 0,
+      "status": "Not Started",
+      "league": "LFA First Division",
+      "time": "12:30"
+    },
+    {
+      "homeTeam": "Discoveries",
+      "awayTeam": "Heaven Eleven",
+      "homeScore": 0,
+      "awayScore": 0,
+      "status": "Not Started",
+      "league": "LFA First Division",
+      "time": "12:30"
+    },
+    {
+      "homeTeam": "LISCR",
+      "awayTeam": "Borough",
+      "homeScore": 0,
+      "awayScore": 0,
+      "status": "Not Started",
+      "league": "LFA First Division",
+      "time": "12:30"
+    },
+    {
+      "homeTeam": "Watanga",
+      "awayTeam": "Shaita",
+      "homeScore": 0,
+      "awayScore": 0,
+      "status": "Not Started",
+      "league": "LFA First Division",
+      "time": "12:30"
+    },
+    {
+      "homeTeam": "Kitara",
+      "awayTeam": "Mbarara City",
+      "homeScore": 0,
+      "awayScore": 0,
+      "status": "Not Started",
+      "league": "Premier League",
+      "time": "13:00"
+    },
+    {
       "homeTeam": "Nestos Chrisoupolis",
       "awayTeam": "Apollon Pontou",
       "homeScore": 0,
@@ -359,15 +359,6 @@
       "awayScore": 0,
       "status": "Not Started",
       "league": "I-League",
-      "time": "13:00"
-    },
-    {
-      "homeTeam": "Al Hilal Port Sudan",
-      "awayTeam": "Al Merrikh El Girba",
-      "homeScore": 0,
-      "awayScore": 0,
-      "status": "Not Started",
-      "league": "Sudani Premier League",
       "time": "13:00"
     },
     {
@@ -450,13 +441,22 @@
       "status": "Not Started",
       "league": "World Cup - U17",
       "time": "13:00"
+    },
+    {
+      "homeTeam": "Abha",
+      "awayTeam": "Al Kholood",
+      "homeScore": 0,
+      "awayScore": 0,
+      "status": "Not Started",
+      "league": "Pro League",
+      "time": "13:40"
     }
   ],
-  "lastUpdated": "2026-12-07T00:48:49.068Z",
+  "lastUpdated": "2026-12-07T09:16:21.022Z",
   "source": "api-football",
   "totalMatches": 50,
-  "liveMatches": 10,
-  "finishedMatches": 0,
+  "liveMatches": 4,
+  "finishedMatches": 6,
   "upcomingMatches": 40,
   "apiCalls": 2
 }
