@@ -2,461 +2,461 @@
   "success": true,
   "matches": [
     {
-      "homeTeam": "Pesinga Ngawi",
-      "awayTeam": "Persegres Gresik United",
+      "homeTeam": "Birmingham",
+      "awayTeam": "Watford",
+      "homeScore": 1,
+      "awayScore": 0,
+      "status": "Live",
+      "league": "Championship",
+      "time": "40'"
+    },
+    {
+      "homeTeam": "West Ham",
+      "awayTeam": "Middlesbrough",
       "homeScore": 0,
       "awayScore": 0,
       "status": "Live",
-      "league": "Liga Nusantara",
-      "time": "23'"
+      "league": "Championship",
+      "time": "40'"
     },
     {
-      "homeTeam": "La Fama",
-      "awayTeam": "Britannia",
+      "homeTeam": "AEK Athens FC",
+      "awayTeam": "Galatasaray",
+      "homeScore": 1,
+      "awayScore": 0,
+      "status": "Live",
+      "league": "UEFA Champions League",
+      "time": "40'"
+    },
+    {
+      "homeTeam": "AS Roma",
+      "awayTeam": "Sporting CP",
+      "homeScore": 0,
+      "awayScore": 0,
+      "status": "Live",
+      "league": "UEFA Champions League",
+      "time": "39'"
+    },
+    {
+      "homeTeam": "Aston Villa",
+      "awayTeam": "Paris Saint Germain",
+      "homeScore": 1,
+      "awayScore": 0,
+      "status": "Live",
+      "league": "UEFA Champions League",
+      "time": "40'"
+    },
+    {
+      "homeTeam": "Barcelona",
+      "awayTeam": "Manchester City",
+      "homeScore": 1,
+      "awayScore": 0,
+      "status": "Live",
+      "league": "UEFA Champions League",
+      "time": "40'"
+    },
+    {
+      "homeTeam": "Bayern München",
+      "awayTeam": "Slavia Praha",
+      "homeScore": 1,
+      "awayScore": 2,
+      "status": "Live",
+      "league": "UEFA Champions League",
+      "time": "41'"
+    },
+    {
+      "homeTeam": "Manchester United",
+      "awayTeam": "RB Leipzig",
+      "homeScore": 1,
+      "awayScore": 0,
+      "status": "Live",
+      "league": "UEFA Champions League",
+      "time": "39'"
+    },
+    {
+      "homeTeam": "Napoli",
+      "awayTeam": "Club Brugge KV",
+      "homeScore": 1,
+      "awayScore": 1,
+      "status": "Live",
+      "league": "UEFA Champions League",
+      "time": "40'"
+    },
+    {
+      "homeTeam": "Boreham Wood",
+      "awayTeam": "Sutton Utd",
+      "homeScore": 2,
+      "awayScore": 2,
+      "status": "Live",
+      "league": "National League",
+      "time": "81'"
+    },
+    {
+      "homeTeam": "Everton U21",
+      "awayTeam": "Nordsjælland U21",
+      "homeScore": 2,
+      "awayScore": 2,
+      "status": "Live",
+      "league": "Premier League International Cup",
+      "time": "82'"
+    },
+    {
+      "homeTeam": "Fulham U21",
+      "awayTeam": "Brondby U21",
+      "homeScore": 2,
+      "awayScore": 3,
+      "status": "Live",
+      "league": "Premier League International Cup",
+      "time": "83'"
+    },
+    {
+      "homeTeam": "Southampton U21",
+      "awayTeam": "Valencia U21",
+      "homeScore": 3,
+      "awayScore": 3,
+      "status": "Live",
+      "league": "Premier League International Cup",
+      "time": "83'"
+    },
+    {
+      "homeTeam": "Fleetwood Town U21",
+      "awayTeam": "Wolves U21",
+      "homeScore": 2,
+      "awayScore": 2,
+      "status": "Live",
+      "league": "Premier League Cup",
+      "time": "83'"
+    },
+    {
+      "homeTeam": "Bolton Wanderers Res.",
+      "awayTeam": "Blackburn Rovers U21",
+      "homeScore": 3,
+      "awayScore": 4,
+      "status": "Live",
+      "league": "Premier League Cup",
+      "time": "82'"
+    },
+    {
+      "homeTeam": "Accrington ST",
+      "awayTeam": "Tranmere",
+      "homeScore": 0,
+      "awayScore": 3,
+      "status": "Live",
+      "league": "EFL Trophy",
+      "time": "79'"
+    },
+    {
+      "homeTeam": "Bradford",
+      "awayTeam": "Nottingham Forest U21",
+      "homeScore": 3,
+      "awayScore": 1,
+      "status": "Live",
+      "league": "EFL Trophy",
+      "time": "54'"
+    },
+    {
+      "homeTeam": "Cambridge United",
+      "awayTeam": "Exeter City",
+      "homeScore": 0,
+      "awayScore": 0,
+      "status": "Live",
+      "league": "EFL Trophy",
+      "time": "83'"
+    },
+    {
+      "homeTeam": "Chesterfield",
+      "awayTeam": "Oldham",
+      "homeScore": 0,
+      "awayScore": 1,
+      "status": "Live",
+      "league": "EFL Trophy",
+      "time": "83'"
+    },
+    {
+      "homeTeam": "Huddersfield",
+      "awayTeam": "Newcastle United U21",
+      "homeScore": 3,
+      "awayScore": 0,
+      "status": "Live",
+      "league": "EFL Trophy",
+      "time": "82'"
+    },
+    {
+      "homeTeam": "Milton Keynes Dons",
+      "awayTeam": "Chelsea U21",
+      "homeScore": 4,
+      "awayScore": 1,
+      "status": "Live",
+      "league": "EFL Trophy",
+      "time": "81'"
+    },
+    {
+      "homeTeam": "Oxford United",
+      "awayTeam": "Brentford U21",
+      "homeScore": 5,
+      "awayScore": 1,
+      "status": "Live",
+      "league": "EFL Trophy",
+      "time": "83'"
+    },
+    {
+      "homeTeam": "Stevenage",
+      "awayTeam": "Gillingham",
+      "homeScore": 3,
+      "awayScore": 2,
+      "status": "Live",
+      "league": "EFL Trophy",
+      "time": "84'"
+    },
+    {
+      "homeTeam": "Stockport County",
+      "awayTeam": "Port Vale",
+      "homeScore": 0,
+      "awayScore": 1,
+      "status": "Live",
+      "league": "EFL Trophy",
+      "time": "83'"
+    },
+    {
+      "homeTeam": "Wigan",
+      "awayTeam": "Doncaster",
       "homeScore": 0,
       "awayScore": 2,
-      "status": "FT",
-      "league": "Division di Honor",
-      "time": "90'"
+      "status": "Live",
+      "league": "EFL Trophy",
+      "time": "83'"
     },
     {
-      "homeTeam": "Racing United",
-      "awayTeam": "Cavalier",
+      "homeTeam": "Larne",
+      "awayTeam": "Dungannon Swifts",
       "homeScore": 0,
       "awayScore": 0,
-      "status": "FT",
-      "league": "Premier League",
-      "time": "90'"
+      "status": "Live",
+      "league": "Premiership",
+      "time": "HT"
     },
     {
-      "homeTeam": "PSM Makassar",
-      "awayTeam": "Persik Kediri",
+      "homeTeam": "Blackburn",
+      "awayTeam": "Norwich",
       "homeScore": 0,
-      "awayScore": 0,
-      "status": "Not Started",
-      "league": "Liga 1",
-      "time": "08:30"
+      "awayScore": 1,
+      "status": "Live",
+      "league": "Championship",
+      "time": "HT"
     },
     {
-      "homeTeam": "Persiba Balikpapan",
-      "awayTeam": "Persis Solo",
-      "homeScore": 0,
+      "homeTeam": "Millwall",
+      "awayTeam": "Sheffield Utd",
+      "homeScore": 1,
       "awayScore": 0,
-      "status": "Not Started",
-      "league": "Liga 2",
-      "time": "08:30"
+      "status": "Live",
+      "league": "Championship",
+      "time": "HT"
     },
     {
-      "homeTeam": "Brothers Union",
-      "awayTeam": "Abahani",
+      "homeTeam": "QPR",
+      "awayTeam": "Wolves",
       "homeScore": 0,
       "awayScore": 0,
-      "status": "Not Started",
-      "league": "Federation Cup",
-      "time": "08:30"
+      "status": "Live",
+      "league": "Championship",
+      "time": "HT"
     },
     {
-      "homeTeam": "Fakirerpool",
-      "awayTeam": "Rahmatgonj MFS",
+      "homeTeam": "Swansea",
+      "awayTeam": "Bolton",
       "homeScore": 0,
-      "awayScore": 0,
-      "status": "Not Started",
-      "league": "Federation Cup",
-      "time": "08:30"
+      "awayScore": 1,
+      "status": "Live",
+      "league": "Championship",
+      "time": "HT"
     },
     {
-      "homeTeam": "Chattogram",
-      "awayTeam": "Fortis",
-      "homeScore": 0,
+      "homeTeam": "West Brom",
+      "awayTeam": "Cardiff",
+      "homeScore": 1,
       "awayScore": 0,
-      "status": "Not Started",
-      "league": "Federation Cup",
-      "time": "08:30"
+      "status": "Live",
+      "league": "Championship",
+      "time": "HT"
     },
     {
-      "homeTeam": "Batavia",
-      "awayTeam": "Persekat",
+      "homeTeam": "Wrexham",
+      "awayTeam": "Charlton",
       "homeScore": 0,
       "awayScore": 0,
-      "status": "Not Started",
-      "league": "Liga Nusantara",
-      "time": "08:30"
+      "status": "Live",
+      "league": "Championship",
+      "time": "HT"
     },
     {
-      "homeTeam": "Nusantara United",
-      "awayTeam": "Persikota Tangerang",
-      "homeScore": 0,
+      "homeTeam": "Aldershot Town",
+      "awayTeam": "Altrincham",
+      "homeScore": 1,
       "awayScore": 0,
-      "status": "Not Started",
-      "league": "Liga Nusantara",
-      "time": "08:30"
+      "status": "Live",
+      "league": "National League",
+      "time": "HT"
     },
     {
-      "homeTeam": "Persiba Bantul",
-      "awayTeam": "Putra Sang Fajar",
-      "homeScore": 0,
+      "homeTeam": "Eastleigh",
+      "awayTeam": "AFC Hornchurch",
+      "homeScore": 1,
       "awayScore": 0,
-      "status": "Not Started",
-      "league": "Liga Nusantara",
-      "time": "08:30"
+      "status": "Live",
+      "league": "National League",
+      "time": "HT"
     },
     {
-      "homeTeam": "Persibo",
-      "awayTeam": "Persika Karanganyar",
-      "homeScore": 0,
+      "homeTeam": "Harrogate Town",
+      "awayTeam": "Woking",
+      "homeScore": 1,
       "awayScore": 0,
-      "status": "Not Started",
-      "league": "Liga Nusantara",
-      "time": "08:30"
+      "status": "Live",
+      "league": "National League",
+      "time": "HT"
     },
     {
-      "homeTeam": "Persipa Pati",
-      "awayTeam": "Persibangga Purbalingga",
+      "homeTeam": "Hartlepool",
+      "awayTeam": "Forest Green",
       "homeScore": 0,
-      "awayScore": 0,
-      "status": "Not Started",
-      "league": "Liga Nusantara",
-      "time": "08:30"
+      "awayScore": 1,
+      "status": "Live",
+      "league": "National League",
+      "time": "HT"
     },
     {
-      "homeTeam": "Banants II",
-      "awayTeam": "Olympia Yerevan",
-      "homeScore": 0,
+      "homeTeam": "Kidderminster Harriers",
+      "awayTeam": "Carlisle",
+      "homeScore": 1,
       "awayScore": 0,
-      "status": "Not Started",
-      "league": "First League",
-      "time": "10:00"
+      "status": "Live",
+      "league": "National League",
+      "time": "HT"
     },
     {
-      "homeTeam": "Ararat II",
-      "awayTeam": "Ararat-Armenia II",
-      "homeScore": 0,
-      "awayScore": 0,
-      "status": "Not Started",
-      "league": "First League",
-      "time": "10:00"
+      "homeTeam": "Solihull Moors",
+      "awayTeam": "Worthing",
+      "homeScore": 1,
+      "awayScore": 2,
+      "status": "Live",
+      "league": "National League",
+      "time": "HT"
     },
     {
-      "homeTeam": "BKMA II",
-      "awayTeam": "Pyunik II",
+      "homeTeam": "Southend",
+      "awayTeam": "Boston United",
       "homeScore": 0,
-      "awayScore": 0,
-      "status": "Not Started",
-      "league": "First League",
-      "time": "10:00"
+      "awayScore": 1,
+      "status": "Live",
+      "league": "National League",
+      "time": "HT"
     },
     {
-      "homeTeam": "Baku Sportinq",
-      "awayTeam": "Zaqatala",
-      "homeScore": 0,
+      "homeTeam": "Bedford Town",
+      "awayTeam": "Oxford City",
+      "homeScore": 1,
       "awayScore": 0,
-      "status": "Not Started",
-      "league": "Birinci Dasta",
-      "time": "10:00"
+      "status": "Live",
+      "league": "National League - North",
+      "time": "HT"
     },
     {
-      "homeTeam": "Don Bosco",
-      "awayTeam": "Lubumbashi Sport",
-      "homeScore": 0,
-      "awayScore": 0,
-      "status": "Not Started",
-      "league": "Ligue 1",
-      "time": "10:00"
+      "homeTeam": "Brackley Town",
+      "awayTeam": "AFC Telford United",
+      "homeScore": 2,
+      "awayScore": 1,
+      "status": "Live",
+      "league": "National League - North",
+      "time": "HT"
     },
     {
-      "homeTeam": "Burapha United",
-      "awayTeam": "Rasi Salai United",
+      "homeTeam": "Harborough Town",
+      "awayTeam": "King's Lynn Town",
       "homeScore": 0,
       "awayScore": 0,
-      "status": "Not Started",
-      "league": "League Cup",
-      "time": "10:00"
+      "status": "Live",
+      "league": "National League - North",
+      "time": "HT"
     },
     {
-      "homeTeam": "Málaga II",
-      "awayTeam": "Torre del Mar",
-      "homeScore": 0,
+      "homeTeam": "Hednesford Town",
+      "awayTeam": "Merthyr Town",
+      "homeScore": 1,
       "awayScore": 0,
-      "status": "Not Started",
-      "league": "Tercera División RFEF - Group 9",
-      "time": "10:30"
+      "status": "Live",
+      "league": "National League - North",
+      "time": "HT"
     },
     {
-      "homeTeam": "Dempo",
-      "awayTeam": "Rajasthan United",
+      "homeTeam": "Hereford",
+      "awayTeam": "Buxton",
       "homeScore": 0,
       "awayScore": 0,
-      "status": "Not Started",
-      "league": "I-League",
-      "time": "10:30"
+      "status": "Live",
+      "league": "National League - North",
+      "time": "HT"
     },
     {
-      "homeTeam": "Mes Soongoun",
-      "awayTeam": "Naft Bandar Abbas",
+      "homeTeam": "Macclesfield",
+      "awayTeam": "Marine",
       "homeScore": 0,
       "awayScore": 0,
-      "status": "Not Started",
-      "league": "Azadegan League",
-      "time": "10:30"
+      "status": "Live",
+      "league": "National League - North",
+      "time": "HT"
     },
     {
-      "homeTeam": "Niroye Zamini",
-      "awayTeam": "Be'sat Kermanshah",
+      "homeTeam": "South Shields",
+      "awayTeam": "Scarborough Athletic",
       "homeScore": 0,
-      "awayScore": 0,
-      "status": "Not Started",
-      "league": "Azadegan League",
-      "time": "10:30"
+      "awayScore": 1,
+      "status": "Live",
+      "league": "National League - North",
+      "time": "HT"
     },
     {
-      "homeTeam": "Athletic Club W",
-      "awayTeam": "Deportivo Alavés W",
-      "homeScore": 0,
+      "homeTeam": "Spalding United",
+      "awayTeam": "Radcliffe",
+      "homeScore": 1,
       "awayScore": 0,
-      "status": "Not Started",
-      "league": "Primera División Femenina",
-      "time": "11:00"
+      "status": "Live",
+      "league": "National League - North",
+      "time": "HT"
     },
     {
-      "homeTeam": "Moreirense U23",
-      "awayTeam": "Farense U23",
+      "homeTeam": "Spennymoor Town",
+      "awayTeam": "Morecambe",
       "homeScore": 0,
       "awayScore": 0,
-      "status": "Not Started",
-      "league": "Liga Revelação U23",
-      "time": "11:00"
+      "status": "Live",
+      "league": "National League - North",
+      "time": "HT"
     },
     {
-      "homeTeam": "Almería II",
-      "awayTeam": "Ciudad de Torredonjimeno",
+      "homeTeam": "Worksop Town",
+      "awayTeam": "Darlington 1883",
       "homeScore": 0,
-      "awayScore": 0,
-      "status": "Not Started",
-      "league": "Tercera División RFEF - Group 9",
-      "time": "11:00"
+      "awayScore": 2,
+      "status": "Live",
+      "league": "National League - North",
+      "time": "HT"
     },
     {
-      "homeTeam": "Atletico de Marbella",
-      "awayTeam": "UD San Pedro",
-      "homeScore": 0,
+      "homeTeam": "Chesham United",
+      "awayTeam": "Weston-super-Mare",
+      "homeScore": 1,
       "awayScore": 0,
-      "status": "Not Started",
-      "league": "Tercera División RFEF - Group 9",
-      "time": "11:00"
-    },
-    {
-      "homeTeam": "Melilla",
-      "awayTeam": "Marbelli",
-      "homeScore": 0,
-      "awayScore": 0,
-      "status": "Not Started",
-      "league": "Tercera División RFEF - Group 9",
-      "time": "11:00"
-    },
-    {
-      "homeTeam": "Atlético Onubense",
-      "awayTeam": "Dos Hermanas",
-      "homeScore": 0,
-      "awayScore": 0,
-      "status": "Not Started",
-      "league": "Tercera División RFEF - Group 10",
-      "time": "11:00"
-    },
-    {
-      "homeTeam": "Cádiz II",
-      "awayTeam": "San Roque Lepe",
-      "homeScore": 0,
-      "awayScore": 0,
-      "status": "Not Started",
-      "league": "Tercera División RFEF - Group 10",
-      "time": "11:00"
-    },
-    {
-      "homeTeam": "Utrera",
-      "awayTeam": "Egabrense",
-      "homeScore": 0,
-      "awayScore": 0,
-      "status": "Not Started",
-      "league": "Tercera División RFEF - Group 10",
-      "time": "11:00"
-    },
-    {
-      "homeTeam": "Córdoba II",
-      "awayTeam": "Betis C",
-      "homeScore": 0,
-      "awayScore": 0,
-      "status": "Not Started",
-      "league": "Tercera División RFEF - Group 10",
-      "time": "11:00"
-    },
-    {
-      "homeTeam": "Linense",
-      "awayTeam": "Xerez Deportivo",
-      "homeScore": 0,
-      "awayScore": 0,
-      "status": "Not Started",
-      "league": "Tercera División RFEF - Group 10",
-      "time": "11:00"
-    },
-    {
-      "homeTeam": "Pozoblanco",
-      "awayTeam": "Chiclana",
-      "homeScore": 0,
-      "awayScore": 0,
-      "status": "Not Started",
-      "league": "Tercera División RFEF - Group 10",
-      "time": "11:00"
-    },
-    {
-      "homeTeam": "AEK Athens U19",
-      "awayTeam": "Galatasaray U19",
-      "homeScore": 0,
-      "awayScore": 0,
-      "status": "Not Started",
-      "league": "UEFA Youth League",
-      "time": "11:00"
-    },
-    {
-      "homeTeam": "Barcelona U19",
-      "awayTeam": "Manchester City U19",
-      "homeScore": 0,
-      "awayScore": 0,
-      "status": "Not Started",
-      "league": "UEFA Youth League",
-      "time": "11:00"
-    },
-    {
-      "homeTeam": "Viking U19",
-      "awayTeam": "Feyenoord U19",
-      "homeScore": 0,
-      "awayScore": 0,
-      "status": "Not Started",
-      "league": "UEFA Youth League",
-      "time": "11:00"
-    },
-    {
-      "homeTeam": "Villarreal U19",
-      "awayTeam": "Sabah U19",
-      "homeScore": 0,
-      "awayScore": 0,
-      "status": "Not Started",
-      "league": "UEFA Youth League",
-      "time": "11:00"
-    },
-    {
-      "homeTeam": "Butras",
-      "awayTeam": "Saint-Luc",
-      "homeScore": 0,
-      "awayScore": 0,
-      "status": "Not Started",
-      "league": "Ligue 1",
-      "time": "11:00"
-    },
-    {
-      "homeTeam": "Khonkaen",
-      "awayTeam": "Sukhothai FC",
-      "homeScore": 0,
-      "awayScore": 0,
-      "status": "Not Started",
-      "league": "League Cup",
-      "time": "11:00"
-    },
-    {
-      "homeTeam": "Thap Luang United",
-      "awayTeam": "Bangkok United",
-      "homeScore": 0,
-      "awayScore": 0,
-      "status": "Not Started",
-      "league": "League Cup",
-      "time": "11:00"
-    },
-    {
-      "homeTeam": "Mes Kerman",
-      "awayTeam": "Ario Eslamshahr",
-      "homeScore": 0,
-      "awayScore": 0,
-      "status": "Not Started",
-      "league": "Azadegan League",
-      "time": "11:00"
-    },
-    {
-      "homeTeam": "Rheindorf Altach W",
-      "awayTeam": "Austria Wien W",
-      "homeScore": 0,
-      "awayScore": 0,
-      "status": "Not Started",
-      "league": "Frauenliga",
-      "time": "11:30"
-    },
-    {
-      "homeTeam": "Benevento",
-      "awayTeam": "Padova",
-      "homeScore": 0,
-      "awayScore": 0,
-      "status": "Not Started",
-      "league": "Serie B",
-      "time": "11:30"
-    },
-    {
-      "homeTeam": "Churriana Vega",
-      "awayTeam": "Mancha Real",
-      "homeScore": 0,
-      "awayScore": 0,
-      "status": "Not Started",
-      "league": "Tercera División RFEF - Group 9",
-      "time": "11:30"
-    },
-    {
-      "homeTeam": "Phichit United",
-      "awayTeam": "Chonburi FC",
-      "homeScore": 0,
-      "awayScore": 0,
-      "status": "Not Started",
-      "league": "League Cup",
-      "time": "11:30"
-    },
-    {
-      "homeTeam": "Saipa",
-      "awayTeam": "Pars Jonoubi JAM",
-      "homeScore": 0,
-      "awayScore": 0,
-      "status": "Not Started",
-      "league": "Azadegan League",
-      "time": "11:30"
-    },
-    {
-      "homeTeam": "Mladost DG",
-      "awayTeam": "Otrant-Olympic",
-      "homeScore": 0,
-      "awayScore": 0,
-      "status": "Not Started",
-      "league": "First League",
-      "time": "12:00"
-    },
-    {
-      "homeTeam": "Rudar",
-      "awayTeam": "Grbalj",
-      "homeScore": 0,
-      "awayScore": 0,
-      "status": "Not Started",
-      "league": "Second League",
-      "time": "12:00"
-    },
-    {
-      "homeTeam": "FC Levante Badalona W",
-      "awayTeam": "Valencia W",
-      "homeScore": 0,
-      "awayScore": 0,
-      "status": "Not Started",
-      "league": "Primera División Femenina",
-      "time": "12:00"
+      "status": "Live",
+      "league": "National League - South",
+      "time": "HT"
     }
   ],
-  "lastUpdated": "2026-12-08T08:23:17.884Z",
+  "lastUpdated": "2026-12-08T20:40:28.628Z",
   "source": "api-football",
   "totalMatches": 50,
-  "liveMatches": 1,
-  "finishedMatches": 2,
-  "upcomingMatches": 47,
+  "liveMatches": 50,
+  "finishedMatches": 0,
+  "upcomingMatches": 0,
   "apiCalls": 2
 }
