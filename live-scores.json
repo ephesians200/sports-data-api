@@ -2,461 +2,209 @@
   "success": true,
   "matches": [
     {
-      "homeTeam": "America de Cali",
-      "awayTeam": "Bucaramanga",
-      "homeScore": 1,
-      "awayScore": 2,
-      "status": "FT",
-      "league": "Primera A",
-      "time": "90'"
-    },
-    {
-      "homeTeam": "Millonarios",
-      "awayTeam": "Deportivo Cali",
-      "homeScore": 2,
-      "awayScore": 2,
-      "status": "FT",
-      "league": "Primera A",
-      "time": "90'"
-    },
-    {
-      "homeTeam": "Carlos A. Mannucci",
-      "awayTeam": "Union Comercio",
-      "homeScore": 2,
-      "awayScore": 2,
-      "status": "FT",
-      "league": "Segunda División",
-      "time": "90'"
-    },
-    {
-      "homeTeam": "INAC Kobe Leonessa W",
-      "awayTeam": "Albirex Niigata W",
-      "homeScore": 1,
-      "awayScore": 0,
-      "status": "FT",
-      "league": "WE League",
-      "time": "90'"
-    },
-    {
-      "homeTeam": "Hang Yuen",
-      "awayTeam": "Taipower",
+      "homeTeam": "Rayo Vallecano",
+      "awayTeam": "Athletic Club",
       "homeScore": 0,
       "awayScore": 0,
-      "status": "Not Started",
-      "league": "Taiwan Football Premier League",
-      "time": "07:00"
+      "status": "Live",
+      "league": "La Liga",
+      "time": "37'"
     },
     {
-      "homeTeam": "Arema FC",
-      "awayTeam": "Java United",
+      "homeTeam": "Sevilla W",
+      "awayTeam": "Granada",
       "homeScore": 0,
       "awayScore": 0,
-      "status": "Not Started",
-      "league": "Liga 1",
-      "time": "08:30"
+      "status": "Live",
+      "league": "Primera División Femenina",
+      "time": "12'"
     },
     {
-      "homeTeam": "PSIM Yogyakarta",
-      "awayTeam": "PSS Sleman",
+      "homeTeam": "Atert Bissen",
+      "awayTeam": "FC Differdange 03",
       "homeScore": 0,
       "awayScore": 0,
-      "status": "Not Started",
-      "league": "Liga 1",
-      "time": "08:30"
+      "status": "Live",
+      "league": "National Division",
+      "time": "12'"
     },
     {
-      "homeTeam": "Persinab Nabire",
-      "awayTeam": "Pasuruan United",
-      "homeScore": 0,
-      "awayScore": 0,
-      "status": "Not Started",
-      "league": "Liga Nusantara",
-      "time": "08:30"
-    },
-    {
-      "homeTeam": "Persipani Paniai",
-      "awayTeam": "Perseden Denpasar",
-      "homeScore": 0,
-      "awayScore": 0,
-      "status": "Not Started",
-      "league": "Liga Nusantara",
-      "time": "08:30"
-    },
-    {
-      "homeTeam": "Pesik",
-      "awayTeam": "Pekanbaru",
-      "homeScore": 0,
-      "awayScore": 0,
-      "status": "Not Started",
-      "league": "Liga Nusantara",
-      "time": "08:30"
-    },
-    {
-      "homeTeam": "Persekabpas Pasuruan",
-      "awayTeam": "Donggala United",
-      "homeScore": 0,
-      "awayScore": 0,
-      "status": "Not Started",
-      "league": "Liga Nusantara",
-      "time": "08:30"
-    },
-    {
-      "homeTeam": "Renofa Yamaguchi",
-      "awayTeam": "Roasso Kumamoto",
+      "homeTeam": "Felgueiras U23",
+      "awayTeam": "Penafiel U23",
       "homeScore": 1,
       "awayScore": 0,
-      "status": "Not Started",
-      "league": "J3 League",
-      "time": "SUSP"
-    },
-    {
-      "homeTeam": "Gamba Osaka",
-      "awayTeam": "Urawa",
-      "homeScore": 0,
-      "awayScore": 0,
-      "status": "Not Started",
-      "league": "Emperor Cup",
-      "time": "09:00"
-    },
-    {
-      "homeTeam": "Kairat U19",
-      "awayTeam": "Hradec Králové U19",
-      "homeScore": 0,
-      "awayScore": 0,
-      "status": "Not Started",
-      "league": "UEFA Youth League",
-      "time": "09:00"
-    },
-    {
-      "homeTeam": "Machida Zelvia",
-      "awayTeam": "Tokyo Verdy",
-      "homeScore": 0,
-      "awayScore": 0,
-      "status": "Not Started",
-      "league": "Emperor Cup",
-      "time": "09:30"
-    },
-    {
-      "homeTeam": "Chernihiv",
-      "awayTeam": "Lokomotiv Kyiv",
-      "homeScore": 0,
-      "awayScore": 0,
-      "status": "Not Started",
-      "league": "Persha Liga",
-      "time": "10:00"
-    },
-    {
-      "homeTeam": "Shirak II",
-      "awayTeam": "Andranik",
-      "homeScore": 0,
-      "awayScore": 0,
-      "status": "Not Started",
-      "league": "First League",
-      "time": "10:00"
-    },
-    {
-      "homeTeam": "Mika",
-      "awayTeam": "Bentonit Ijevan",
-      "homeScore": 0,
-      "awayScore": 0,
-      "status": "Not Started",
-      "league": "First League",
-      "time": "10:00"
-    },
-    {
-      "homeTeam": "Lernayin Artsakh",
-      "awayTeam": "Noah II",
-      "homeScore": 0,
-      "awayScore": 0,
-      "status": "Not Started",
-      "league": "First League",
-      "time": "10:00"
-    },
-    {
-      "homeTeam": "Sardarapat 2",
-      "awayTeam": "Araks Ararat",
-      "homeScore": 0,
-      "awayScore": 0,
-      "status": "Not Started",
-      "league": "First League",
-      "time": "10:00"
-    },
-    {
-      "homeTeam": "Karvan",
-      "awayTeam": "Şahdağ",
-      "homeScore": 0,
-      "awayScore": 0,
-      "status": "Not Started",
-      "league": "Birinci Dasta",
-      "time": "10:00"
-    },
-    {
-      "homeTeam": "Mingəçevir",
-      "awayTeam": "Səbail",
-      "homeScore": 0,
-      "awayScore": 0,
-      "status": "Not Started",
-      "league": "Birinci Dasta",
-      "time": "10:00"
-    },
-    {
-      "homeTeam": "Kaohsiung",
-      "awayTeam": "Tainan City",
-      "homeScore": 0,
-      "awayScore": 0,
-      "status": "Not Started",
-      "league": "Taiwan Football Premier League",
-      "time": "10:00"
-    },
-    {
-      "homeTeam": "Kashima",
-      "awayTeam": "Cerezo Osaka",
-      "homeScore": 0,
-      "awayScore": 0,
-      "status": "Not Started",
-      "league": "Emperor Cup",
-      "time": "10:00"
-    },
-    {
-      "homeTeam": "Kashiwa Reysol",
-      "awayTeam": "Fagiano Okayama",
-      "homeScore": 0,
-      "awayScore": 0,
-      "status": "Not Started",
-      "league": "Emperor Cup",
-      "time": "10:00"
-    },
-    {
-      "homeTeam": "Kawasaki Frontale",
-      "awayTeam": "Yokohama F. Marinos",
-      "homeScore": 0,
-      "awayScore": 0,
-      "status": "Not Started",
-      "league": "Emperor Cup",
-      "time": "10:00"
-    },
-    {
-      "homeTeam": "Kyoto Sanga",
-      "awayTeam": "Sanfrecce Hiroshima",
-      "homeScore": 0,
-      "awayScore": 0,
-      "status": "Not Started",
-      "league": "Emperor Cup",
-      "time": "10:00"
-    },
-    {
-      "homeTeam": "Vissel Kobe",
-      "awayTeam": "Shimizu S-pulse",
-      "homeScore": 0,
-      "awayScore": 0,
-      "status": "Not Started",
-      "league": "Emperor Cup",
-      "time": "10:00"
-    },
-    {
-      "homeTeam": "Yokohama FC",
-      "awayTeam": "FC Tokyo",
-      "homeScore": 0,
-      "awayScore": 0,
-      "status": "Not Started",
-      "league": "Emperor Cup",
-      "time": "10:00"
-    },
-    {
-      "homeTeam": "Bengaluru United",
-      "awayTeam": "Shillong Lajong",
-      "homeScore": 0,
-      "awayScore": 0,
-      "status": "Not Started",
-      "league": "I-League",
-      "time": "10:00"
-    },
-    {
-      "homeTeam": "Super Nova U19",
-      "awayTeam": "Legia Warszawa U19",
-      "homeScore": 0,
-      "awayScore": 0,
-      "status": "Not Started",
-      "league": "UEFA Youth League",
-      "time": "10:00"
-    },
-    {
-      "homeTeam": "Seoul E-Land FC",
-      "awayTeam": "Gwangju FC",
-      "homeScore": 0,
-      "awayScore": 0,
-      "status": "Not Started",
-      "league": "K League 1",
-      "time": "10:00"
-    },
-    {
-      "homeTeam": "Surkhon",
-      "awayTeam": "Bunyodkor",
-      "homeScore": 0,
-      "awayScore": 0,
-      "status": "Not Started",
-      "league": "Super League",
-      "time": "10:00"
-    },
-    {
-      "homeTeam": "Spitfire FC",
-      "awayTeam": "Kisumu All Stars",
-      "homeScore": 0,
-      "awayScore": 0,
-      "status": "Not Started",
-      "league": "Super League",
-      "time": "10:00"
-    },
-    {
-      "homeTeam": "Sofapaka",
-      "awayTeam": "Kabati Youth FC",
-      "homeScore": 0,
-      "awayScore": 0,
-      "status": "Not Started",
-      "league": "Super League",
-      "time": "10:00"
-    },
-    {
-      "homeTeam": "North District U22",
-      "awayTeam": "Kitchee U22",
-      "homeScore": 0,
-      "awayScore": 0,
-      "status": "Not Started",
-      "league": "Premier League U22",
-      "time": "10:45"
-    },
-    {
-      "homeTeam": "Obolon'-Brovar",
-      "awayTeam": "Kryvbas KR",
-      "homeScore": 0,
-      "awayScore": 0,
-      "status": "ABD",
-      "league": "Premier League",
-      "time": "ABD"
-    },
-    {
-      "homeTeam": "Kolos Kovalivka",
-      "awayTeam": "Polessya",
-      "homeScore": 0,
-      "awayScore": 0,
-      "status": "Not Started",
-      "league": "Premier League",
-      "time": "11:00"
-    },
-    {
-      "homeTeam": "FC Kharkiv",
-      "awayTeam": "Karpaty",
-      "homeScore": 1,
-      "awayScore": 2,
-      "status": "ABD",
-      "league": "Premier League",
-      "time": "ABD"
-    },
-    {
-      "homeTeam": "Estoril U23",
-      "awayTeam": "Estrela U23",
-      "homeScore": 0,
-      "awayScore": 0,
-      "status": "Not Started",
+      "status": "Live",
       "league": "Liga Revelação U23",
-      "time": "11:00"
+      "time": "12'"
     },
     {
-      "homeTeam": "Siarka Tarnobrzeg",
-      "awayTeam": "Stal Rzeszów",
+      "homeTeam": "Arezzo",
+      "awayTeam": "Cesena",
       "homeScore": 0,
       "awayScore": 0,
-      "status": "Not Started",
-      "league": "Cup",
-      "time": "11:00"
+      "status": "Live",
+      "league": "Serie B",
+      "time": "11'"
     },
     {
-      "homeTeam": "Bangkok",
-      "awayTeam": "Buriram United",
+      "homeTeam": "Catanzaro",
+      "awayTeam": "Virtus Entella",
       "homeScore": 0,
       "awayScore": 0,
-      "status": "Not Started",
-      "league": "League Cup",
-      "time": "11:00"
+      "status": "Live",
+      "league": "Serie B",
+      "time": "11'"
     },
     {
-      "homeTeam": "Mahasarakham United",
-      "awayTeam": "Chiangrai United",
+      "homeTeam": "Empoli",
+      "awayTeam": "Sudtirol",
       "homeScore": 0,
       "awayScore": 0,
-      "status": "Not Started",
-      "league": "League Cup",
-      "time": "11:00"
+      "status": "Live",
+      "league": "Serie B",
+      "time": "11'"
     },
     {
-      "homeTeam": "Songkhla",
-      "awayTeam": "Pattani",
-      "homeScore": 0,
+      "homeTeam": "Palermo",
+      "awayTeam": "Cremonese",
+      "homeScore": 1,
       "awayScore": 0,
-      "status": "Not Started",
-      "league": "League Cup",
-      "time": "11:00"
+      "status": "Live",
+      "league": "Serie B",
+      "time": "11'"
     },
     {
-      "homeTeam": "Kuching FA",
-      "awayTeam": "Pusamania Borneo",
+      "homeTeam": "Huddersfield Town U21",
+      "awayTeam": "Birmingham City U21",
       "homeScore": 0,
       "awayScore": 0,
-      "status": "Not Started",
-      "league": "ASEAN Club Championship",
-      "time": "11:30"
+      "status": "Live",
+      "league": "Premier League Cup",
+      "time": "12'"
     },
     {
-      "homeTeam": "Tampines Rovers",
-      "awayTeam": "Ho Chi Minh",
+      "homeTeam": "Gillingham FC U21",
+      "awayTeam": "Swansea City U21",
       "homeScore": 0,
       "awayScore": 0,
-      "status": "Not Started",
-      "league": "ASEAN Club Championship",
-      "time": "11:30"
+      "status": "Live",
+      "league": "Premier League Cup",
+      "time": "12'"
     },
     {
-      "homeTeam": "Odisha",
-      "awayTeam": "Goa",
+      "homeTeam": "Plymouth",
+      "awayTeam": "Peterborough",
       "homeScore": 0,
       "awayScore": 0,
-      "status": "Not Started",
-      "league": "Indian Super League",
-      "time": "11:30"
+      "status": "Live",
+      "league": "EFL Trophy",
+      "time": "12'"
     },
     {
-      "homeTeam": "Nakhon Pathom",
-      "awayTeam": "Ayutthaya FC",
+      "homeTeam": "Eibar W",
+      "awayTeam": "Edf Logrono W",
       "homeScore": 0,
-      "awayScore": 0,
-      "status": "Not Started",
-      "league": "League Cup",
-      "time": "11:30"
+      "awayScore": 1,
+      "status": "Live",
+      "league": "Primera División Femenina",
+      "time": "53'"
     },
     {
-      "homeTeam": "Nong Bua Pitchaya",
-      "awayTeam": "Uthai Thani",
-      "homeScore": 0,
+      "homeTeam": "Køge W",
+      "awayTeam": "FC Copenhagen W",
+      "homeScore": 1,
       "awayScore": 0,
-      "status": "Not Started",
-      "league": "League Cup",
-      "time": "11:30"
+      "status": "Live",
+      "league": "Kvindeliga",
+      "time": "54'"
     },
     {
-      "homeTeam": "Hougang II",
-      "awayTeam": "Young Lions II",
+      "homeTeam": "Nordsjælland W",
+      "awayTeam": "Brøndby W",
+      "homeScore": 1,
+      "awayScore": 1,
+      "status": "Live",
+      "league": "Kvindeliga",
+      "time": "53'"
+    },
+    {
+      "homeTeam": "Amazulu",
+      "awayTeam": "Milford FC",
+      "homeScore": 1,
+      "awayScore": 0,
+      "status": "Live",
+      "league": "Premier Soccer League",
+      "time": "85'"
+    },
+    {
+      "homeTeam": "Hellas Verona",
+      "awayTeam": "Avellino",
+      "homeScore": 1,
+      "awayScore": 0,
+      "status": "Live",
+      "league": "Serie B",
+      "time": "52'"
+    },
+    {
+      "homeTeam": "Future FC",
+      "awayTeam": "Olympic El Qanah",
       "homeScore": 0,
       "awayScore": 0,
-      "status": "Not Started",
-      "league": "Premier League 2",
-      "time": "11:30"
+      "status": "Live",
+      "league": "Premier League",
+      "time": "48'"
+    },
+    {
+      "homeTeam": "Zamalek SC",
+      "awayTeam": "AL Masry",
+      "homeScore": 1,
+      "awayScore": 1,
+      "status": "Live",
+      "league": "Premier League",
+      "time": "50'"
+    },
+    {
+      "homeTeam": "Bembibre",
+      "awayTeam": "Cultural Leonesa II",
+      "homeScore": 0,
+      "awayScore": 0,
+      "status": "Live",
+      "league": "Tercera División RFEF - Group 8",
+      "time": "59'"
+    },
+    {
+      "homeTeam": "Real Betis",
+      "awayTeam": "Como",
+      "homeScore": 0,
+      "awayScore": 0,
+      "status": "Live",
+      "league": "UEFA Champions League",
+      "time": "71'"
+    },
+    {
+      "homeTeam": "Slovan Bratislava",
+      "awayTeam": "Shakhtar Donetsk",
+      "homeScore": 0,
+      "awayScore": 3,
+      "status": "Live",
+      "league": "UEFA Champions League",
+      "time": "71'"
+    },
+    {
+      "homeTeam": "Al Zawra'a",
+      "awayTeam": "Qatar SC",
+      "homeScore": 0,
+      "awayScore": 1,
+      "status": "Live",
+      "league": "AGCFF Gulf Champions League",
+      "time": "82'"
     }
   ],
-  "lastUpdated": "2026-12-09T05:14:24.979Z",
+  "lastUpdated": "2026-12-09T19:12:42.056Z",
   "source": "api-football",
-  "totalMatches": 50,
-  "liveMatches": 0,
-  "finishedMatches": 4,
-  "upcomingMatches": 44,
+  "totalMatches": 22,
+  "liveMatches": 22,
+  "finishedMatches": 0,
+  "upcomingMatches": 0,
   "apiCalls": 2
 }
