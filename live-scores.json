@@ -2,274 +2,418 @@
   "success": true,
   "matches": [
     {
-      "homeTeam": "CD Motagua",
-      "awayTeam": "CD Marathon",
+      "homeTeam": "Wisla Plock",
+      "awayTeam": "Raków Częstochowa",
+      "homeScore": 0,
+      "awayScore": 0,
+      "status": "Live",
+      "league": "Ekstraklasa",
+      "time": "26'"
+    },
+    {
+      "homeTeam": "Podbeskidzie",
+      "awayTeam": "Miedz Legnica",
+      "homeScore": 0,
+      "awayScore": 0,
+      "status": "Live",
+      "league": "I Liga",
+      "time": "24'"
+    },
+    {
+      "homeTeam": "Çorum FK",
+      "awayTeam": "Amed",
+      "homeScore": 0,
+      "awayScore": 1,
+      "status": "Live",
+      "league": "Süper Lig",
+      "time": "25'"
+    },
+    {
+      "homeTeam": "Antalyaspor",
+      "awayTeam": "Manisa F.K.",
+      "homeScore": 0,
+      "awayScore": 2,
+      "status": "Live",
+      "league": "1. Lig",
+      "time": "25'"
+    },
+    {
+      "homeTeam": "BFC Dynamo",
+      "awayTeam": "Erzgebirge Aue",
+      "homeScore": 0,
+      "awayScore": 0,
+      "status": "Live",
+      "league": "Regionalliga - Nordost",
+      "time": "23'"
+    },
+    {
+      "homeTeam": "Doxa",
+      "awayTeam": "Ethnikos Achna",
+      "homeScore": 0,
+      "awayScore": 0,
+      "status": "Live",
+      "league": "2. Division",
+      "time": "23'"
+    },
+    {
+      "homeTeam": "USM Alger",
+      "awayTeam": "MC Oran",
+      "homeScore": 0,
+      "awayScore": 0,
+      "status": "Live",
+      "league": "Ligue 1",
+      "time": "23'"
+    },
+    {
+      "homeTeam": "Entebbe UPPC",
+      "awayTeam": "Kitara",
       "homeScore": 1,
       "awayScore": 0,
       "status": "Live",
-      "league": "Liga Nacional",
-      "time": "15'"
+      "league": "Premier League",
+      "time": "25'"
+    },
+    {
+      "homeTeam": "Mosta",
+      "awayTeam": "Gzira United",
+      "homeScore": 0,
+      "awayScore": 1,
+      "status": "Live",
+      "league": "Premier League",
+      "time": "25'"
+    },
+    {
+      "homeTeam": "Al Mesaimeer",
+      "awayTeam": "Al-Khor",
+      "homeScore": 0,
+      "awayScore": 1,
+      "status": "Live",
+      "league": "Second Division",
+      "time": "90'"
+    },
+    {
+      "homeTeam": "Al Wahda",
+      "awayTeam": "Shorta",
+      "homeScore": 0,
+      "awayScore": 4,
+      "status": "Live",
+      "league": "Premier League",
+      "time": "61'"
+    },
+    {
+      "homeTeam": "SONABEL",
+      "awayTeam": "CFFEB",
+      "homeScore": 1,
+      "awayScore": 1,
+      "status": "Live",
+      "league": "Ligue 1",
+      "time": "90'"
+    },
+    {
+      "homeTeam": "Al Wihdat",
+      "awayTeam": "Al Salt",
+      "homeScore": 0,
+      "awayScore": 0,
+      "status": "Live",
+      "league": "League",
+      "time": "62'"
+    },
+    {
+      "homeTeam": "Binga",
+      "awayTeam": "Bakaridjan",
+      "homeScore": 0,
+      "awayScore": 0,
+      "status": "Live",
+      "league": "Première Division",
+      "time": "67'"
+    },
+    {
+      "homeTeam": "Al-Karma",
+      "awayTeam": "Al Talaba",
+      "homeScore": 0,
+      "awayScore": 0,
+      "status": "Live",
+      "league": "Iraqi League",
+      "time": "HT"
     },
     {
       "homeTeam": "Independiente del Valle",
       "awayTeam": "Universidad Catolica",
       "homeScore": 1,
       "awayScore": 1,
-      "status": "Live",
+      "status": "FT",
       "league": "Copa Ecuador",
-      "time": "85'"
+      "time": "90'"
+    },
+    {
+      "homeTeam": "CD Motagua",
+      "awayTeam": "CD Marathon",
+      "homeScore": 3,
+      "awayScore": 2,
+      "status": "FT",
+      "league": "Liga Nacional",
+      "time": "90'"
     },
     {
       "homeTeam": "Sporting San Jose",
       "awayTeam": "CS Cartagines",
       "homeScore": 0,
       "awayScore": 0,
-      "status": "Not Started",
+      "status": "FT",
       "league": "Primera División",
-      "time": "02:00"
+      "time": "90'"
     },
     {
       "homeTeam": "Cruz Azul",
       "awayTeam": "Guadalajara Chivas",
-      "homeScore": 0,
-      "awayScore": 0,
-      "status": "Not Started",
+      "homeScore": 2,
+      "awayScore": 1,
+      "status": "FT",
       "league": "Liga MX",
-      "time": "02:00"
+      "time": "90'"
     },
     {
       "homeTeam": "Adelaide United W",
       "awayTeam": "Sydney FC W",
-      "homeScore": 0,
-      "awayScore": 0,
-      "status": "Not Started",
+      "homeScore": 1,
+      "awayScore": 2,
+      "status": "FT",
       "league": "A-League Women",
-      "time": "05:50"
+      "time": "90'"
     },
     {
       "homeTeam": "Western Sydney Wanderers W",
       "awayTeam": "Newcastle Jets FC W",
-      "homeScore": 0,
-      "awayScore": 0,
-      "status": "Not Started",
+      "homeScore": 1,
+      "awayScore": 2,
+      "status": "FT",
       "league": "A-League Women",
-      "time": "08:00"
+      "time": "90'"
     },
     {
       "homeTeam": "PSGC Ciamis",
       "awayTeam": "Persiraja Banda Aceh",
       "homeScore": 0,
-      "awayScore": 0,
-      "status": "Not Started",
+      "awayScore": 2,
+      "status": "FT",
       "league": "Liga 2",
-      "time": "08:30"
+      "time": "90'"
     },
     {
       "homeTeam": "Bangladesh Police",
       "awayTeam": "Brothers Union",
-      "homeScore": 0,
+      "homeScore": 2,
       "awayScore": 0,
-      "status": "Not Started",
+      "status": "FT",
       "league": "Premier League",
-      "time": "08:30"
+      "time": "90'"
     },
     {
       "homeTeam": "Dhaka Wanderers",
       "awayTeam": "Chattogram",
-      "homeScore": 0,
-      "awayScore": 0,
-      "status": "Not Started",
+      "homeScore": 1,
+      "awayScore": 4,
+      "status": "FT",
       "league": "Premier League",
-      "time": "08:30"
+      "time": "90'"
     },
     {
       "homeTeam": "Mohammedan Dhaka",
       "awayTeam": "City Club",
-      "homeScore": 0,
-      "awayScore": 0,
-      "status": "Not Started",
+      "homeScore": 2,
+      "awayScore": 1,
+      "status": "FT",
       "league": "Premier League",
-      "time": "08:30"
+      "time": "90'"
     },
     {
       "homeTeam": "Preston Lions",
       "awayTeam": "South Melbourne",
-      "homeScore": 0,
-      "awayScore": 0,
-      "status": "Not Started",
+      "homeScore": 3,
+      "awayScore": 1,
+      "status": "FT",
       "league": "Australian Championship",
-      "time": "08:30"
+      "time": "90'"
     },
     {
       "homeTeam": "Adelaide United",
       "awayTeam": "Macarthur",
       "homeScore": 0,
-      "awayScore": 0,
-      "status": "Not Started",
+      "awayScore": 1,
+      "status": "FT",
       "league": "A-League",
-      "time": "08:40"
+      "time": "90'"
     },
     {
       "homeTeam": "Sabah FA",
       "awayTeam": "Kuala Lumpur FA",
       "homeScore": 0,
-      "awayScore": 0,
-      "status": "Not Started",
+      "awayScore": 2,
+      "status": "FT",
       "league": "Super League",
-      "time": "09:00"
+      "time": "90'"
+    },
+    {
+      "homeTeam": "Chernihiv",
+      "awayTeam": "Lokomotiv Kyiv",
+      "homeScore": 0,
+      "awayScore": 0,
+      "status": "INT",
+      "league": "Persha Liga",
+      "time": "INT"
     },
     {
       "homeTeam": "Şamaxı FK",
       "awayTeam": "Sumqayıt",
       "homeScore": 0,
-      "awayScore": 0,
-      "status": "Not Started",
+      "awayScore": 3,
+      "status": "FT",
       "league": "Premyer Liqa",
-      "time": "10:00"
+      "time": "90'"
     },
     {
       "homeTeam": "Văn Hiến",
       "awayTeam": "Than Quang Ninh",
-      "homeScore": 0,
-      "awayScore": 0,
-      "status": "Not Started",
+      "homeScore": 3,
+      "awayScore": 3,
+      "status": "FT",
       "league": "V.League 2",
-      "time": "10:00"
+      "time": "90'"
     },
     {
       "homeTeam": "Vlašim",
       "awayTeam": "Dukla Praha",
-      "homeScore": 0,
-      "awayScore": 0,
-      "status": "Not Started",
+      "homeScore": 3,
+      "awayScore": 1,
+      "status": "FT",
       "league": "Friendlies Clubs",
-      "time": "10:00"
+      "time": "90'"
     },
     {
       "homeTeam": "Dimona",
       "awayTeam": "Holon Yermiyahu",
-      "homeScore": 0,
-      "awayScore": 0,
-      "status": "Not Started",
+      "homeScore": 1,
+      "awayScore": 1,
+      "status": "FT",
       "league": "Liga Alef",
-      "time": "10:15"
+      "time": "90'"
     },
     {
       "homeTeam": "Hapoel Sderot",
       "awayTeam": "Shimshon Tel Aviv",
       "homeScore": 0,
       "awayScore": 0,
-      "status": "Not Started",
+      "status": "FT",
       "league": "Liga Alef",
-      "time": "10:20"
+      "time": "90'"
     },
     {
       "homeTeam": "Ironi Nesher",
       "awayTeam": "Hapoel Migdal HaEmek",
-      "homeScore": 0,
-      "awayScore": 0,
-      "status": "Not Started",
+      "homeScore": 3,
+      "awayScore": 3,
+      "status": "FT",
       "league": "Liga Alef",
-      "time": "10:25"
+      "time": "90'"
     },
     {
       "homeTeam": "Hapoel Ironi Karmiel",
       "awayTeam": "Beitar Nahariya",
-      "homeScore": 0,
-      "awayScore": 0,
-      "status": "Not Started",
+      "homeScore": 4,
+      "awayScore": 1,
+      "status": "FT",
       "league": "Liga Alef",
-      "time": "10:30"
+      "time": "90'"
     },
     {
       "homeTeam": "Hapoel Tirat HaCarmel",
       "awayTeam": "Hapoel Bnei Musmus",
-      "homeScore": 0,
-      "awayScore": 0,
-      "status": "Not Started",
+      "homeScore": 1,
+      "awayScore": 1,
+      "status": "FT",
       "league": "Liga Alef",
-      "time": "10:30"
+      "time": "90'"
     },
     {
       "homeTeam": "Ironi Baka El Garbiya",
       "awayTeam": "Maccabi K. Ata Bialik",
-      "homeScore": 0,
-      "awayScore": 0,
-      "status": "Not Started",
+      "homeScore": 3,
+      "awayScore": 2,
+      "status": "FT",
       "league": "Liga Alef",
-      "time": "10:30"
+      "time": "90'"
     },
     {
       "homeTeam": "Perth Glory",
       "awayTeam": "Melbourne City",
       "homeScore": 0,
-      "awayScore": 0,
-      "status": "Not Started",
+      "awayScore": 1,
+      "status": "FT",
       "league": "A-League",
-      "time": "10:45"
+      "time": "90'"
     },
     {
       "homeTeam": "Hapoel Beit Shean",
       "awayTeam": "Hapoel Ihud Bnei Jatt",
-      "homeScore": 0,
-      "awayScore": 0,
-      "status": "Not Started",
+      "homeScore": 2,
+      "awayScore": 2,
+      "status": "FT",
       "league": "Liga Alef",
-      "time": "10:45"
+      "time": "90'"
     },
     {
       "homeTeam": "Cagliari U20",
       "awayTeam": "Atalanta U20",
-      "homeScore": 0,
+      "homeScore": 2,
       "awayScore": 0,
-      "status": "Not Started",
+      "status": "FT",
       "league": "Campionato Primavera - 1",
-      "time": "11:00"
+      "time": "90'"
     },
     {
       "homeTeam": "Empoli U20",
       "awayTeam": "Torino U20",
       "homeScore": 0,
-      "awayScore": 0,
-      "status": "Not Started",
+      "awayScore": 4,
+      "status": "FT",
       "league": "Campionato Primavera - 1",
-      "time": "11:00"
+      "time": "90'"
     },
     {
       "homeTeam": "Pamba Jiji",
       "awayTeam": "Kagera Sugar",
       "homeScore": 0,
       "awayScore": 0,
-      "status": "Not Started",
+      "status": "FT",
       "league": "Ligi kuu Bara",
-      "time": "11:00"
+      "time": "90'"
     },
     {
       "homeTeam": "Maccabi Kiryat Malachi",
       "awayTeam": "Maccabi Ashdod",
-      "homeScore": 0,
+      "homeScore": 1,
       "awayScore": 0,
-      "status": "Not Started",
+      "status": "FT",
       "league": "Liga Alef",
-      "time": "11:00"
+      "time": "90'"
     },
     {
       "homeTeam": "Posta Rangers FC",
       "awayTeam": "Homeboyz",
-      "homeScore": 0,
+      "homeScore": 1,
       "awayScore": 0,
-      "status": "Not Started",
+      "status": "FT",
       "league": "FKF Premier League",
-      "time": "11:00"
+      "time": "90'"
     },
     {
       "homeTeam": "Nam Dinh",
       "awayTeam": "Song Lam Nghe An",
-      "homeScore": 0,
+      "homeScore": 2,
       "awayScore": 0,
-      "status": "Not Started",
+      "status": "FT",
       "league": "V.League 1",
-      "time": "11:00"
+      "time": "90'"
     },
     {
       "homeTeam": "Malole",
@@ -278,185 +422,41 @@
       "awayScore": 0,
       "status": "Not Started",
       "league": "Ligue 1",
-      "time": "11:00"
+      "time": "PST"
     },
     {
       "homeTeam": "Hapoel Umm al-Fahm",
       "awayTeam": "Maccabi Neve Sha'anan",
-      "homeScore": 0,
+      "homeScore": 3,
       "awayScore": 0,
-      "status": "Not Started",
+      "status": "FT",
       "league": "Liga Alef",
-      "time": "11:15"
+      "time": "90'"
     },
     {
       "homeTeam": "Al-Qadisiyah FC",
       "awayTeam": "Al-Fateh",
-      "homeScore": 0,
-      "awayScore": 0,
-      "status": "Not Started",
+      "homeScore": 2,
+      "awayScore": 1,
+      "status": "FT",
       "league": "Pro League",
-      "time": "11:40"
+      "time": "90'"
     },
     {
       "homeTeam": "Shkendija",
       "awayTeam": "Shkëndija Haraçinë",
-      "homeScore": 0,
-      "awayScore": 0,
-      "status": "Not Started",
+      "homeScore": 4,
+      "awayScore": 1,
+      "status": "FT",
       "league": "First League",
-      "time": "12:00"
-    },
-    {
-      "homeTeam": "Hapoel Petah Tikva",
-      "awayTeam": "Ironi Tiberias",
-      "homeScore": 0,
-      "awayScore": 0,
-      "status": "Not Started",
-      "league": "Ligat Ha'al",
-      "time": "12:00"
-    },
-    {
-      "homeTeam": "Tzeirey Tamra",
-      "awayTeam": "Maccabi Nujeidat Ahmed",
-      "homeScore": 0,
-      "awayScore": 0,
-      "status": "Not Started",
-      "league": "Liga Alef",
-      "time": "12:00"
-    },
-    {
-      "homeTeam": "Al Karkh",
-      "awayTeam": "Al Minaa Basra",
-      "homeScore": 0,
-      "awayScore": 0,
-      "status": "Not Started",
-      "league": "Iraqi League",
-      "time": "12:00"
-    },
-    {
-      "homeTeam": "Mombasa Elite",
-      "awayTeam": "3K",
-      "homeScore": 0,
-      "awayScore": 0,
-      "status": "Not Started",
-      "league": "FKF Premier League",
-      "time": "12:00"
-    },
-    {
-      "homeTeam": "Ulinzi Stars",
-      "awayTeam": "KCB",
-      "homeScore": 0,
-      "awayScore": 0,
-      "status": "Not Started",
-      "league": "FKF Premier League",
-      "time": "12:00"
-    },
-    {
-      "homeTeam": "3K",
-      "awayTeam": "Ulinzi Stars",
-      "homeScore": 0,
-      "awayScore": 0,
-      "status": "Not Started",
-      "league": "FKF Premier League",
-      "time": "PST"
-    },
-    {
-      "homeTeam": "APS Bomet",
-      "awayTeam": "Shabana",
-      "homeScore": 0,
-      "awayScore": 0,
-      "status": "Not Started",
-      "league": "FKF Premier League",
-      "time": "PST"
-    },
-    {
-      "homeTeam": "Bandari",
-      "awayTeam": "Homeboyz",
-      "homeScore": 0,
-      "awayScore": 0,
-      "status": "Not Started",
-      "league": "FKF Premier League",
-      "time": "PST"
-    },
-    {
-      "homeTeam": "GOR Mahia",
-      "awayTeam": "Tusker",
-      "homeScore": 0,
-      "awayScore": 0,
-      "status": "Not Started",
-      "league": "FKF Premier League",
-      "time": "PST"
-    },
-    {
-      "homeTeam": "KCB",
-      "awayTeam": "AFC Leopards",
-      "homeScore": 0,
-      "awayScore": 0,
-      "status": "Not Started",
-      "league": "FKF Premier League",
-      "time": "PST"
-    },
-    {
-      "homeTeam": "Mathare United",
-      "awayTeam": "Kenya Police",
-      "homeScore": 0,
-      "awayScore": 0,
-      "status": "Not Started",
-      "league": "FKF Premier League",
-      "time": "PST"
-    },
-    {
-      "homeTeam": "Murang'a SEAL",
-      "awayTeam": "Mombasa Elite",
-      "homeScore": 0,
-      "awayScore": 0,
-      "status": "Not Started",
-      "league": "FKF Premier League",
-      "time": "PST"
-    },
-    {
-      "homeTeam": "Nairobi United",
-      "awayTeam": "Migori Youth",
-      "homeScore": 0,
-      "awayScore": 0,
-      "status": "Not Started",
-      "league": "FKF Premier League",
-      "time": "PST"
-    },
-    {
-      "homeTeam": "Posta Rangers FC",
-      "awayTeam": "Mara Sugar",
-      "homeScore": 0,
-      "awayScore": 0,
-      "status": "Not Started",
-      "league": "FKF Premier League",
-      "time": "PST"
-    },
-    {
-      "homeTeam": "Corum U19",
-      "awayTeam": "Amedspor U19",
-      "homeScore": 0,
-      "awayScore": 0,
-      "status": "Not Started",
-      "league": "U19 league",
-      "time": "12:00"
-    },
-    {
-      "homeTeam": "CSM Adjud",
-      "awayTeam": "FC Bacău II",
-      "homeScore": 0,
-      "awayScore": 0,
-      "status": "Not Started",
-      "league": "Liga III - Serie 1",
-      "time": "12:00"
+      "time": "90'"
     }
   ],
-  "lastUpdated": "2026-12-11T01:47:17.543Z",
+  "lastUpdated": "2026-12-11T17:25:12.104Z",
   "source": "api-football",
   "totalMatches": 50,
-  "liveMatches": 2,
-  "finishedMatches": 0,
-  "upcomingMatches": 48,
+  "liveMatches": 15,
+  "finishedMatches": 33,
+  "upcomingMatches": 1,
   "apiCalls": 2
 }
