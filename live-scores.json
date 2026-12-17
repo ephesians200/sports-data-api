@@ -2,156 +2,48 @@
   "success": true,
   "matches": [
     {
-      "homeTeam": "Cape Town City",
-      "awayTeam": "University of Pretoria",
-      "homeScore": 0,
-      "awayScore": 0,
-      "status": "Live",
-      "league": "1st Division",
-      "time": "23'"
-    },
-    {
-      "homeTeam": "Sepahan FC",
-      "awayTeam": "Aluminium Arak",
-      "homeScore": 0,
-      "awayScore": 0,
-      "status": "Live",
-      "league": "Persian Gulf Pro League",
-      "time": "22'"
-    },
-    {
-      "homeTeam": "Persib Bandung",
-      "awayTeam": "Johor Darul Takzim FC",
-      "homeScore": 0,
-      "awayScore": 0,
-      "status": "Live",
-      "league": "ASEAN Club Championship",
-      "time": "53'"
-    },
-    {
-      "homeTeam": "El Dakhleya",
-      "awayTeam": "La Viena FC",
-      "homeScore": 0,
-      "awayScore": 1,
-      "status": "Live",
-      "league": "Second League",
-      "time": "61'"
-    },
-    {
-      "homeTeam": "Kahraba Ismailia",
-      "awayTeam": "Dayrout",
-      "homeScore": 2,
-      "awayScore": 0,
-      "status": "Live",
-      "league": "Second League",
-      "time": "56'"
-    },
-    {
-      "homeTeam": "Maleyet Kafr El Zayiat",
-      "awayTeam": "El Entag EL Harby",
-      "homeScore": 0,
-      "awayScore": 2,
-      "status": "Live",
-      "league": "Second League",
-      "time": "56'"
-    },
-    {
-      "homeTeam": "Pharco",
-      "awayTeam": "Tanta SC",
-      "homeScore": 0,
-      "awayScore": 0,
-      "status": "Live",
-      "league": "Second League",
-      "time": "58'"
-    },
-    {
-      "homeTeam": "Bandari",
-      "awayTeam": "Mara Sugar",
-      "homeScore": 1,
-      "awayScore": 0,
-      "status": "Live",
-      "league": "FKF Premier League",
-      "time": "90'"
-    },
-    {
-      "homeTeam": "Công An Nhân Dân",
-      "awayTeam": "Hai Phong",
-      "homeScore": 2,
-      "awayScore": 1,
-      "status": "Live",
-      "league": "V.League 1",
-      "time": "82'"
-    },
-    {
-      "homeTeam": "Shams Azar Qazvin",
-      "awayTeam": "Mes Shahr-e Babak",
-      "homeScore": 1,
-      "awayScore": 0,
-      "status": "Live",
-      "league": "Persian Gulf Pro League",
-      "time": "76'"
-    },
-    {
-      "homeTeam": "Perseden Denpasar",
-      "awayTeam": "Donggala United",
-      "homeScore": 1,
-      "awayScore": 0,
-      "status": "Live",
-      "league": "Liga Nusantara",
-      "time": "90'"
-    },
-    {
-      "homeTeam": "Spitfire FC",
-      "awayTeam": "Kisumu All Stars",
-      "homeScore": 2,
-      "awayScore": 1,
-      "status": "Live",
-      "league": "Super League",
-      "time": "90'"
-    },
-    {
-      "homeTeam": "3K",
-      "awayTeam": "Shabana",
-      "homeScore": 0,
-      "awayScore": 0,
-      "status": "Live",
-      "league": "FKF Premier League",
-      "time": "HT"
-    },
-    {
-      "homeTeam": "Mutondo Stars",
-      "awayTeam": "Green Buffaloes",
-      "homeScore": 2,
-      "awayScore": 1,
-      "status": "Live",
-      "league": "Super League",
-      "time": "HT"
-    },
-    {
-      "homeTeam": "BUL",
-      "awayTeam": "Maroons",
-      "homeScore": 0,
-      "awayScore": 0,
-      "status": "Live",
-      "league": "Premier League",
-      "time": "HT"
-    },
-    {
-      "homeTeam": "Ntugasaze",
-      "awayTeam": "Lugazi",
-      "homeScore": 0,
-      "awayScore": 0,
-      "status": "Live",
-      "league": "Premier League",
-      "time": "HT"
-    },
-    {
-      "homeTeam": "Al-Nahda",
-      "awayTeam": "Sohar",
+      "homeTeam": "Pamplona",
+      "awayTeam": "Cantolagua",
       "homeScore": 4,
       "awayScore": 0,
       "status": "Live",
-      "league": "Sultan Cup",
+      "league": "Tercera División RFEF - Group 15",
+      "time": "45'"
+    },
+    {
+      "homeTeam": "FC Andorra",
+      "awayTeam": "Tenerife",
+      "homeScore": 1,
+      "awayScore": 0,
+      "status": "Live",
+      "league": "Copa del Rey",
+      "time": "42'"
+    },
+    {
+      "homeTeam": "Cadiz",
+      "awayTeam": "Sporting Gijon",
+      "homeScore": 1,
+      "awayScore": 0,
+      "status": "Live",
+      "league": "Copa del Rey",
+      "time": "45'"
+    },
+    {
+      "homeTeam": "Kongsvinger",
+      "awayTeam": "Ham-Kam",
+      "homeScore": 1,
+      "awayScore": 1,
+      "status": "Live",
+      "league": "Eliteserien",
+      "time": "89'"
+    },
+    {
+      "homeTeam": "Excelsior '31",
+      "awayTeam": "NEC Nijmegen",
+      "homeScore": 2,
+      "awayScore": 1,
+      "status": "Live",
+      "league": "KNVB Beker",
       "time": "HT"
     },
     {
@@ -450,13 +342,121 @@
       "status": "FT",
       "league": "Persian Gulf Pro League",
       "time": "90'"
+    },
+    {
+      "homeTeam": "Shams Azar Qazvin",
+      "awayTeam": "Mes Shahr-e Babak",
+      "homeScore": 1,
+      "awayScore": 1,
+      "status": "FT",
+      "league": "Persian Gulf Pro League",
+      "time": "90'"
+    },
+    {
+      "homeTeam": "Persib Bandung",
+      "awayTeam": "Johor Darul Takzim FC",
+      "homeScore": 0,
+      "awayScore": 0,
+      "status": "FT",
+      "league": "ASEAN Club Championship",
+      "time": "90'"
+    },
+    {
+      "homeTeam": "Svay Rieng",
+      "awayTeam": "Home United",
+      "homeScore": 2,
+      "awayScore": 2,
+      "status": "FT",
+      "league": "ASEAN Club Championship",
+      "time": "90'"
+    },
+    {
+      "homeTeam": "Dewa United",
+      "awayTeam": "Isenmulang Kalteng",
+      "homeScore": 2,
+      "awayScore": 1,
+      "status": "FT",
+      "league": "Liga 1",
+      "time": "90'"
+    },
+    {
+      "homeTeam": "APS Bomet",
+      "awayTeam": "Tusker",
+      "homeScore": 1,
+      "awayScore": 0,
+      "status": "FT",
+      "league": "FKF Premier League",
+      "time": "90'"
+    },
+    {
+      "homeTeam": "Bandari",
+      "awayTeam": "Mara Sugar",
+      "homeScore": 1,
+      "awayScore": 0,
+      "status": "FT",
+      "league": "FKF Premier League",
+      "time": "90'"
+    },
+    {
+      "homeTeam": "Perseden Denpasar",
+      "awayTeam": "Donggala United",
+      "homeScore": 1,
+      "awayScore": 0,
+      "status": "FT",
+      "league": "Liga Nusantara",
+      "time": "90'"
+    },
+    {
+      "homeTeam": "Spitfire FC",
+      "awayTeam": "Kisumu All Stars",
+      "homeScore": 2,
+      "awayScore": 1,
+      "status": "FT",
+      "league": "Super League",
+      "time": "90'"
+    },
+    {
+      "homeTeam": "Naivas",
+      "awayTeam": "Nairobi City Stars",
+      "homeScore": 5,
+      "awayScore": 0,
+      "status": "FT",
+      "league": "Super League",
+      "time": "90'"
+    },
+    {
+      "homeTeam": "Công An Nhân Dân",
+      "awayTeam": "Hai Phong",
+      "homeScore": 3,
+      "awayScore": 1,
+      "status": "FT",
+      "league": "V.League 1",
+      "time": "90'"
+    },
+    {
+      "homeTeam": "El Dakhleya",
+      "awayTeam": "La Viena FC",
+      "homeScore": 0,
+      "awayScore": 2,
+      "status": "FT",
+      "league": "Second League",
+      "time": "90'"
+    },
+    {
+      "homeTeam": "Kahraba Ismailia",
+      "awayTeam": "Dayrout",
+      "homeScore": 3,
+      "awayScore": 0,
+      "status": "FT",
+      "league": "Second League",
+      "time": "90'"
     }
   ],
-  "lastUpdated": "2026-12-17T13:54:51.318Z",
+  "lastUpdated": "2026-12-17T18:46:11.224Z",
   "source": "api-football",
   "totalMatches": 50,
-  "liveMatches": 17,
-  "finishedMatches": 31,
+  "liveMatches": 5,
+  "finishedMatches": 43,
   "upcomingMatches": 2,
   "apiCalls": 2
 }
