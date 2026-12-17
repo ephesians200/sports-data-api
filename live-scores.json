@@ -4,20 +4,11 @@
     {
       "homeTeam": "Bucaramanga",
       "awayTeam": "Santa Fe",
-      "homeScore": 0,
-      "awayScore": 0,
-      "status": "Live",
-      "league": "Primera A",
-      "time": "11'"
-    },
-    {
-      "homeTeam": "Mineros Potosi",
-      "awayTeam": "ABB",
       "homeScore": 1,
       "awayScore": 3,
-      "status": "Live",
-      "league": "Primera División",
-      "time": "82'"
+      "status": "FT",
+      "league": "Primera A",
+      "time": "90'"
     },
     {
       "homeTeam": "Turks and Caicos Islands W",
@@ -49,11 +40,11 @@
     {
       "homeTeam": "CD Marathon",
       "awayTeam": "CD Olimpia",
-      "homeScore": 0,
-      "awayScore": 0,
-      "status": "Not Started",
+      "homeScore": 1,
+      "awayScore": 1,
+      "status": "FT",
       "league": "Liga Nacional",
-      "time": "02:00"
+      "time": "90'"
     },
     {
       "homeTeam": "Lao Toyota",
@@ -371,6 +362,15 @@
       "time": "12:00"
     },
     {
+      "homeTeam": "Naivas",
+      "awayTeam": "Nairobi City Stars",
+      "homeScore": 0,
+      "awayScore": 0,
+      "status": "Not Started",
+      "league": "Super League",
+      "time": "12:00"
+    },
+    {
       "homeTeam": "Công An Nhân Dân",
       "awayTeam": "Hai Phong",
       "homeScore": 0,
@@ -416,24 +416,6 @@
       "time": "12:30"
     },
     {
-      "homeTeam": "Team",
-      "awayTeam": "Haras El Hodood",
-      "homeScore": 0,
-      "awayScore": 0,
-      "status": "Not Started",
-      "league": "Second League",
-      "time": "12:30"
-    },
-    {
-      "homeTeam": "Naivas",
-      "awayTeam": "Nairobi City Stars",
-      "homeScore": 0,
-      "awayScore": 0,
-      "status": "Not Started",
-      "league": "Super League",
-      "time": "12:30"
-    },
-    {
       "homeTeam": "Al-Nahda",
       "awayTeam": "Sohar",
       "homeScore": 0,
@@ -450,13 +432,31 @@
       "status": "Not Started",
       "league": "FKF Premier League",
       "time": "13:00"
+    },
+    {
+      "homeTeam": "Mutondo Stars",
+      "awayTeam": "Green Buffaloes",
+      "homeScore": 0,
+      "awayScore": 0,
+      "status": "Not Started",
+      "league": "Super League",
+      "time": "13:00"
+    },
+    {
+      "homeTeam": "BUL",
+      "awayTeam": "Maroons",
+      "homeScore": 0,
+      "awayScore": 0,
+      "status": "Not Started",
+      "league": "Premier League",
+      "time": "13:00"
     }
   ],
-  "lastUpdated": "2026-12-17T00:41:00.669Z",
+  "lastUpdated": "2026-12-17T06:48:07.572Z",
   "source": "api-football",
   "totalMatches": 50,
-  "liveMatches": 2,
-  "finishedMatches": 0,
+  "liveMatches": 0,
+  "finishedMatches": 2,
   "upcomingMatches": 48,
   "apiCalls": 2
 }
