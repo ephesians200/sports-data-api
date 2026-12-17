@@ -2,49 +2,22 @@
   "success": true,
   "matches": [
     {
-      "homeTeam": "Pamplona",
-      "awayTeam": "Cantolagua",
-      "homeScore": 4,
-      "awayScore": 0,
-      "status": "Live",
-      "league": "Tercera División RFEF - Group 15",
-      "time": "45'"
-    },
-    {
-      "homeTeam": "FC Andorra",
-      "awayTeam": "Tenerife",
-      "homeScore": 1,
-      "awayScore": 0,
-      "status": "Live",
-      "league": "Copa del Rey",
-      "time": "42'"
-    },
-    {
-      "homeTeam": "Cadiz",
-      "awayTeam": "Sporting Gijon",
-      "homeScore": 1,
-      "awayScore": 0,
-      "status": "Live",
-      "league": "Copa del Rey",
-      "time": "45'"
-    },
-    {
-      "homeTeam": "Kongsvinger",
-      "awayTeam": "Ham-Kam",
-      "homeScore": 1,
+      "homeTeam": "Benfica",
+      "awayTeam": "Tondela",
+      "homeScore": 3,
       "awayScore": 1,
       "status": "Live",
-      "league": "Eliteserien",
-      "time": "89'"
+      "league": "Taça de Portugal",
+      "time": "90'"
     },
     {
-      "homeTeam": "Excelsior '31",
-      "awayTeam": "NEC Nijmegen",
+      "homeTeam": "Xelajú",
+      "awayTeam": "Municipal",
       "homeScore": 2,
       "awayScore": 1,
       "status": "Live",
-      "league": "KNVB Beker",
-      "time": "HT"
+      "league": "Liga Nacional",
+      "time": "71'"
     },
     {
       "homeTeam": "Bucaramanga",
@@ -450,13 +423,40 @@
       "status": "FT",
       "league": "Second League",
       "time": "90'"
+    },
+    {
+      "homeTeam": "Maleyet Kafr El Zayiat",
+      "awayTeam": "El Entag EL Harby",
+      "homeScore": 0,
+      "awayScore": 2,
+      "status": "FT",
+      "league": "Second League",
+      "time": "90'"
+    },
+    {
+      "homeTeam": "Pharco",
+      "awayTeam": "Tanta SC",
+      "homeScore": 0,
+      "awayScore": 0,
+      "status": "FT",
+      "league": "Second League",
+      "time": "90'"
+    },
+    {
+      "homeTeam": "Al-Nahda",
+      "awayTeam": "Sohar",
+      "homeScore": 5,
+      "awayScore": 0,
+      "status": "FT",
+      "league": "Sultan Cup",
+      "time": "90'"
     }
   ],
-  "lastUpdated": "2026-12-17T18:46:11.224Z",
+  "lastUpdated": "2026-12-17T22:37:36.929Z",
   "source": "api-football",
   "totalMatches": 50,
-  "liveMatches": 5,
-  "finishedMatches": 43,
+  "liveMatches": 2,
+  "finishedMatches": 46,
   "upcomingMatches": 2,
   "apiCalls": 2
 }
