@@ -2,235 +2,316 @@
   "success": true,
   "matches": [
     {
-      "homeTeam": "Olympique Akbou",
-      "awayTeam": "ES Setif",
-      "homeScore": 1,
-      "awayScore": 0,
+      "homeTeam": "De Graafschap",
+      "awayTeam": "Heracles",
+      "homeScore": 0,
+      "awayScore": 1,
       "status": "Live",
-      "league": "Ligue 1",
-      "time": "35'"
+      "league": "Eerste Divisie",
+      "time": "22'"
     },
     {
-      "homeTeam": "Bristol City U21",
-      "awayTeam": "Cardiff City U21",
+      "homeTeam": "Dordrecht",
+      "awayTeam": "Den Bosch",
       "homeScore": 0,
       "awayScore": 0,
       "status": "Live",
-      "league": "Professional Development League",
-      "time": "31'"
+      "league": "Eerste Divisie",
+      "time": "24'"
     },
     {
-      "homeTeam": "Al Qadsia",
-      "awayTeam": "Al Sahel",
-      "homeScore": 1,
-      "awayScore": 0,
-      "status": "Live",
-      "league": "Premier League",
-      "time": "6'"
-    },
-    {
-      "homeTeam": "Ittihad Al-Shorta",
-      "awayTeam": "Burgan",
+      "homeTeam": "FC Volendam",
+      "awayTeam": "Emmen",
       "homeScore": 0,
       "awayScore": 0,
       "status": "Live",
-      "league": "Division 1",
+      "league": "Eerste Divisie",
+      "time": "22'"
+    },
+    {
+      "homeTeam": "Helmond Sport",
+      "awayTeam": "Jong AZ",
+      "homeScore": 0,
+      "awayScore": 0,
+      "status": "Live",
+      "league": "Eerste Divisie",
+      "time": "21'"
+    },
+    {
+      "homeTeam": "MVV",
+      "awayTeam": "FC OSS",
+      "homeScore": 1,
+      "awayScore": 0,
+      "status": "Live",
+      "league": "Eerste Divisie",
+      "time": "21'"
+    },
+    {
+      "homeTeam": "NAC Breda",
+      "awayTeam": "Roda",
+      "homeScore": 1,
+      "awayScore": 0,
+      "status": "Live",
+      "league": "Eerste Divisie",
+      "time": "24'"
+    },
+    {
+      "homeTeam": "Waalwijk",
+      "awayTeam": "Jong Ajax",
+      "homeScore": 3,
+      "awayScore": 0,
+      "status": "Live",
+      "league": "Eerste Divisie",
+      "time": "23'"
+    },
+    {
+      "homeTeam": "Jong PSV U21",
+      "awayTeam": "FC Eindhoven",
+      "homeScore": 0,
+      "awayScore": 0,
+      "status": "Live",
+      "league": "Eerste Divisie",
+      "time": "23'"
+    },
+    {
+      "homeTeam": "Telstar",
+      "awayTeam": "Willem II",
+      "homeScore": 1,
+      "awayScore": 0,
+      "status": "Live",
+      "league": "Eredivisie",
+      "time": "22'"
+    },
+    {
+      "homeTeam": "FC Aarau",
+      "awayTeam": "FC Winterthur",
+      "homeScore": 0,
+      "awayScore": 0,
+      "status": "Live",
+      "league": "Challenge League",
       "time": "8'"
     },
     {
-      "homeTeam": "Azazga",
-      "awayTeam": "USM Annaba",
+      "homeTeam": "Genk W",
+      "awayTeam": "Standard Liege W",
+      "homeScore": 0,
+      "awayScore": 0,
+      "status": "Live",
+      "league": "Super League Women",
+      "time": "23'"
+    },
+    {
+      "homeTeam": "RSC Anderlecht II",
+      "awayTeam": "Seraing United",
+      "homeScore": 1,
+      "awayScore": 0,
+      "status": "Live",
+      "league": "Challenger Pro League",
+      "time": "22'"
+    },
+    {
+      "homeTeam": "Patro Eisden",
+      "awayTeam": "Excelsior Virton",
+      "homeScore": 0,
+      "awayScore": 0,
+      "status": "Live",
+      "league": "Challenger Pro League",
+      "time": "23'"
+    },
+    {
+      "homeTeam": "Conil",
+      "awayTeam": "Atlético Onubense",
+      "homeScore": 0,
+      "awayScore": 0,
+      "status": "Live",
+      "league": "Tercera División RFEF - Group 10",
+      "time": "27'"
+    },
+    {
+      "homeTeam": "Moralo",
+      "awayTeam": "Azuaga",
+      "homeScore": 1,
+      "awayScore": 0,
+      "status": "Live",
+      "league": "Tercera División RFEF - Group 14",
+      "time": "22'"
+    },
+    {
+      "homeTeam": "Burnley U21",
+      "awayTeam": "Middlesbrough U21",
+      "homeScore": 0,
+      "awayScore": 2,
+      "status": "Live",
+      "league": "Premier League 2 Division One",
+      "time": "25'"
+    },
+    {
+      "homeTeam": "Southampton U21",
+      "awayTeam": "Manchester United U21",
+      "homeScore": 0,
+      "awayScore": 2,
+      "status": "Live",
+      "league": "Premier League 2 Division One",
+      "time": "23'"
+    },
+    {
+      "homeTeam": "Stoke City U21",
+      "awayTeam": "Blackburn Rovers U21",
+      "homeScore": 0,
+      "awayScore": 1,
+      "status": "Live",
+      "league": "Premier League 2 Division One",
+      "time": "23'"
+    },
+    {
+      "homeTeam": "West Ham United U21",
+      "awayTeam": "Leeds United U21",
+      "homeScore": 2,
+      "awayScore": 0,
+      "status": "Live",
+      "league": "Premier League 2 Division One",
+      "time": "23'"
+    },
+    {
+      "homeTeam": "Arsenal U21",
+      "awayTeam": "Manchester City U21",
+      "homeScore": 1,
+      "awayScore": 0,
+      "status": "Live",
+      "league": "Premier League 2 Division One",
+      "time": "23'"
+    },
+    {
+      "homeTeam": "Leicester City U21",
+      "awayTeam": "Borussia Dortmund II",
+      "homeScore": 0,
+      "awayScore": 0,
+      "status": "Live",
+      "league": "Premier League International Cup",
+      "time": "23'"
+    },
+    {
+      "homeTeam": "ES Tunis",
+      "awayTeam": "Petro de Luanda",
+      "homeScore": 2,
+      "awayScore": 0,
+      "status": "Live",
+      "league": "CAF Champions League",
+      "time": "23'"
+    },
+    {
+      "homeTeam": "CR Belouizdad",
+      "awayTeam": "Maniema Union",
+      "homeScore": 0,
+      "awayScore": 0,
+      "status": "Live",
+      "league": "CAF Confederation Cup",
+      "time": "23'"
+    },
+    {
+      "homeTeam": "CFR 1907 Cluj",
+      "awayTeam": "Corvinul Hunedoara",
       "homeScore": 1,
       "awayScore": 1,
       "status": "Live",
-      "league": "Ligue 2",
-      "time": "31'"
+      "league": "Liga I",
+      "time": "63'"
     },
     {
-      "homeTeam": "MSP Batna",
-      "awayTeam": "Khroub",
-      "homeScore": 0,
-      "awayScore": 0,
-      "status": "Live",
-      "league": "Ligue 2",
-      "time": "29'"
-    },
-    {
-      "homeTeam": "Hapoel Acre",
-      "awayTeam": "Kafr Qasim",
-      "homeScore": 2,
-      "awayScore": 5,
-      "status": "Live",
-      "league": "Liga Leumit",
-      "time": "75'"
-    },
-    {
-      "homeTeam": "Hapoel Afula",
-      "awayTeam": "Maccabi Ahi Nazareth",
-      "homeScore": 0,
-      "awayScore": 0,
-      "status": "Live",
-      "league": "Liga Leumit",
-      "time": "73'"
-    },
-    {
-      "homeTeam": "Hapoel Rishon LeZion",
-      "awayTeam": "Maccabi Kiryat Gat",
+      "homeTeam": "Atlético Madrid II",
+      "awayTeam": "Algeciras",
       "homeScore": 1,
+      "awayScore": 1,
+      "status": "Live",
+      "league": "Primera División RFEF - Group 2",
+      "time": "62'"
+    },
+    {
+      "homeTeam": "Energie Cottbus",
+      "awayTeam": "Holstein Kiel",
+      "homeScore": 1,
+      "awayScore": 0,
+      "status": "Live",
+      "league": "2. Bundesliga",
+      "time": "90'"
+    },
+    {
+      "homeTeam": "1. FC Nürnberg",
+      "awayTeam": "VfL Osnabrück",
+      "homeScore": 2,
+      "awayScore": 2,
+      "status": "Live",
+      "league": "2. Bundesliga",
+      "time": "90'"
+    },
+    {
+      "homeTeam": "FC Viktoria Köln",
+      "awayTeam": "Waldhof Mannheim",
+      "homeScore": 1,
+      "awayScore": 0,
+      "status": "Live",
+      "league": "3. Liga",
+      "time": "67'"
+    },
+    {
+      "homeTeam": "Eintracht Frankfurt W",
+      "awayTeam": "SC Freiburg W",
+      "homeScore": 3,
+      "awayScore": 0,
+      "status": "Live",
+      "league": "Frauen Bundesliga",
+      "time": "90'"
+    },
+    {
+      "homeTeam": "Estoril U23",
+      "awayTeam": "Benfica U23",
+      "homeScore": 0,
+      "awayScore": 0,
+      "status": "Live",
+      "league": "Liga Revelação U23",
+      "time": "64'"
+    },
+    {
+      "homeTeam": "Rapperswil",
+      "awayTeam": "Étoile Carouge",
+      "homeScore": 1,
+      "awayScore": 1,
+      "status": "Live",
+      "league": "Challenge League",
+      "time": "HT"
+    },
+    {
+      "homeTeam": "Stade Nyonnais",
+      "awayTeam": "Yverdon Sport",
+      "homeScore": 2,
       "awayScore": 4,
       "status": "Live",
-      "league": "Liga Leumit",
-      "time": "74'"
+      "league": "Challenge League",
+      "time": "HT"
     },
     {
-      "homeTeam": "Hapoel Ra'anana",
-      "awayTeam": "Maccabi Herzliya",
+      "homeTeam": "FC WIL 1900",
+      "awayTeam": "Stade Lausanne-Ouchy",
+      "homeScore": 1,
+      "awayScore": 1,
+      "status": "Live",
+      "league": "Challenge League",
+      "time": "HT"
+    },
+    {
+      "homeTeam": "Diarra",
+      "awayTeam": "Derby Academie",
       "homeScore": 0,
       "awayScore": 0,
       "status": "Live",
-      "league": "Liga Leumit",
-      "time": "76'"
-    },
-    {
-      "homeTeam": "Maccabi Bnei Raina",
-      "awayTeam": "Kiryat Yam SC",
-      "homeScore": 1,
-      "awayScore": 0,
-      "status": "Live",
-      "league": "Liga Leumit",
-      "time": "77'"
-    },
-    {
-      "homeTeam": "El Mansura",
-      "awayTeam": "Proxy",
-      "homeScore": 2,
-      "awayScore": 1,
-      "status": "Live",
-      "league": "Second League",
-      "time": "89'"
-    },
-    {
-      "homeTeam": "Masar",
-      "awayTeam": "AL Nasr SC",
-      "homeScore": 2,
-      "awayScore": 0,
-      "status": "Live",
-      "league": "Second League",
-      "time": "90'"
-    },
-    {
-      "homeTeam": "Tersana",
-      "awayTeam": "Ismaily SC",
-      "homeScore": 1,
-      "awayScore": 0,
-      "status": "Live",
-      "league": "Second League",
-      "time": "90'"
-    },
-    {
-      "homeTeam": "Itesalat",
-      "awayTeam": "Mega Sport",
-      "homeScore": 1,
-      "awayScore": 1,
-      "status": "Live",
-      "league": "Second League",
-      "time": "90'"
-    },
-    {
-      "homeTeam": "Imigresen",
-      "awayTeam": "DPMM FC Brunei",
-      "homeScore": 2,
-      "awayScore": 0,
-      "status": "Live",
-      "league": "Super League",
-      "time": "71'"
-    },
-    {
-      "homeTeam": "Al Khaleej Saihat",
-      "awayTeam": "Al Diriyah",
-      "homeScore": 1,
-      "awayScore": 5,
-      "status": "Live",
-      "league": "Pro League",
-      "time": "72'"
-    },
-    {
-      "homeTeam": "Sunderland U18",
-      "awayTeam": "Derby County U18",
-      "homeScore": 0,
-      "awayScore": 1,
-      "status": "Live",
-      "league": "U18 Premier League - North",
-      "time": "65'"
-    },
-    {
-      "homeTeam": "Kataka",
-      "awayTeam": "Kigezi HomeBoyz",
-      "homeScore": 1,
-      "awayScore": 2,
-      "status": "Live",
-      "league": "Premier League",
-      "time": "76'"
-    },
-    {
-      "homeTeam": "NEC",
-      "awayTeam": "Entebbe UPPC",
-      "homeScore": 1,
-      "awayScore": 1,
-      "status": "Live",
-      "league": "Premier League",
-      "time": "74'"
-    },
-    {
-      "homeTeam": "URA",
-      "awayTeam": "Mbarara City",
-      "homeScore": 4,
-      "awayScore": 1,
-      "status": "Live",
-      "league": "Premier League",
-      "time": "77'"
-    },
-    {
-      "homeTeam": "Al Hamriyah",
-      "awayTeam": "Emirates Club",
-      "homeScore": 1,
-      "awayScore": 2,
-      "status": "Live",
-      "league": "Division 1",
-      "time": "87'"
-    },
-    {
-      "homeTeam": "Dibba Al Hisn",
-      "awayTeam": "Al Arabi",
-      "homeScore": 0,
-      "awayScore": 2,
-      "status": "Live",
-      "league": "Division 1",
-      "time": "85'"
-    },
-    {
-      "homeTeam": "Esteghlal FC",
-      "awayTeam": "Fajr Sepasi",
-      "homeScore": 0,
-      "awayScore": 0,
-      "status": "Live",
-      "league": "Persian Gulf Pro League",
-      "time": "87'"
-    },
-    {
-      "homeTeam": "Hay Al Amir",
-      "awayTeam": "Al Ramtha",
-      "homeScore": 1,
-      "awayScore": 4,
-      "status": "Live",
-      "league": "Cup",
-      "time": "77'"
+      "league": "Première Division",
+      "time": "HT"
     }
   ],
-  "lastUpdated": "2026-12-18T14:32:51.649Z",
+  "lastUpdated": "2026-12-18T19:23:41.599Z",
   "source": "api-football",
-  "totalMatches": 25,
-  "liveMatches": 25,
+  "totalMatches": 34,
+  "liveMatches": 34,
   "finishedMatches": 0,
   "upcomingMatches": 0,
   "apiCalls": 2
