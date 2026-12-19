@@ -2,460 +2,199 @@
   "success": true,
   "matches": [
     {
-      "homeTeam": "HNK Rijeka",
-      "awayTeam": "NK Slaven Belupo",
+      "homeTeam": "Utrecht",
+      "awayTeam": "Heerenveen",
+      "homeScore": 0,
+      "awayScore": 0,
+      "status": "Live",
+      "league": "Eredivisie",
+      "time": "42'"
+    },
+    {
+      "homeTeam": "Almeria",
+      "awayTeam": "Valladolid",
+      "homeScore": 0,
+      "awayScore": 3,
+      "status": "Live",
+      "league": "Segunda División",
+      "time": "44'"
+    },
+    {
+      "homeTeam": "Barcelona",
+      "awayTeam": "Real Sociedad",
       "homeScore": 2,
       "awayScore": 0,
       "status": "Live",
-      "league": "HNL",
-      "time": "45'"
-    },
-    {
-      "homeTeam": "AC Milan",
-      "awayTeam": "Como",
-      "homeScore": 1,
-      "awayScore": 0,
-      "status": "Live",
-      "league": "Serie A",
-      "time": "45'"
-    },
-    {
-      "homeTeam": "SC Kriens",
-      "awayTeam": "Neuchatel Xamax FC",
-      "homeScore": 1,
-      "awayScore": 1,
-      "status": "Live",
-      "league": "Challenge League",
-      "time": "44'"
-    },
-    {
-      "homeTeam": "Grasshoppers",
-      "awayTeam": "FC Luzern",
-      "homeScore": 1,
-      "awayScore": 2,
-      "status": "Live",
-      "league": "Super League",
-      "time": "44'"
-    },
-    {
-      "homeTeam": "Lausanne",
-      "awayTeam": "FC ST. Gallen",
-      "homeScore": 1,
-      "awayScore": 1,
-      "status": "Live",
-      "league": "Super League",
-      "time": "45'"
-    },
-    {
-      "homeTeam": "Maccabi Netanya",
-      "awayTeam": "Beitar Jerusalem",
-      "homeScore": 0,
-      "awayScore": 1,
-      "status": "Live",
-      "league": "Ligat Ha'al",
-      "time": "15'"
-    },
-    {
-      "homeTeam": "RAAL La Louviere W",
-      "awayTeam": "Anderlecht W",
-      "homeScore": 0,
-      "awayScore": 0,
-      "status": "Live",
-      "league": "Super League Women",
-      "time": "45'"
-    },
-    {
-      "homeTeam": "Liverpool",
-      "awayTeam": "Tottenham",
-      "homeScore": 0,
-      "awayScore": 0,
-      "status": "Live",
-      "league": "Premier League",
-      "time": "16'"
-    },
-    {
-      "homeTeam": "Cercle Brugge",
-      "awayTeam": "Zulte Waregem",
-      "homeScore": 0,
-      "awayScore": 0,
-      "status": "Live",
-      "league": "Jupiler Pro League",
-      "time": "29'"
-    },
-    {
-      "homeTeam": "Ujpest",
-      "awayTeam": "Ferencvarosi TC",
-      "homeScore": 0,
-      "awayScore": 0,
-      "status": "Live",
-      "league": "NB I",
-      "time": "15'"
-    },
-    {
-      "homeTeam": "FC Botosani",
-      "awayTeam": "FCSB",
-      "homeScore": 0,
-      "awayScore": 0,
-      "status": "Live",
-      "league": "Liga I",
-      "time": "45'"
-    },
-    {
-      "homeTeam": "Burgos",
-      "awayTeam": "Girona",
-      "homeScore": 0,
-      "awayScore": 0,
-      "status": "Live",
-      "league": "Segunda División",
-      "time": "17'"
-    },
-    {
-      "homeTeam": "Real Sociedad II",
-      "awayTeam": "Cordoba",
-      "homeScore": 1,
-      "awayScore": 0,
-      "status": "Live",
-      "league": "Segunda División",
-      "time": "16'"
-    },
-    {
-      "homeTeam": "Osasuna",
-      "awayTeam": "Villarreal",
-      "homeScore": 1,
-      "awayScore": 1,
-      "status": "Live",
       "league": "La Liga",
-      "time": "15'"
+      "time": "41'"
     },
     {
-      "homeTeam": "Sestao River",
-      "awayTeam": "Portugalete",
-      "homeScore": 0,
+      "homeTeam": "Lugo",
+      "awayTeam": "Barakaldo",
+      "homeScore": 2,
       "awayScore": 0,
       "status": "Live",
-      "league": "Segunda División RFEF - Group 1",
+      "league": "Primera División RFEF - Group 1",
       "time": "43'"
     },
     {
-      "homeTeam": "RB Leipzig",
-      "awayTeam": "Borussia Dortmund",
-      "homeScore": 1,
-      "awayScore": 0,
+      "homeTeam": "Arouca",
+      "awayTeam": "Casa Pia",
+      "homeScore": 0,
+      "awayScore": 1,
       "status": "Live",
-      "league": "Bundesliga",
-      "time": "15'"
+      "league": "Primeira Liga",
+      "time": "13'"
     },
     {
-      "homeTeam": "Le Havre W",
-      "awayTeam": "Toulouse W",
-      "homeScore": 0,
-      "awayScore": 0,
-      "status": "Live",
-      "league": "Feminine Division 1",
-      "time": "36'"
-    },
-    {
-      "homeTeam": "Nantes W",
-      "awayTeam": "Saint-Malo W",
-      "homeScore": 0,
+      "homeTeam": "Lyon W",
+      "awayTeam": "FC Fleury 91 W",
+      "homeScore": 4,
       "awayScore": 0,
       "status": "Live",
       "league": "Feminine Division 1",
       "time": "45'"
     },
     {
-      "homeTeam": "Lens W",
-      "awayTeam": "Paris FC W",
+      "homeTeam": "Sporting Braga W",
+      "awayTeam": "Vitoria Guimaraes W",
       "homeScore": 1,
       "awayScore": 0,
       "status": "Live",
-      "league": "Feminine Division 1",
-      "time": "45'"
-    },
-    {
-      "homeTeam": "Altrincham",
-      "awayTeam": "Boreham Wood",
-      "homeScore": 1,
-      "awayScore": 0,
-      "status": "Live",
-      "league": "National League",
-      "time": "15'"
-    },
-    {
-      "homeTeam": "Forest Green",
-      "awayTeam": "Scunthorpe",
-      "homeScore": 0,
-      "awayScore": 0,
-      "status": "Live",
-      "league": "National League",
-      "time": "15'"
-    },
-    {
-      "homeTeam": "Worthing",
-      "awayTeam": "Gateshead",
-      "homeScore": 0,
-      "awayScore": 0,
-      "status": "Live",
-      "league": "National League",
-      "time": "16'"
-    },
-    {
-      "homeTeam": "Asteras Tripolis",
-      "awayTeam": "PAOK",
-      "homeScore": 0,
-      "awayScore": 0,
-      "status": "Live",
-      "league": "Super League 1",
-      "time": "15'"
-    },
-    {
-      "homeTeam": "Anorthosis",
-      "awayTeam": "Apollon Limassol",
-      "homeScore": 1,
-      "awayScore": 0,
-      "status": "Live",
-      "league": "1. Division",
+      "league": "1a Divisão - Women",
       "time": "44'"
     },
     {
-      "homeTeam": "Gijón Industrial",
-      "awayTeam": "Colunga",
+      "homeTeam": "Saint-Pierre Milizac",
+      "awayTeam": "Paris Saint Germain",
       "homeScore": 0,
-      "awayScore": 1,
+      "awayScore": 2,
       "status": "Live",
-      "league": "Tercera División RFEF - Group 2",
-      "time": "14'"
+      "league": "Coupe de France",
+      "time": "45'"
     },
     {
-      "homeTeam": "Beasain",
-      "awayTeam": "Real Sociedad III",
-      "homeScore": 0,
-      "awayScore": 0,
-      "status": "Live",
-      "league": "Tercera División RFEF - Group 4",
-      "time": "40'"
-    },
-    {
-      "homeTeam": "Eibar III",
-      "awayTeam": "Amurrio Club",
+      "homeTeam": "Deportivo Madryn",
+      "awayTeam": "Colon Santa Fe",
       "homeScore": 1,
       "awayScore": 0,
       "status": "Live",
-      "league": "Tercera División RFEF - Group 4",
-      "time": "40'"
-    },
-    {
-      "homeTeam": "Vilanova",
-      "awayTeam": "Atlètic Lleida",
-      "homeScore": 0,
-      "awayScore": 1,
-      "status": "Live",
-      "league": "Tercera División RFEF - Group 5",
-      "time": "17'"
-    },
-    {
-      "homeTeam": "Buñol",
-      "awayTeam": "Torrellano",
-      "homeScore": 0,
-      "awayScore": 0,
-      "status": "Live",
-      "league": "Tercera División RFEF - Group 6",
-      "time": "39'"
-    },
-    {
-      "homeTeam": "Colonia Moscardó",
-      "awayTeam": "Alcobendas Sport",
-      "homeScore": 2,
-      "awayScore": 0,
-      "status": "Live",
-      "league": "Tercera División RFEF - Group 7",
-      "time": "45'"
-    },
-    {
-      "homeTeam": "Anaza",
-      "awayTeam": "Unión Sur Yaiza",
-      "homeScore": 0,
-      "awayScore": 0,
-      "status": "Live",
-      "league": "Tercera División RFEF - Group 12",
-      "time": "40'"
-    },
-    {
-      "homeTeam": "San Bartolomé",
-      "awayTeam": "Real Unión de Tenerife",
-      "homeScore": 0,
-      "awayScore": 0,
-      "status": "Live",
-      "league": "Tercera División RFEF - Group 12",
-      "time": "39'"
-    },
-    {
-      "homeTeam": "Villaverde Norte",
-      "awayTeam": "Laguna de Duero",
-      "homeScore": 0,
-      "awayScore": 0,
-      "status": "Live",
-      "league": "Tercera División RFEF - Group 12",
+      "league": "Primera Nacional",
       "time": "13'"
     },
     {
-      "homeTeam": "Gazte Berriak",
-      "awayTeam": "Txantrea",
+      "homeTeam": "ASA",
+      "awayTeam": "Acadêmica Vitória",
+      "homeScore": 0,
+      "awayScore": 0,
+      "status": "Live",
+      "league": "Friendlies Clubs",
+      "time": "32'"
+    },
+    {
+      "homeTeam": "Almere City FC",
+      "awayTeam": "Vitesse",
       "homeScore": 0,
       "awayScore": 1,
       "status": "Live",
-      "league": "Tercera División RFEF - Group 15",
-      "time": "45'"
-    },
-    {
-      "homeTeam": "Yagüe",
-      "awayTeam": "Comillas",
-      "homeScore": 1,
-      "awayScore": 0,
-      "status": "Live",
-      "league": "Tercera División RFEF - Group 16",
-      "time": "13'"
-    },
-    {
-      "homeTeam": "Caspe",
-      "awayTeam": "Robres",
-      "homeScore": 0,
-      "awayScore": 0,
-      "status": "Live",
-      "league": "Tercera División RFEF - Group 17",
-      "time": "13'"
-    },
-    {
-      "homeTeam": "Tzeirey Tira",
-      "awayTeam": "Hapoel Ramat HaSharon",
-      "homeScore": 0,
-      "awayScore": 1,
-      "status": "Live",
-      "league": "Liga Alef",
-      "time": "13'"
-    },
-    {
-      "homeTeam": "Ikorodu City",
-      "awayTeam": "Nasarawa United",
-      "homeScore": 0,
-      "awayScore": 0,
-      "status": "Live",
-      "league": "NPFL",
-      "time": "45'"
-    },
-    {
-      "homeTeam": "Châteaubriant",
-      "awayTeam": "Stade Brestois 29",
-      "homeScore": 0,
-      "awayScore": 0,
-      "status": "Live",
-      "league": "Coupe de France",
-      "time": "44'"
-    },
-    {
-      "homeTeam": "Union Cosnoise",
-      "awayTeam": "Auxerre",
-      "homeScore": 0,
-      "awayScore": 0,
-      "status": "Live",
-      "league": "Coupe de France",
-      "time": "45'"
-    },
-    {
-      "homeTeam": "Lannion",
-      "awayTeam": "Le Mans",
-      "homeScore": 0,
-      "awayScore": 0,
-      "status": "Live",
-      "league": "Coupe de France",
-      "time": "45'"
-    },
-    {
-      "homeTeam": "Racing Colombes 92",
-      "awayTeam": "Le Havre",
-      "homeScore": 0,
-      "awayScore": 0,
-      "status": "Live",
-      "league": "Coupe de France",
-      "time": "45'"
-    },
-    {
-      "homeTeam": "Saint Paul en Jarez",
-      "awayTeam": "Estac Troyes",
-      "homeScore": 0,
-      "awayScore": 3,
-      "status": "Live",
-      "league": "Coupe de France",
-      "time": "45'"
-    },
-    {
-      "homeTeam": "DSC",
-      "awayTeam": "Wally Daan",
-      "homeScore": 0,
-      "awayScore": 1,
-      "status": "Live",
-      "league": "Ligue 1",
-      "time": "45'"
-    },
-    {
-      "homeTeam": "Ironi Tiberias",
-      "awayTeam": "Ironi Kiryat Shmona",
-      "homeScore": 0,
-      "awayScore": 2,
-      "status": "Live",
-      "league": "Ligat Ha'al",
-      "time": "89'"
-    },
-    {
-      "homeTeam": "Maccabi Petah Tikva",
-      "awayTeam": "Bnei Sakhnin",
-      "homeScore": 2,
-      "awayScore": 2,
-      "status": "Live",
-      "league": "Ligat Ha'al",
-      "time": "89'"
-    },
-    {
-      "homeTeam": "Gernika",
-      "awayTeam": "Compostela",
-      "homeScore": 2,
-      "awayScore": 2,
-      "status": "Live",
-      "league": "Segunda División RFEF - Group 1",
+      "league": "Eerste Divisie",
       "time": "88'"
     },
     {
-      "homeTeam": "Elche II",
-      "awayTeam": "La Nucía",
+      "homeTeam": "Club Brugge II",
+      "awayTeam": "Francs Borains",
       "homeScore": 0,
-      "awayScore": 3,
+      "awayScore": 2,
       "status": "Live",
-      "league": "Segunda División RFEF - Group 3",
-      "time": "90'"
+      "league": "Challenger Pro League",
+      "time": "85'"
     },
     {
-      "homeTeam": "Yeclano",
-      "awayTeam": "Lorca Deportiva",
+      "homeTeam": "VfL Bochum",
+      "awayTeam": "1. FC Magdeburg",
+      "homeScore": 0,
+      "awayScore": 1,
+      "status": "Live",
+      "league": "2. Bundesliga",
+      "time": "55'"
+    },
+    {
+      "homeTeam": "Renaissance Berkane",
+      "awayTeam": "Simba",
+      "homeScore": 1,
+      "awayScore": 0,
+      "status": "Live",
+      "league": "CAF Champions League",
+      "time": "86'"
+    },
+    {
+      "homeTeam": "Maghreb Fès",
+      "awayTeam": "Horoya",
+      "homeScore": 3,
+      "awayScore": 0,
+      "status": "Live",
+      "league": "CAF Champions League",
+      "time": "86'"
+    },
+    {
+      "homeTeam": "Durban City",
+      "awayTeam": "Al Ahli Tripoli",
+      "homeScore": 0,
+      "awayScore": 5,
+      "status": "Live",
+      "league": "CAF Confederation Cup",
+      "time": "87'"
+    },
+    {
+      "homeTeam": "FAR Rabat",
+      "awayTeam": "Azam",
+      "homeScore": 0,
+      "awayScore": 0,
+      "status": "Live",
+      "league": "CAF Confederation Cup",
+      "time": "85'"
+    },
+    {
+      "homeTeam": "AS Roma",
+      "awayTeam": "Juventus",
+      "homeScore": 0,
+      "awayScore": 2,
+      "status": "Live",
+      "league": "Serie A",
+      "time": "HT"
+    },
+    {
+      "homeTeam": "Charleroi",
+      "awayTeam": "Genk",
       "homeScore": 1,
       "awayScore": 1,
       "status": "Live",
-      "league": "Segunda División RFEF - Group 3",
-      "time": "56'"
+      "league": "Jupiler Pro League",
+      "time": "HT"
     },
     {
-      "homeTeam": "SS Reyes",
-      "awayTeam": "Guadalajara",
+      "homeTeam": "Lommel United",
+      "awayTeam": "RAAL La Louvière",
       "homeScore": 1,
-      "awayScore": 2,
+      "awayScore": 1,
       "status": "Live",
-      "league": "Segunda División RFEF - Group 5",
-      "time": "88'"
+      "league": "Jupiler Pro League",
+      "time": "HT"
+    },
+    {
+      "homeTeam": "Tamworth",
+      "awayTeam": "Hartlepool",
+      "homeScore": 1,
+      "awayScore": 1,
+      "status": "Live",
+      "league": "National League",
+      "time": "HT"
     }
   ],
-  "lastUpdated": "2026-12-19T17:45:52.300Z",
+  "lastUpdated": "2026-12-19T20:45:13.297Z",
   "source": "api-football",
-  "totalMatches": 50,
-  "liveMatches": 50,
+  "totalMatches": 21,
+  "liveMatches": 21,
   "finishedMatches": 0,
   "upcomingMatches": 0,
   "apiCalls": 2
