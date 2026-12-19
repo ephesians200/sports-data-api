@@ -2,13 +2,94 @@
   "success": true,
   "matches": [
     {
-      "homeTeam": "Defence Force",
-      "awayTeam": "Club Sando",
+      "homeTeam": "Gamba Osaka",
+      "awayTeam": "Machida Zelvia",
       "homeScore": 0,
       "awayScore": 0,
       "status": "Live",
-      "league": "Pro League",
-      "time": "83'"
+      "league": "J1 League",
+      "time": "13'"
+    },
+    {
+      "homeTeam": "Kawasaki Frontale",
+      "awayTeam": "Kashiwa Reysol",
+      "homeScore": 0,
+      "awayScore": 0,
+      "status": "Live",
+      "league": "J1 League",
+      "time": "13'"
+    },
+    {
+      "homeTeam": "Eastern",
+      "awayTeam": "Warriors",
+      "homeScore": 0,
+      "awayScore": 0,
+      "status": "Live",
+      "league": "Premier League",
+      "time": "16'"
+    },
+    {
+      "homeTeam": "Avispa Fukuoka",
+      "awayTeam": "Shimizu S-pulse",
+      "homeScore": 1,
+      "awayScore": 1,
+      "status": "Live",
+      "league": "J1 League",
+      "time": "88'"
+    },
+    {
+      "homeTeam": "Kashima",
+      "awayTeam": "Tokyo Verdy",
+      "homeScore": 2,
+      "awayScore": 0,
+      "status": "Live",
+      "league": "J1 League",
+      "time": "56'"
+    },
+    {
+      "homeTeam": "Vissel Kobe",
+      "awayTeam": "Yokohama F. Marinos",
+      "homeScore": 2,
+      "awayScore": 1,
+      "status": "Live",
+      "league": "J1 League",
+      "time": "56'"
+    },
+    {
+      "homeTeam": "V-varen Nagasaki",
+      "awayTeam": "Urawa",
+      "homeScore": 1,
+      "awayScore": 1,
+      "status": "Live",
+      "league": "J1 League",
+      "time": "86'"
+    },
+    {
+      "homeTeam": "Brisbane Roar",
+      "awayTeam": "Western Sydney Wanderers",
+      "homeScore": 0,
+      "awayScore": 0,
+      "status": "Live",
+      "league": "A-League",
+      "time": "59'"
+    },
+    {
+      "homeTeam": "Canberra United W",
+      "awayTeam": "Newcastle Jets FC W",
+      "homeScore": 1,
+      "awayScore": 0,
+      "status": "Live",
+      "league": "A-League Women",
+      "time": "61'"
+    },
+    {
+      "homeTeam": "Melbourne City W",
+      "awayTeam": "Melbourne Victory W",
+      "homeScore": 0,
+      "awayScore": 1,
+      "status": "Live",
+      "league": "A-League Women",
+      "time": "58'"
     },
     {
       "homeTeam": "Point Fortin",
@@ -20,166 +101,85 @@
       "time": "90'"
     },
     {
-      "homeTeam": "Dakota",
-      "awayTeam": "Nacional",
+      "homeTeam": "Defence Force",
+      "awayTeam": "Club Sando",
       "homeScore": 0,
       "awayScore": 0,
-      "status": "Not Started",
+      "status": "FT",
+      "league": "Pro League",
+      "time": "90'"
+    },
+    {
+      "homeTeam": "Dakota",
+      "awayTeam": "Nacional",
+      "homeScore": 6,
+      "awayScore": 0,
+      "status": "FT",
       "league": "Division di Honor",
-      "time": "24:30"
+      "time": "90'"
     },
     {
       "homeTeam": "Vancouver Whitecaps",
       "awayTeam": "New England Revolution",
-      "homeScore": 0,
+      "homeScore": 1,
       "awayScore": 0,
-      "status": "Not Started",
+      "status": "FT",
       "league": "Major League Soccer",
-      "time": "02:00"
+      "time": "90'"
     },
     {
       "homeTeam": "Monterrey W",
       "awayTeam": "América W",
-      "homeScore": 0,
-      "awayScore": 0,
-      "status": "Not Started",
+      "homeScore": 2,
+      "awayScore": 4,
+      "status": "FT",
       "league": "Liga MX Femenil",
-      "time": "02:00"
+      "time": "90'"
     },
     {
       "homeTeam": "JEF United Chiba",
       "awayTeam": "Cerezo Osaka",
-      "homeScore": 0,
+      "homeScore": 1,
       "awayScore": 0,
-      "status": "Not Started",
+      "status": "FT",
       "league": "J1 League",
-      "time": "04:00"
+      "time": "90'"
     },
     {
       "homeTeam": "Kyoto Sanga",
       "awayTeam": "Fagiano Okayama",
-      "homeScore": 0,
-      "awayScore": 0,
-      "status": "Not Started",
+      "homeScore": 5,
+      "awayScore": 1,
+      "status": "FT",
       "league": "J1 League",
-      "time": "04:00"
+      "time": "90'"
     },
     {
       "homeTeam": "Wellington Phoenix",
       "awayTeam": "Auckland",
-      "homeScore": 0,
-      "awayScore": 0,
-      "status": "Not Started",
+      "homeScore": 1,
+      "awayScore": 3,
+      "status": "FT",
       "league": "A-League",
-      "time": "04:00"
+      "time": "90'"
     },
     {
       "homeTeam": "Mito Hollyhock",
       "awayTeam": "FC Tokyo",
       "homeScore": 0,
       "awayScore": 0,
-      "status": "Not Started",
+      "status": "FT",
       "league": "J1 League",
-      "time": "05:00"
+      "time": "90'"
     },
     {
       "homeTeam": "Nagoya Grampus",
       "awayTeam": "Sanfrecce Hiroshima",
       "homeScore": 0,
-      "awayScore": 0,
-      "status": "Not Started",
+      "awayScore": 4,
+      "status": "FT",
       "league": "J1 League",
-      "time": "05:00"
-    },
-    {
-      "homeTeam": "Avispa Fukuoka",
-      "awayTeam": "Shimizu S-pulse",
-      "homeScore": 0,
-      "awayScore": 0,
-      "status": "Not Started",
-      "league": "J1 League",
-      "time": "05:30"
-    },
-    {
-      "homeTeam": "V-varen Nagasaki",
-      "awayTeam": "Urawa",
-      "homeScore": 0,
-      "awayScore": 0,
-      "status": "Not Started",
-      "league": "J1 League",
-      "time": "05:30"
-    },
-    {
-      "homeTeam": "Melbourne City W",
-      "awayTeam": "Melbourne Victory W",
-      "homeScore": 0,
-      "awayScore": 0,
-      "status": "Not Started",
-      "league": "A-League Women",
-      "time": "05:55"
-    },
-    {
-      "homeTeam": "Kashima",
-      "awayTeam": "Tokyo Verdy",
-      "homeScore": 0,
-      "awayScore": 0,
-      "status": "Not Started",
-      "league": "J1 League",
-      "time": "06:00"
-    },
-    {
-      "homeTeam": "Vissel Kobe",
-      "awayTeam": "Yokohama F. Marinos",
-      "homeScore": 0,
-      "awayScore": 0,
-      "status": "Not Started",
-      "league": "J1 League",
-      "time": "06:00"
-    },
-    {
-      "homeTeam": "Brisbane Roar",
-      "awayTeam": "Western Sydney Wanderers",
-      "homeScore": 0,
-      "awayScore": 0,
-      "status": "Not Started",
-      "league": "A-League",
-      "time": "06:00"
-    },
-    {
-      "homeTeam": "Canberra United W",
-      "awayTeam": "Newcastle Jets FC W",
-      "homeScore": 0,
-      "awayScore": 0,
-      "status": "Not Started",
-      "league": "A-League Women",
-      "time": "06:00"
-    },
-    {
-      "homeTeam": "Gamba Osaka",
-      "awayTeam": "Machida Zelvia",
-      "homeScore": 0,
-      "awayScore": 0,
-      "status": "Not Started",
-      "league": "J1 League",
-      "time": "07:00"
-    },
-    {
-      "homeTeam": "Kawasaki Frontale",
-      "awayTeam": "Kashiwa Reysol",
-      "homeScore": 0,
-      "awayScore": 0,
-      "status": "Not Started",
-      "league": "J1 League",
-      "time": "07:00"
-    },
-    {
-      "homeTeam": "Eastern",
-      "awayTeam": "Warriors",
-      "homeScore": 0,
-      "awayScore": 0,
-      "status": "Not Started",
-      "league": "Premier League",
-      "time": "07:00"
+      "time": "90'"
     },
     {
       "homeTeam": "LCS",
@@ -452,11 +452,11 @@
       "time": "10:00"
     }
   ],
-  "lastUpdated": "2026-12-19T01:52:39.718Z",
+  "lastUpdated": "2026-12-19T07:16:21.231Z",
   "source": "api-football",
   "totalMatches": 50,
-  "liveMatches": 1,
-  "finishedMatches": 1,
-  "upcomingMatches": 48,
+  "liveMatches": 10,
+  "finishedMatches": 10,
+  "upcomingMatches": 30,
   "apiCalls": 2
 }
