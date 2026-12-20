@@ -2,141 +2,6 @@
   "success": true,
   "matches": [
     {
-      "homeTeam": "PSV Eindhoven",
-      "awayTeam": "PEC Zwolle",
-      "homeScore": 0,
-      "awayScore": 0,
-      "status": "Live",
-      "league": "Eredivisie",
-      "time": "26'"
-    },
-    {
-      "homeTeam": "USM Alger",
-      "awayTeam": "CS Sfaxien",
-      "homeScore": 0,
-      "awayScore": 0,
-      "status": "Live",
-      "league": "CAF Confederation Cup",
-      "time": "28'"
-    },
-    {
-      "homeTeam": "ABB",
-      "awayTeam": "Mineros Potosi",
-      "homeScore": 0,
-      "awayScore": 0,
-      "status": "Live",
-      "league": "Primera División",
-      "time": "28'"
-    },
-    {
-      "homeTeam": "Hapoel Beer Sheva",
-      "awayTeam": "Hapoel Ramat Gan",
-      "homeScore": 1,
-      "awayScore": 2,
-      "status": "Live",
-      "league": "Ligat Ha'al",
-      "time": "50'"
-    },
-    {
-      "homeTeam": "KVC Westerlo",
-      "awayTeam": "Gent",
-      "homeScore": 2,
-      "awayScore": 0,
-      "status": "Live",
-      "league": "Jupiler Pro League",
-      "time": "54'"
-    },
-    {
-      "homeTeam": "Dinamo Bucuresti",
-      "awayTeam": "Rapid",
-      "homeScore": 0,
-      "awayScore": 2,
-      "status": "Live",
-      "league": "Liga I",
-      "time": "67'"
-    },
-    {
-      "homeTeam": "Getafe",
-      "awayTeam": "Levante",
-      "homeScore": 1,
-      "awayScore": 0,
-      "status": "Live",
-      "league": "La Liga",
-      "time": "90'"
-    },
-    {
-      "homeTeam": "Estrela",
-      "awayTeam": "Maritimo",
-      "homeScore": 1,
-      "awayScore": 1,
-      "status": "Live",
-      "league": "Primeira Liga",
-      "time": "65'"
-    },
-    {
-      "homeTeam": "Torreense",
-      "awayTeam": "Feirense",
-      "homeScore": 0,
-      "awayScore": 0,
-      "status": "Live",
-      "league": "Segunda Liga",
-      "time": "69'"
-    },
-    {
-      "homeTeam": "SL Benfica W",
-      "awayTeam": "Valadares Gaia W",
-      "homeScore": 2,
-      "awayScore": 1,
-      "status": "Live",
-      "league": "1a Divisão - Women",
-      "time": "67'"
-    },
-    {
-      "homeTeam": "Hapoel Umm al-Fahm",
-      "awayTeam": "Hapoel Migdal HaEmek",
-      "homeScore": 1,
-      "awayScore": 0,
-      "status": "Live",
-      "league": "Liga Alef",
-      "time": "73'"
-    },
-    {
-      "homeTeam": "CR Khemis Zemamra",
-      "awayTeam": "Kawkab Marrakech",
-      "homeScore": 0,
-      "awayScore": 0,
-      "status": "Live",
-      "league": "Botola Pro",
-      "time": "68'"
-    },
-    {
-      "homeTeam": "K. Lierse S.K.",
-      "awayTeam": "KRC Genk II",
-      "homeScore": 1,
-      "awayScore": 1,
-      "status": "Live",
-      "league": "Challenger Pro League",
-      "time": "HT"
-    },
-    {
-      "homeTeam": "FC Schalke 04",
-      "awayTeam": "Borussia Mönchengladbach",
-      "homeScore": 1,
-      "awayScore": 0,
-      "status": "Live",
-      "league": "Bundesliga",
-      "time": "HT"
-    },
-    {
-      "homeTeam": "Fortuna Düsseldorf",
-      "awayTeam": "Rot-Weiß Essen",
-      "homeScore": 1,
-      "awayScore": 1,
-      "status": "Live",
-      "league": "3. Liga",
-      "time": "HT"
-    },
-    {
       "homeTeam": "CD Olimpia",
       "awayTeam": "CD Marathon",
       "homeScore": 2,
@@ -450,13 +315,148 @@
       "status": "FT",
       "league": "2. Lig",
       "time": "90'"
+    },
+    {
+      "homeTeam": "Ankaraspor",
+      "awayTeam": "Elazığspor",
+      "homeScore": 0,
+      "awayScore": 3,
+      "status": "FT",
+      "league": "2. Lig",
+      "time": "90'"
+    },
+    {
+      "homeTeam": "Sebat Gençlikspor",
+      "awayTeam": "Isparta 32 Spor",
+      "homeScore": 3,
+      "awayScore": 4,
+      "status": "FT",
+      "league": "2. Lig",
+      "time": "90'"
+    },
+    {
+      "homeTeam": "Ankara Demirspor",
+      "awayTeam": "İnegölspor",
+      "homeScore": 3,
+      "awayScore": 2,
+      "status": "FT",
+      "league": "2. Lig",
+      "time": "90'"
+    },
+    {
+      "homeTeam": "İskenderunspor",
+      "awayTeam": " Kahramanmaraş İstiklal Spor",
+      "homeScore": 0,
+      "awayScore": 3,
+      "status": "FT",
+      "league": "2. Lig",
+      "time": "90'"
+    },
+    {
+      "homeTeam": "Hoffenheim II W",
+      "awayTeam": "Meppen W",
+      "homeScore": 0,
+      "awayScore": 2,
+      "status": "FT",
+      "league": "2. Frauen Bundesliga",
+      "time": "90'"
+    },
+    {
+      "homeTeam": "SS Reyes II",
+      "awayTeam": "Fuenlabrada",
+      "homeScore": 1,
+      "awayScore": 0,
+      "status": "FT",
+      "league": "Tercera División RFEF - Group 7",
+      "time": "90'"
+    },
+    {
+      "homeTeam": "Poblense",
+      "awayTeam": "Orihuela",
+      "homeScore": 2,
+      "awayScore": 1,
+      "status": "FT",
+      "league": "Segunda División RFEF - Group 3",
+      "time": "90'"
+    },
+    {
+      "homeTeam": "Gençlerbirliği S.K.",
+      "awayTeam": "Çorum FK",
+      "homeScore": 2,
+      "awayScore": 1,
+      "status": "FT",
+      "league": "Süper Lig",
+      "time": "90'"
+    },
+    {
+      "homeTeam": "İstanbulspor",
+      "awayTeam": "Sivasspor",
+      "homeScore": 3,
+      "awayScore": 0,
+      "status": "FT",
+      "league": "1. Lig",
+      "time": "90'"
+    },
+    {
+      "homeTeam": "RC Alcobendas",
+      "awayTeam": "Unión Adarve",
+      "homeScore": 1,
+      "awayScore": 2,
+      "status": "FT",
+      "league": "Tercera División RFEF - Group 7",
+      "time": "90'"
+    },
+    {
+      "homeTeam": "Trival Valderas",
+      "awayTeam": "Torrejón",
+      "homeScore": 3,
+      "awayScore": 3,
+      "status": "FT",
+      "league": "Tercera División RFEF - Group 7",
+      "time": "90'"
+    },
+    {
+      "homeTeam": "Real Kashmir",
+      "awayTeam": "Rajasthan United",
+      "homeScore": 3,
+      "awayScore": 0,
+      "status": "FT",
+      "league": "I-League",
+      "time": "90'"
+    },
+    {
+      "homeTeam": "Sámano",
+      "awayTeam": "Escobedo",
+      "homeScore": 0,
+      "awayScore": 0,
+      "status": "Not Started",
+      "league": "Tercera División RFEF - Group 3",
+      "time": "PST"
+    },
+    {
+      "homeTeam": "Tona",
+      "awayTeam": "Cornellà",
+      "homeScore": 3,
+      "awayScore": 3,
+      "status": "FT",
+      "league": "Tercera División RFEF - Group 5",
+      "time": "90'"
+    },
+    {
+      "homeTeam": "Móstoles",
+      "awayTeam": "Las Rozas",
+      "homeScore": 0,
+      "awayScore": 2,
+      "status": "FT",
+      "league": "Tercera División RFEF - Group 7",
+      "time": "90'"
     }
   ],
-  "lastUpdated": "2026-12-20T19:28:39.496Z",
+  "lastUpdated": "2026-12-20T22:39:48.375Z",
   "source": "api-football",
   "totalMatches": 50,
-  "liveMatches": 15,
-  "finishedMatches": 33,
-  "upcomingMatches": 1,
+  "liveMatches": 0,
+  "finishedMatches": 47,
+  "upcomingMatches": 2,
   "apiCalls": 2
 }
