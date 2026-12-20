@@ -2,30 +2,120 @@
   "success": true,
   "matches": [
     {
-      "homeTeam": "FAS",
-      "awayTeam": "Inter",
+      "homeTeam": "Amazulu",
+      "awayTeam": "Kruger United",
+      "homeScore": 1,
+      "awayScore": 0,
+      "status": "Live",
+      "league": "Premier Soccer League",
+      "time": "35'"
+    },
+    {
+      "homeTeam": "Samsunspor U19",
+      "awayTeam": "Gaziantep U19",
       "homeScore": 0,
       "awayScore": 0,
       "status": "Live",
-      "league": "Primera Division",
-      "time": "68'"
+      "league": "U19 league",
+      "time": "32'"
     },
     {
-      "homeTeam": "Managua",
-      "awayTeam": "Real Estelí",
-      "homeScore": 1,
-      "awayScore": 2,
-      "status": "Live",
-      "league": "Primera Division",
-      "time": "97'"
-    },
-    {
-      "homeTeam": "Wellington Phoenix W",
-      "awayTeam": "Brisbane Roar FC W",
+      "homeTeam": "Hantharwady United",
+      "awayTeam": "I.S.P.E",
       "homeScore": 1,
       "awayScore": 0,
       "status": "Live",
-      "league": "A-League Women",
+      "league": "National League",
+      "time": "36'"
+    },
+    {
+      "homeTeam": "Yadanarbon",
+      "awayTeam": "Yangon United",
+      "homeScore": 0,
+      "awayScore": 0,
+      "status": "Live",
+      "league": "National League",
+      "time": "6'"
+    },
+    {
+      "homeTeam": "Adelaide United",
+      "awayTeam": "Newcastle Jets",
+      "homeScore": 0,
+      "awayScore": 1,
+      "status": "Live",
+      "league": "A-League",
+      "time": "79'"
+    },
+    {
+      "homeTeam": "Hong Kong FC",
+      "awayTeam": "Kitchee",
+      "homeScore": 0,
+      "awayScore": 1,
+      "status": "Live",
+      "league": "Premier League",
+      "time": "50'"
+    },
+    {
+      "homeTeam": "Bhayangkara FC",
+      "awayTeam": "Pusamania Borneo",
+      "homeScore": 0,
+      "awayScore": 0,
+      "status": "Live",
+      "league": "Liga 1",
+      "time": "46'"
+    },
+    {
+      "homeTeam": "PSPS",
+      "awayTeam": "Sumsel United",
+      "homeScore": 1,
+      "awayScore": 0,
+      "status": "Live",
+      "league": "Liga 2",
+      "time": "46'"
+    },
+    {
+      "homeTeam": "Persegres Gresik United",
+      "awayTeam": "Putra Sang Fajar",
+      "homeScore": 0,
+      "awayScore": 0,
+      "status": "Live",
+      "league": "Liga Nusantara",
+      "time": "48'"
+    },
+    {
+      "homeTeam": "Persiba Bantul",
+      "awayTeam": "Persibo",
+      "homeScore": 2,
+      "awayScore": 1,
+      "status": "Live",
+      "league": "Liga Nusantara",
+      "time": "49'"
+    },
+    {
+      "homeTeam": "Persika Karanganyar",
+      "awayTeam": "Persibangga Purbalingga",
+      "homeScore": 2,
+      "awayScore": 1,
+      "status": "Live",
+      "league": "Liga Nusantara",
+      "time": "50'"
+    },
+    {
+      "homeTeam": "Kuching FA",
+      "awayTeam": "Selangor",
+      "homeScore": 0,
+      "awayScore": 0,
+      "status": "Live",
+      "league": "Super League",
+      "time": "HT"
+    },
+    {
+      "homeTeam": "Arema FC",
+      "awayTeam": "Persib Bandung",
+      "homeScore": 2,
+      "awayScore": 2,
+      "status": "Live",
+      "league": "Liga 1",
       "time": "HT"
     },
     {
@@ -47,40 +137,58 @@
       "time": "90'"
     },
     {
+      "homeTeam": "Managua",
+      "awayTeam": "Real Estelí",
+      "homeScore": 1,
+      "awayScore": 2,
+      "status": "FT",
+      "league": "Primera Division",
+      "time": "90'"
+    },
+    {
+      "homeTeam": "FAS",
+      "awayTeam": "Inter",
+      "homeScore": 0,
+      "awayScore": 0,
+      "status": "FT",
+      "league": "Primera Division",
+      "time": "90'"
+    },
+    {
+      "homeTeam": "Wellington Phoenix W",
+      "awayTeam": "Brisbane Roar FC W",
+      "homeScore": 4,
+      "awayScore": 0,
+      "status": "FT",
+      "league": "A-League Women",
+      "time": "90'"
+    },
+    {
       "homeTeam": "CS Cartagines",
       "awayTeam": "LD Alajuelense",
       "homeScore": 0,
       "awayScore": 0,
       "status": "Not Started",
       "league": "Primera División",
-      "time": "02:00"
+      "time": "PST"
     },
     {
       "homeTeam": "Sydney FC W",
       "awayTeam": "Central Coast Mariners W",
       "homeScore": 0,
-      "awayScore": 0,
-      "status": "Not Started",
+      "awayScore": 1,
+      "status": "FT",
       "league": "A-League Women",
-      "time": "06:00"
+      "time": "90'"
     },
     {
       "homeTeam": "BC Rangers",
       "awayTeam": "Wofoo Tai Po",
-      "homeScore": 0,
+      "homeScore": 1,
       "awayScore": 0,
-      "status": "Not Started",
+      "status": "FT",
       "league": "Premier League",
-      "time": "07:00"
-    },
-    {
-      "homeTeam": "Adelaide United",
-      "awayTeam": "Newcastle Jets",
-      "homeScore": 0,
-      "awayScore": 0,
-      "status": "Not Started",
-      "league": "A-League",
-      "time": "08:00"
+      "time": "90'"
     },
     {
       "homeTeam": "Pesinga Ngawi",
@@ -92,33 +200,6 @@
       "time": "08:00"
     },
     {
-      "homeTeam": "Hong Kong FC",
-      "awayTeam": "Kitchee",
-      "homeScore": 0,
-      "awayScore": 0,
-      "status": "Not Started",
-      "league": "Premier League",
-      "time": "08:30"
-    },
-    {
-      "homeTeam": "Bhayangkara FC",
-      "awayTeam": "Pusamania Borneo",
-      "homeScore": 0,
-      "awayScore": 0,
-      "status": "Not Started",
-      "league": "Liga 1",
-      "time": "08:30"
-    },
-    {
-      "homeTeam": "Arema FC",
-      "awayTeam": "Persib Bandung",
-      "homeScore": 0,
-      "awayScore": 0,
-      "status": "Not Started",
-      "league": "Liga 1",
-      "time": "08:30"
-    },
-    {
       "homeTeam": "Barito Putera",
       "awayTeam": "PSBS Biak Numfor",
       "homeScore": 0,
@@ -126,78 +207,6 @@
       "status": "Not Started",
       "league": "Liga 2",
       "time": "08:30"
-    },
-    {
-      "homeTeam": "PSPS",
-      "awayTeam": "Sumsel United",
-      "homeScore": 0,
-      "awayScore": 0,
-      "status": "Not Started",
-      "league": "Liga 2",
-      "time": "08:30"
-    },
-    {
-      "homeTeam": "Persegres Gresik United",
-      "awayTeam": "Putra Sang Fajar",
-      "homeScore": 0,
-      "awayScore": 0,
-      "status": "Not Started",
-      "league": "Liga Nusantara",
-      "time": "08:30"
-    },
-    {
-      "homeTeam": "Persiba Bantul",
-      "awayTeam": "Persibo",
-      "homeScore": 0,
-      "awayScore": 0,
-      "status": "Not Started",
-      "league": "Liga Nusantara",
-      "time": "08:30"
-    },
-    {
-      "homeTeam": "Persika Karanganyar",
-      "awayTeam": "Persibangga Purbalingga",
-      "homeScore": 0,
-      "awayScore": 0,
-      "status": "Not Started",
-      "league": "Liga Nusantara",
-      "time": "08:30"
-    },
-    {
-      "homeTeam": "Kuching FA",
-      "awayTeam": "Selangor",
-      "homeScore": 0,
-      "awayScore": 0,
-      "status": "Not Started",
-      "league": "Super League",
-      "time": "08:45"
-    },
-    {
-      "homeTeam": "Samsunspor U19",
-      "awayTeam": "Gaziantep U19",
-      "homeScore": 0,
-      "awayScore": 0,
-      "status": "Not Started",
-      "league": "U19 league",
-      "time": "09:00"
-    },
-    {
-      "homeTeam": "Hantharwady United",
-      "awayTeam": "I.S.P.E",
-      "homeScore": 0,
-      "awayScore": 0,
-      "status": "Not Started",
-      "league": "National League",
-      "time": "09:00"
-    },
-    {
-      "homeTeam": "Yadanarbon",
-      "awayTeam": "Yangon United",
-      "homeScore": 0,
-      "awayScore": 0,
-      "status": "Not Started",
-      "league": "National League",
-      "time": "09:30"
     },
     {
       "homeTeam": "Cagliari U20",
@@ -441,22 +450,13 @@
       "status": "Not Started",
       "league": "Tercera División RFEF - Group 7",
       "time": "10:45"
-    },
-    {
-      "homeTeam": "Racing Ferrol",
-      "awayTeam": "Zamora",
-      "homeScore": 0,
-      "awayScore": 0,
-      "status": "Not Started",
-      "league": "Primera División RFEF - Group 1",
-      "time": "11:00"
     }
   ],
-  "lastUpdated": "2026-12-20T03:00:18.966Z",
+  "lastUpdated": "2026-12-20T09:37:27.131Z",
   "source": "api-football",
   "totalMatches": 50,
-  "liveMatches": 3,
-  "finishedMatches": 2,
-  "upcomingMatches": 44,
+  "liveMatches": 13,
+  "finishedMatches": 7,
+  "upcomingMatches": 29,
   "apiCalls": 2
 }
