@@ -2,31 +2,31 @@
   "success": true,
   "matches": [
     {
-      "homeTeam": "Municipal",
-      "awayTeam": "Xelajú",
-      "homeScore": 1,
-      "awayScore": 1,
-      "status": "Live",
-      "league": "Liga Nacional",
-      "time": "75'"
-    },
-    {
-      "homeTeam": "Bubali",
-      "awayTeam": "River Plate",
-      "homeScore": 0,
-      "awayScore": 0,
-      "status": "Not Started",
-      "league": "Division di Honor",
-      "time": "24:00"
-    },
-    {
       "homeTeam": "Macarthur",
       "awayTeam": "Central Coast Mariners",
       "homeScore": 0,
       "awayScore": 0,
-      "status": "Not Started",
+      "status": "Live",
       "league": "A-League",
-      "time": "08:00"
+      "time": "12'"
+    },
+    {
+      "homeTeam": "Bubali",
+      "awayTeam": "River Plate",
+      "homeScore": 6,
+      "awayScore": 0,
+      "status": "FT",
+      "league": "Division di Honor",
+      "time": "90'"
+    },
+    {
+      "homeTeam": "Municipal",
+      "awayTeam": "Xelajú",
+      "homeScore": 1,
+      "awayScore": 1,
+      "status": "FT",
+      "league": "Liga Nacional",
+      "time": "90'"
     },
     {
       "homeTeam": "Isenmulang Kalteng",
@@ -188,6 +188,15 @@
       "awayScore": 0,
       "status": "Not Started",
       "league": "Campionato Primavera - 1",
+      "time": "12:00"
+    },
+    {
+      "homeTeam": "Al Jeel",
+      "awayTeam": "Al Bukayriyah",
+      "homeScore": 0,
+      "awayScore": 0,
+      "status": "Not Started",
+      "league": "Division 1",
       "time": "12:00"
     },
     {
@@ -441,22 +450,13 @@
       "status": "Not Started",
       "league": "Campionato Primavera - 1",
       "time": "14:00"
-    },
-    {
-      "homeTeam": "Mardin 1969",
-      "awayTeam": "Pendikspor",
-      "homeScore": 0,
-      "awayScore": 0,
-      "status": "Not Started",
-      "league": "1. Lig",
-      "time": "14:00"
     }
   ],
-  "lastUpdated": "2026-12-21T01:44:29.231Z",
+  "lastUpdated": "2026-12-21T08:11:46.184Z",
   "source": "api-football",
   "totalMatches": 50,
   "liveMatches": 1,
-  "finishedMatches": 0,
-  "upcomingMatches": 49,
+  "finishedMatches": 2,
+  "upcomingMatches": 47,
   "apiCalls": 2
 }
