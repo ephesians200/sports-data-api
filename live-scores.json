@@ -4,20 +4,20 @@
     {
       "homeTeam": "Estrella",
       "awayTeam": "RCA",
-      "homeScore": 0,
-      "awayScore": 0,
-      "status": "Not Started",
+      "homeScore": 1,
+      "awayScore": 4,
+      "status": "FT",
       "league": "Division di Honor",
-      "time": "24:30"
+      "time": "90'"
     },
     {
       "homeTeam": "Arnett Gardens",
       "awayTeam": "Racing United",
-      "homeScore": 0,
+      "homeScore": 2,
       "awayScore": 0,
-      "status": "Not Started",
+      "status": "FT",
       "league": "Premier League",
-      "time": "01:00"
+      "time": "90'"
     },
     {
       "homeTeam": "Dewa United",
@@ -290,15 +290,6 @@
       "time": "13:00"
     },
     {
-      "homeTeam": "Al Ittihad",
-      "awayTeam": "Tishreen",
-      "homeScore": 0,
-      "awayScore": 0,
-      "status": "Not Started",
-      "league": "Premier League",
-      "time": "13:00"
-    },
-    {
       "homeTeam": "Al Nawaeir",
       "awayTeam": "Qamishli",
       "homeScore": 0,
@@ -416,15 +407,6 @@
       "time": "13:30"
     },
     {
-      "homeTeam": "Santa Clara U23",
-      "awayTeam": "Rio Ave U23",
-      "homeScore": 0,
-      "awayScore": 0,
-      "status": "Not Started",
-      "league": "Liga Revelação U23",
-      "time": "14:00"
-    },
-    {
       "homeTeam": "Goa",
       "awayTeam": "ATK Mohun Bagan",
       "homeScore": 0,
@@ -450,13 +432,31 @@
       "status": "Not Started",
       "league": "Friendlies Clubs",
       "time": "14:00"
+    },
+    {
+      "homeTeam": "Estoril U23",
+      "awayTeam": "Vizela U23",
+      "homeScore": 0,
+      "awayScore": 0,
+      "status": "Not Started",
+      "league": "Liga Revelação U23",
+      "time": "15:00"
+    },
+    {
+      "homeTeam": "Famalicão U23",
+      "awayTeam": "Academico Viseu U23",
+      "homeScore": 0,
+      "awayScore": 0,
+      "status": "Not Started",
+      "league": "Liga Revelação U23",
+      "time": "15:00"
     }
   ],
-  "lastUpdated": "2026-12-22T00:54:14.264Z",
+  "lastUpdated": "2026-12-22T07:12:42.417Z",
   "source": "api-football",
   "totalMatches": 50,
   "liveMatches": 0,
-  "finishedMatches": 0,
-  "upcomingMatches": 50,
+  "finishedMatches": 2,
+  "upcomingMatches": 48,
   "apiCalls": 2
 }
