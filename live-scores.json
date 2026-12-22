@@ -2,6 +2,132 @@
   "success": true,
   "matches": [
     {
+      "homeTeam": "Estoril U23",
+      "awayTeam": "Vizela U23",
+      "homeScore": 0,
+      "awayScore": 1,
+      "status": "Live",
+      "league": "Liga Revelação U23",
+      "time": "9'"
+    },
+    {
+      "homeTeam": "Famalicão U23",
+      "awayTeam": "Academico Viseu U23",
+      "homeScore": 0,
+      "awayScore": 0,
+      "status": "Live",
+      "league": "Liga Revelação U23",
+      "time": "9'"
+    },
+    {
+      "homeTeam": "Felgueiras U23",
+      "awayTeam": "Sporting CP U23",
+      "homeScore": 0,
+      "awayScore": 1,
+      "status": "Live",
+      "league": "Liga Revelação U23",
+      "time": "9'"
+    },
+    {
+      "homeTeam": "Gil Vicente U23",
+      "awayTeam": "Benfica U23",
+      "homeScore": 0,
+      "awayScore": 0,
+      "status": "Live",
+      "league": "Liga Revelação U23",
+      "time": "10'"
+    },
+    {
+      "homeTeam": "Moreirense U23",
+      "awayTeam": "União Leiria U23",
+      "homeScore": 0,
+      "awayScore": 0,
+      "status": "Live",
+      "league": "Liga Revelação U23",
+      "time": "10'"
+    },
+    {
+      "homeTeam": "Santa Clara U23",
+      "awayTeam": "Rio Ave U23",
+      "homeScore": 0,
+      "awayScore": 0,
+      "status": "Live",
+      "league": "Liga Revelação U23",
+      "time": "8'"
+    },
+    {
+      "homeTeam": "Torreense U23",
+      "awayTeam": "Marítimo U23",
+      "homeScore": 0,
+      "awayScore": 0,
+      "status": "Live",
+      "league": "Liga Revelação U23",
+      "time": "11'"
+    },
+    {
+      "homeTeam": "Sumqayıt",
+      "awayTeam": "Kapaz",
+      "homeScore": 0,
+      "awayScore": 0,
+      "status": "Live",
+      "league": "Premyer Liqa",
+      "time": "9'"
+    },
+    {
+      "homeTeam": "Abu Qair Semad",
+      "awayTeam": "Wadi Degla",
+      "homeScore": 0,
+      "awayScore": 0,
+      "status": "Live",
+      "league": "Premier League",
+      "time": "9'"
+    },
+    {
+      "homeTeam": "Asyut Petrol",
+      "awayTeam": "Enppi",
+      "homeScore": 0,
+      "awayScore": 0,
+      "status": "Live",
+      "league": "Premier League",
+      "time": "12'"
+    },
+    {
+      "homeTeam": "Adana 01 FK",
+      "awayTeam": "Amed",
+      "homeScore": 0,
+      "awayScore": 0,
+      "status": "Live",
+      "league": "Türkiye Kupası",
+      "time": "11'"
+    },
+    {
+      "homeTeam": "Goa",
+      "awayTeam": "ATK Mohun Bagan",
+      "homeScore": 2,
+      "awayScore": 0,
+      "status": "Live",
+      "league": "Indian Super League",
+      "time": "51'"
+    },
+    {
+      "homeTeam": "Kasımpaşa",
+      "awayTeam": "Yeşilyurt Belediyespor",
+      "homeScore": 4,
+      "awayScore": 1,
+      "status": "Live",
+      "league": "Türkiye Kupası",
+      "time": "81'"
+    },
+    {
+      "homeTeam": "Dhofar",
+      "awayTeam": "Bahla",
+      "homeScore": 3,
+      "awayScore": 3,
+      "status": "Live",
+      "league": "Professional League",
+      "time": "90'"
+    },
+    {
       "homeTeam": "Estrella",
       "awayTeam": "RCA",
       "homeScore": 1,
@@ -22,128 +148,128 @@
     {
       "homeTeam": "Dewa United",
       "awayTeam": "Bali United",
-      "homeScore": 0,
-      "awayScore": 0,
-      "status": "Not Started",
+      "homeScore": 1,
+      "awayScore": 1,
+      "status": "FT",
       "league": "Liga 1",
-      "time": "08:30"
+      "time": "90'"
     },
     {
       "homeTeam": "Java United",
       "awayTeam": "PSS Sleman",
-      "homeScore": 0,
-      "awayScore": 0,
-      "status": "Not Started",
+      "homeScore": 3,
+      "awayScore": 3,
+      "status": "FT",
       "league": "Liga 1",
-      "time": "08:30"
+      "time": "90'"
     },
     {
       "homeTeam": "PSIM Yogyakarta",
       "awayTeam": "Garudayaksa",
-      "homeScore": 0,
-      "awayScore": 0,
-      "status": "Not Started",
+      "homeScore": 3,
+      "awayScore": 1,
+      "status": "FT",
       "league": "Liga 1",
-      "time": "08:30"
+      "time": "90'"
     },
     {
       "homeTeam": "Abahani",
       "awayTeam": "Rahmatgonj MFS",
-      "homeScore": 0,
+      "homeScore": 2,
       "awayScore": 0,
-      "status": "Not Started",
+      "status": "FT",
       "league": "Federation Cup",
-      "time": "08:30"
+      "time": "90'"
     },
     {
       "homeTeam": "Fakirerpool",
       "awayTeam": "Chattogram",
       "homeScore": 0,
-      "awayScore": 0,
-      "status": "Not Started",
+      "awayScore": 2,
+      "status": "FT",
       "league": "Federation Cup",
-      "time": "08:30"
+      "time": "90'"
     },
     {
       "homeTeam": "Brothers Union",
       "awayTeam": "Fortis",
-      "homeScore": 0,
-      "awayScore": 0,
-      "status": "Not Started",
+      "homeScore": 1,
+      "awayScore": 4,
+      "status": "FT",
       "league": "Federation Cup",
-      "time": "08:30"
+      "time": "90'"
     },
     {
       "homeTeam": "Hoang Anh Gia Lai",
       "awayTeam": "Hồng Lĩnh Hà Tĩnh",
-      "homeScore": 0,
+      "homeScore": 1,
       "awayScore": 0,
-      "status": "Not Started",
+      "status": "FT",
       "league": "V.League 1",
-      "time": "10:00"
+      "time": "90'"
     },
     {
       "homeTeam": "Mes Kerman",
       "awayTeam": "Pars Jonoubi JAM",
       "homeScore": 0,
-      "awayScore": 0,
-      "status": "Not Started",
+      "awayScore": 2,
+      "status": "FT",
       "league": "Azadegan League",
-      "time": "10:30"
+      "time": "90'"
     },
     {
       "homeTeam": "Saipa",
       "awayTeam": "Fard Alborz",
-      "homeScore": 0,
+      "homeScore": 4,
       "awayScore": 0,
-      "status": "Not Started",
+      "status": "FT",
       "league": "Azadegan League",
-      "time": "10:30"
+      "time": "90'"
     },
     {
       "homeTeam": "Rayong FC",
       "awayTeam": "Sisaket United",
-      "homeScore": 0,
-      "awayScore": 0,
-      "status": "Not Started",
+      "homeScore": 4,
+      "awayScore": 1,
+      "status": "FT",
       "league": "Thai League 1",
-      "time": "11:00"
+      "time": "90'"
     },
     {
       "homeTeam": "Sporting Braga U23",
       "awayTeam": "Estrela U23",
-      "homeScore": 0,
-      "awayScore": 0,
-      "status": "Not Started",
+      "homeScore": 1,
+      "awayScore": 2,
+      "status": "FT",
       "league": "Liga Revelação U23",
-      "time": "11:00"
+      "time": "90'"
     },
     {
       "homeTeam": "Portimonense U23",
       "awayTeam": "Leixões U23",
-      "homeScore": 0,
-      "awayScore": 0,
-      "status": "Not Started",
+      "homeScore": 1,
+      "awayScore": 2,
+      "status": "FT",
       "league": "Liga Revelação U23",
-      "time": "11:00"
+      "time": "90'"
     },
     {
       "homeTeam": "Farense U23",
       "awayTeam": "Penafiel U23",
-      "homeScore": 0,
-      "awayScore": 0,
-      "status": "Not Started",
+      "homeScore": 1,
+      "awayScore": 1,
+      "status": "FT",
       "league": "Liga Revelação U23",
-      "time": "11:00"
+      "time": "90'"
     },
     {
       "homeTeam": "Phu Dong",
       "awayTeam": "Viettel",
-      "homeScore": 0,
+      "homeScore": 1,
       "awayScore": 0,
-      "status": "Not Started",
+      "status": "FT",
       "league": "V.League 1",
-      "time": "11:00"
+      "time": "90'"
     },
     {
       "homeTeam": "Malole",
@@ -159,135 +285,135 @@
       "awayTeam": "Minerva Punjab",
       "homeScore": 0,
       "awayScore": 0,
-      "status": "Not Started",
+      "status": "FT",
       "league": "Indian Super League",
-      "time": "11:30"
+      "time": "90'"
     },
     {
       "homeTeam": "Konyaspor",
       "awayTeam": "Ümraniyespor",
-      "homeScore": 0,
-      "awayScore": 0,
-      "status": "Not Started",
+      "homeScore": 2,
+      "awayScore": 1,
+      "status": "FT",
       "league": "Türkiye Kupası",
-      "time": "11:30"
+      "time": "90'"
     },
     {
       "homeTeam": "Bangkok United",
       "awayTeam": "Chiangrai United",
       "homeScore": 0,
-      "awayScore": 0,
-      "status": "Not Started",
+      "awayScore": 1,
+      "status": "FT",
       "league": "Thai League 1",
-      "time": "12:00"
+      "time": "90'"
     },
     {
       "homeTeam": "Persebaya Surabaya",
       "awayTeam": "Persik Kediri",
       "homeScore": 0,
-      "awayScore": 0,
-      "status": "Not Started",
+      "awayScore": 2,
+      "status": "FT",
       "league": "Liga 1",
-      "time": "12:00"
+      "time": "90'"
     },
     {
       "homeTeam": "Persijap",
       "awayTeam": "Persija",
-      "homeScore": 0,
-      "awayScore": 0,
-      "status": "Not Started",
+      "homeScore": 1,
+      "awayScore": 4,
+      "status": "FT",
       "league": "Liga 1",
-      "time": "12:00"
+      "time": "90'"
     },
     {
       "homeTeam": "Al-Raed",
       "awayTeam": "Al Jandal",
-      "homeScore": 0,
-      "awayScore": 0,
-      "status": "Not Started",
+      "homeScore": 2,
+      "awayScore": 1,
+      "status": "FT",
       "league": "Division 1",
-      "time": "12:15"
+      "time": "90'"
     },
     {
       "homeTeam": "Al Zulfi",
       "awayTeam": "Al Okhdood",
-      "homeScore": 0,
-      "awayScore": 0,
-      "status": "Not Started",
+      "homeScore": 3,
+      "awayScore": 2,
+      "status": "FT",
       "league": "Division 1",
-      "time": "12:15"
+      "time": "90'"
     },
     {
       "homeTeam": "Smail",
       "awayTeam": "Oman Club",
-      "homeScore": 0,
+      "homeScore": 1,
       "awayScore": 0,
-      "status": "Not Started",
+      "status": "FT",
       "league": "Professional League",
-      "time": "12:45"
+      "time": "90'"
     },
     {
       "homeTeam": "ES Tunis",
       "awayTeam": "ES Zarzis",
-      "homeScore": 0,
+      "homeScore": 3,
       "awayScore": 0,
-      "status": "Not Started",
+      "status": "FT",
       "league": "Ligue 1",
-      "time": "13:00"
+      "time": "90'"
     },
     {
       "homeTeam": "Bolton Wanderers Res.",
       "awayTeam": "Wigan Athletic U21",
-      "homeScore": 0,
-      "awayScore": 0,
-      "status": "Not Started",
+      "homeScore": 6,
+      "awayScore": 5,
+      "status": "FT",
       "league": "Professional Development League",
-      "time": "13:00"
+      "time": "90'"
     },
     {
       "homeTeam": "Hull City U21",
       "awayTeam": "Huddersfield Town U21",
       "homeScore": 0,
-      "awayScore": 0,
-      "status": "Not Started",
+      "awayScore": 2,
+      "status": "FT",
       "league": "Professional Development League",
-      "time": "13:00"
+      "time": "90'"
     },
     {
       "homeTeam": "Sheffield Wednesday U21",
       "awayTeam": "Peterborough United U21",
-      "homeScore": 0,
-      "awayScore": 0,
-      "status": "Not Started",
+      "homeScore": 1,
+      "awayScore": 2,
+      "status": "FT",
       "league": "Professional Development League",
-      "time": "13:00"
+      "time": "90'"
     },
     {
       "homeTeam": "Maroons",
       "awayTeam": "Express",
-      "homeScore": 0,
-      "awayScore": 0,
-      "status": "Not Started",
+      "homeScore": 2,
+      "awayScore": 1,
+      "status": "FT",
       "league": "Premier League",
-      "time": "13:00"
+      "time": "90'"
     },
     {
       "homeTeam": "Mbarara City",
       "awayTeam": "BUL",
-      "homeScore": 0,
+      "homeScore": 1,
       "awayScore": 0,
-      "status": "Not Started",
+      "status": "FT",
       "league": "Premier League",
-      "time": "13:00"
+      "time": "90'"
     },
     {
       "homeTeam": "Police",
       "awayTeam": "URA",
       "homeScore": 0,
-      "awayScore": 0,
-      "status": "Not Started",
+      "awayScore": 1,
+      "status": "FT",
       "league": "Premier League",
-      "time": "13:00"
+      "time": "90'"
     },
     {
       "homeTeam": "Al Nawaeir",
@@ -296,7 +422,7 @@
       "awayScore": 0,
       "status": "Not Started",
       "league": "Premier League",
-      "time": "13:00"
+      "time": "PST"
     },
     {
       "homeTeam": "Damascus Al-Ahli",
@@ -305,7 +431,7 @@
       "awayScore": 0,
       "status": "Not Started",
       "league": "Premier League",
-      "time": "13:00"
+      "time": "PST"
     },
     {
       "homeTeam": "Tishreen",
@@ -314,7 +440,7 @@
       "awayScore": 0,
       "status": "Not Started",
       "league": "Premier League",
-      "time": "13:00"
+      "time": "PST"
     },
     {
       "homeTeam": "Tonnerre",
@@ -324,139 +450,13 @@
       "status": "Not Started",
       "league": "Elite Two",
       "time": "13:00"
-    },
-    {
-      "homeTeam": "Dabrosa Halfa",
-      "awayTeam": "Al-Mergheni",
-      "homeScore": 0,
-      "awayScore": 0,
-      "status": "Not Started",
-      "league": "Sudani Premier League",
-      "time": "13:00"
-    },
-    {
-      "homeTeam": "Jendouba Sport",
-      "awayTeam": "CO Medenine",
-      "homeScore": 0,
-      "awayScore": 0,
-      "status": "Not Started",
-      "league": "Ligue 2",
-      "time": "13:00"
-    },
-    {
-      "homeTeam": "Kalaâ Sport",
-      "awayTeam": "Olympique du Kef",
-      "homeScore": 0,
-      "awayScore": 0,
-      "status": "Not Started",
-      "league": "Ligue 2",
-      "time": "13:00"
-    },
-    {
-      "homeTeam": "Korba",
-      "awayTeam": "AS Kasserine",
-      "homeScore": 0,
-      "awayScore": 0,
-      "status": "Not Started",
-      "league": "Ligue 2",
-      "time": "13:00"
-    },
-    {
-      "homeTeam": "Ksour Essef",
-      "awayTeam": "EGS Gafsa",
-      "homeScore": 0,
-      "awayScore": 0,
-      "status": "Not Started",
-      "league": "Ligue 2",
-      "time": "13:00"
-    },
-    {
-      "homeTeam": "Redeyef",
-      "awayTeam": "Ariana",
-      "homeScore": 0,
-      "awayScore": 0,
-      "status": "Not Started",
-      "league": "Ligue 2",
-      "time": "13:00"
-    },
-    {
-      "homeTeam": "Stade Gabesien",
-      "awayTeam": "JS Kairouanaise",
-      "homeScore": 0,
-      "awayScore": 0,
-      "status": "Not Started",
-      "league": "Ligue 2",
-      "time": "13:00"
-    },
-    {
-      "homeTeam": "Dhofar",
-      "awayTeam": "Bahla",
-      "homeScore": 0,
-      "awayScore": 0,
-      "status": "Not Started",
-      "league": "Professional League",
-      "time": "13:10"
-    },
-    {
-      "homeTeam": "Kasımpaşa",
-      "awayTeam": "Yeşilyurt Belediyespor",
-      "homeScore": 0,
-      "awayScore": 0,
-      "status": "Not Started",
-      "league": "Türkiye Kupası",
-      "time": "13:30"
-    },
-    {
-      "homeTeam": "Goa",
-      "awayTeam": "ATK Mohun Bagan",
-      "homeScore": 0,
-      "awayScore": 0,
-      "status": "Not Started",
-      "league": "Indian Super League",
-      "time": "14:00"
-    },
-    {
-      "homeTeam": "Al Merreikh Port Sudan",
-      "awayTeam": "Al Shorta",
-      "homeScore": 0,
-      "awayScore": 0,
-      "status": "Not Started",
-      "league": "Sudani Premier League",
-      "time": "14:00"
-    },
-    {
-      "homeTeam": "Tigres UANL",
-      "awayTeam": "FC Juarez",
-      "homeScore": 0,
-      "awayScore": 0,
-      "status": "Not Started",
-      "league": "Friendlies Clubs",
-      "time": "14:00"
-    },
-    {
-      "homeTeam": "Estoril U23",
-      "awayTeam": "Vizela U23",
-      "homeScore": 0,
-      "awayScore": 0,
-      "status": "Not Started",
-      "league": "Liga Revelação U23",
-      "time": "15:00"
-    },
-    {
-      "homeTeam": "Famalicão U23",
-      "awayTeam": "Academico Viseu U23",
-      "homeScore": 0,
-      "awayScore": 0,
-      "status": "Not Started",
-      "league": "Liga Revelação U23",
-      "time": "15:00"
     }
   ],
-  "lastUpdated": "2026-12-22T07:12:42.417Z",
+  "lastUpdated": "2026-12-22T15:10:42.047Z",
   "source": "api-football",
   "totalMatches": 50,
-  "liveMatches": 0,
-  "finishedMatches": 2,
-  "upcomingMatches": 48,
+  "liveMatches": 14,
+  "finishedMatches": 31,
+  "upcomingMatches": 5,
   "apiCalls": 2
 }
