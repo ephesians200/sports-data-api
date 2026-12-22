@@ -2,130 +2,58 @@
   "success": true,
   "matches": [
     {
-      "homeTeam": "Estoril U23",
-      "awayTeam": "Vizela U23",
-      "homeScore": 0,
-      "awayScore": 1,
-      "status": "Live",
-      "league": "Liga Revelação U23",
-      "time": "9'"
-    },
-    {
-      "homeTeam": "Famalicão U23",
-      "awayTeam": "Academico Viseu U23",
+      "homeTeam": "Sporting CP",
+      "awayTeam": "Estoril",
       "homeScore": 0,
       "awayScore": 0,
       "status": "Live",
-      "league": "Liga Revelação U23",
-      "time": "9'"
+      "league": "Primeira Liga",
+      "time": "6'"
     },
     {
-      "homeTeam": "Felgueiras U23",
-      "awayTeam": "Sporting CP U23",
-      "homeScore": 0,
-      "awayScore": 1,
-      "status": "Live",
-      "league": "Liga Revelação U23",
-      "time": "9'"
-    },
-    {
-      "homeTeam": "Gil Vicente U23",
-      "awayTeam": "Benfica U23",
-      "homeScore": 0,
+      "homeTeam": "Mansfield Town",
+      "awayTeam": "Leyton Orient",
+      "homeScore": 1,
       "awayScore": 0,
       "status": "Live",
-      "league": "Liga Revelação U23",
-      "time": "10'"
+      "league": "League One",
+      "time": "55'"
     },
     {
-      "homeTeam": "Moreirense U23",
-      "awayTeam": "União Leiria U23",
-      "homeScore": 0,
-      "awayScore": 0,
-      "status": "Live",
-      "league": "Liga Revelação U23",
-      "time": "10'"
-    },
-    {
-      "homeTeam": "Santa Clara U23",
-      "awayTeam": "Rio Ave U23",
-      "homeScore": 0,
-      "awayScore": 0,
-      "status": "Live",
-      "league": "Liga Revelação U23",
-      "time": "8'"
-    },
-    {
-      "homeTeam": "Torreense U23",
-      "awayTeam": "Marítimo U23",
-      "homeScore": 0,
-      "awayScore": 0,
-      "status": "Live",
-      "league": "Liga Revelação U23",
-      "time": "11'"
-    },
-    {
-      "homeTeam": "Sumqayıt",
-      "awayTeam": "Kapaz",
-      "homeScore": 0,
-      "awayScore": 0,
-      "status": "Live",
-      "league": "Premyer Liqa",
-      "time": "9'"
-    },
-    {
-      "homeTeam": "Abu Qair Semad",
-      "awayTeam": "Wadi Degla",
+      "homeTeam": "Caernarfon Town",
+      "awayTeam": "Haverfordwest County AFC",
       "homeScore": 0,
       "awayScore": 0,
       "status": "Live",
       "league": "Premier League",
-      "time": "9'"
+      "time": "47'"
     },
     {
-      "homeTeam": "Asyut Petrol",
-      "awayTeam": "Enppi",
-      "homeScore": 0,
-      "awayScore": 0,
-      "status": "Live",
-      "league": "Premier League",
-      "time": "12'"
-    },
-    {
-      "homeTeam": "Adana 01 FK",
-      "awayTeam": "Amed",
-      "homeScore": 0,
-      "awayScore": 0,
-      "status": "Live",
-      "league": "Türkiye Kupası",
-      "time": "11'"
-    },
-    {
-      "homeTeam": "Goa",
-      "awayTeam": "ATK Mohun Bagan",
+      "homeTeam": "Taunton Town",
+      "awayTeam": "Frome Town",
       "homeScore": 2,
-      "awayScore": 0,
-      "status": "Live",
-      "league": "Indian Super League",
-      "time": "51'"
-    },
-    {
-      "homeTeam": "Kasımpaşa",
-      "awayTeam": "Yeşilyurt Belediyespor",
-      "homeScore": 4,
       "awayScore": 1,
       "status": "Live",
-      "league": "Türkiye Kupası",
-      "time": "81'"
+      "league": "Non League Premier - Southern South",
+      "time": "49'"
     },
     {
-      "homeTeam": "Dhofar",
-      "awayTeam": "Bahla",
-      "homeScore": 3,
-      "awayScore": 3,
+      "homeTeam": "CR Belouizdad",
+      "awayTeam": "JS Kabylie",
+      "homeScore": 1,
+      "awayScore": 1,
       "status": "Live",
-      "league": "Professional League",
+      "league": "Ligue 1",
       "time": "90'"
+    },
+    {
+      "homeTeam": "Inter",
+      "awayTeam": "Lazio",
+      "homeScore": 0,
+      "awayScore": 1,
+      "status": "Live",
+      "league": "Super Cup",
+      "time": "HT"
     },
     {
       "homeTeam": "Estrella",
@@ -275,10 +203,10 @@
       "homeTeam": "Malole",
       "awayTeam": "Saint Eloi Lupopo",
       "homeScore": 0,
-      "awayScore": 0,
-      "status": "Not Started",
+      "awayScore": 1,
+      "status": "FT",
       "league": "Ligue 1",
-      "time": "11:00"
+      "time": "90'"
     },
     {
       "homeTeam": "Bengaluru",
@@ -450,13 +378,85 @@
       "status": "Not Started",
       "league": "Elite Two",
       "time": "13:00"
+    },
+    {
+      "homeTeam": "Al-Hilal Omdurman II",
+      "awayTeam": "Al Rabita Alsaleem",
+      "homeScore": 1,
+      "awayScore": 0,
+      "status": "FT",
+      "league": "Sudani Premier League",
+      "time": "90'"
+    },
+    {
+      "homeTeam": "Dabrosa Halfa",
+      "awayTeam": "Al-Mergheni",
+      "homeScore": 1,
+      "awayScore": 1,
+      "status": "FT",
+      "league": "Sudani Premier League",
+      "time": "90'"
+    },
+    {
+      "homeTeam": "Jendouba Sport",
+      "awayTeam": "CO Medenine",
+      "homeScore": 3,
+      "awayScore": 0,
+      "status": "FT",
+      "league": "Ligue 2",
+      "time": "90'"
+    },
+    {
+      "homeTeam": "Kalaâ Sport",
+      "awayTeam": "Olympique du Kef",
+      "homeScore": 1,
+      "awayScore": 2,
+      "status": "FT",
+      "league": "Ligue 2",
+      "time": "90'"
+    },
+    {
+      "homeTeam": "Korba",
+      "awayTeam": "AS Kasserine",
+      "homeScore": 1,
+      "awayScore": 0,
+      "status": "FT",
+      "league": "Ligue 2",
+      "time": "90'"
+    },
+    {
+      "homeTeam": "Ksour Essef",
+      "awayTeam": "EGS Gafsa",
+      "homeScore": 0,
+      "awayScore": 0,
+      "status": "FT",
+      "league": "Ligue 2",
+      "time": "90'"
+    },
+    {
+      "homeTeam": "Redeyef",
+      "awayTeam": "Ariana",
+      "homeScore": 0,
+      "awayScore": 0,
+      "status": "FT",
+      "league": "Ligue 2",
+      "time": "90'"
+    },
+    {
+      "homeTeam": "Stade Gabesien",
+      "awayTeam": "JS Kairouanaise",
+      "homeScore": 1,
+      "awayScore": 1,
+      "status": "FT",
+      "league": "Ligue 2",
+      "time": "90'"
     }
   ],
-  "lastUpdated": "2026-12-22T15:10:42.047Z",
+  "lastUpdated": "2026-12-22T20:55:42.753Z",
   "source": "api-football",
   "totalMatches": 50,
-  "liveMatches": 14,
-  "finishedMatches": 31,
-  "upcomingMatches": 5,
+  "liveMatches": 6,
+  "finishedMatches": 40,
+  "upcomingMatches": 4,
   "apiCalls": 2
 }
