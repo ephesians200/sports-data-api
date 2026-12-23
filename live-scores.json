@@ -4,11 +4,11 @@
     {
       "homeTeam": "América W",
       "awayTeam": "Monterrey W",
-      "homeScore": 0,
-      "awayScore": 0,
-      "status": "Not Started",
+      "homeScore": 3,
+      "awayScore": 3,
+      "status": "FT",
       "league": "Liga MX Femenil",
-      "time": "02:00"
+      "time": "90'"
     },
     {
       "homeTeam": "Persepam Madura Utd",
@@ -139,15 +139,6 @@
     {
       "homeTeam": "Mes Shahr-e Babak",
       "awayTeam": "Esteghlal Khuzestan",
-      "homeScore": 0,
-      "awayScore": 0,
-      "status": "Not Started",
-      "league": "Persian Gulf Pro League",
-      "time": "11:30"
-    },
-    {
-      "homeTeam": "Aluminium Arak",
-      "awayTeam": "Tractor Sazi",
       "homeScore": 0,
       "awayScore": 0,
       "status": "Not Started",
@@ -377,25 +368,7 @@
       "awayScore": 0,
       "status": "Not Started",
       "league": "Super League",
-      "time": "13:00"
-    },
-    {
-      "homeTeam": "Kansanshi Dynamos",
-      "awayTeam": "Zanaco",
-      "homeScore": 0,
-      "awayScore": 0,
-      "status": "Not Started",
-      "league": "Super League",
-      "time": "13:00"
-    },
-    {
-      "homeTeam": "Nchanga Rangers",
-      "awayTeam": "NAPSA Stars",
-      "homeScore": 0,
-      "awayScore": 0,
-      "status": "Not Started",
-      "league": "Super League",
-      "time": "13:00"
+      "time": "PST"
     },
     {
       "homeTeam": "Nkana",
@@ -413,6 +386,15 @@
       "awayScore": 0,
       "status": "Not Started",
       "league": "Super League",
+      "time": "13:00"
+    },
+    {
+      "homeTeam": "Al Hilal Omdurman",
+      "awayTeam": "Gicumbi",
+      "homeScore": 0,
+      "awayScore": 0,
+      "status": "Not Started",
+      "league": "National Soccer League",
       "time": "13:00"
     },
     {
@@ -450,13 +432,31 @@
       "status": "Not Started",
       "league": "Premier League",
       "time": "13:00"
+    },
+    {
+      "homeTeam": "AS New Soger",
+      "awayTeam": "TP Mazembe",
+      "homeScore": 0,
+      "awayScore": 0,
+      "status": "Not Started",
+      "league": "Ligue 1",
+      "time": "13:00"
+    },
+    {
+      "homeTeam": "Shorta",
+      "awayTeam": "Al Ittihad",
+      "homeScore": 0,
+      "awayScore": 0,
+      "status": "Not Started",
+      "league": "Premier League",
+      "time": "PST"
     }
   ],
-  "lastUpdated": "2026-12-23T00:56:14.571Z",
+  "lastUpdated": "2026-12-23T06:50:07.437Z",
   "source": "api-football",
   "totalMatches": 50,
   "liveMatches": 0,
-  "finishedMatches": 0,
-  "upcomingMatches": 50,
+  "finishedMatches": 1,
+  "upcomingMatches": 49,
   "apiCalls": 2
 }
