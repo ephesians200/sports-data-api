@@ -2,156 +2,93 @@
   "success": true,
   "matches": [
     {
-      "homeTeam": "Colombe",
-      "awayTeam": "Canon",
+      "homeTeam": "Ayr Utd",
+      "awayTeam": "Morton",
       "homeScore": 0,
       "awayScore": 0,
       "status": "Live",
-      "league": "Elite One",
-      "time": "2'"
+      "league": "Championship",
+      "time": "35'"
     },
     {
-      "homeTeam": "Fatih Karagümrük",
-      "awayTeam": "Rizespor",
-      "homeScore": 1,
+      "homeTeam": "Alloa Athletic",
+      "awayTeam": "East Fife",
+      "homeScore": 0,
+      "awayScore": 1,
+      "status": "Live",
+      "league": "League One",
+      "time": "36'"
+    },
+    {
+      "homeTeam": "Ross County",
+      "awayTeam": "Montrose",
+      "homeScore": 0,
+      "awayScore": 0,
+      "status": "Live",
+      "league": "League One",
+      "time": "36'"
+    },
+    {
+      "homeTeam": "Elgin City",
+      "awayTeam": "Forfar Athletic",
+      "homeScore": 0,
+      "awayScore": 1,
+      "status": "Live",
+      "league": "League Two",
+      "time": "35'"
+    },
+    {
+      "homeTeam": "Stranraer",
+      "awayTeam": "Annan Athletic",
+      "homeScore": 2,
       "awayScore": 3,
       "status": "Live",
-      "league": "Türkiye Kupası",
-      "time": "33'"
+      "league": "League Two",
+      "time": "34'"
     },
     {
-      "homeTeam": "Terengganu",
-      "awayTeam": "Kuching FA",
-      "homeScore": 1,
-      "awayScore": 2,
-      "status": "Live",
-      "league": "Super League",
-      "time": "71'"
-    },
-    {
-      "homeTeam": "AS Marsa",
-      "awayTeam": "Club Africain",
+      "homeTeam": "Tondela",
+      "awayTeam": "Benfica B",
       "homeScore": 0,
-      "awayScore": 1,
-      "status": "Live",
-      "league": "Ligue 1",
-      "time": "68'"
-    },
-    {
-      "homeTeam": "Red Arrows",
-      "awayTeam": "Kabwe Warriors",
-      "homeScore": 1,
       "awayScore": 0,
       "status": "Live",
-      "league": "Super League",
-      "time": "69'"
+      "league": "Segunda Liga",
+      "time": "4'"
     },
     {
-      "homeTeam": "Nkana",
-      "awayTeam": "Konkola Blades",
+      "homeTeam": "FAR Rabat",
+      "awayTeam": "Amal Tiznit",
       "homeScore": 0,
-      "awayScore": 1,
+      "awayScore": 0,
       "status": "Live",
-      "league": "Super League",
-      "time": "70'"
+      "league": "Botola Pro",
+      "time": "21'"
     },
     {
-      "homeTeam": "Kigezi HomeBoyz",
-      "awayTeam": "Blacks Power",
-      "homeScore": 1,
-      "awayScore": 1,
-      "status": "Live",
-      "league": "Premier League",
-      "time": "73'"
-    },
-    {
-      "homeTeam": "Lugazi",
-      "awayTeam": "Kataka",
-      "homeScore": 4,
-      "awayScore": 2,
-      "status": "Live",
-      "league": "Premier League",
-      "time": "77'"
-    },
-    {
-      "homeTeam": "Ntugasaze",
-      "awayTeam": "UPDF",
-      "homeScore": 2,
-      "awayScore": 2,
-      "status": "Live",
-      "league": "Premier League",
-      "time": "75'"
-    },
-    {
-      "homeTeam": "Sidama Bunna",
-      "awayTeam": "Ethiopian Medhin",
+      "homeTeam": "Portmore United",
+      "awayTeam": "Cavalier",
       "homeScore": 0,
       "awayScore": 0,
       "status": "Live",
       "league": "Premier League",
-      "time": "74'"
+      "time": "20'"
     },
     {
-      "homeTeam": "Hatta SC",
-      "awayTeam": "Dubai United",
-      "homeScore": 0,
-      "awayScore": 0,
-      "status": "Live",
-      "league": "Pro League",
-      "time": "84'"
-    },
-    {
-      "homeTeam": "Al-Ittihad Kalba",
-      "awayTeam": "Baniyas SC",
+      "homeTeam": "Tivoli Gardens",
+      "awayTeam": "Treasure Beach",
       "homeScore": 1,
-      "awayScore": 1,
-      "status": "Live",
-      "league": "Pro League",
-      "time": "81'"
-    },
-    {
-      "homeTeam": "Al Salt",
-      "awayTeam": "Doqarah",
-      "homeScore": 2,
       "awayScore": 0,
       "status": "Live",
-      "league": "League",
-      "time": "74'"
+      "league": "Premier League",
+      "time": "10'"
     },
     {
-      "homeTeam": "Kitchee U22",
-      "awayTeam": "Kowloon City U22",
-      "homeScore": 2,
-      "awayScore": 1,
-      "status": "Live",
-      "league": "Premier League U22",
-      "time": "90'"
-    },
-    {
-      "homeTeam": "Aris Thessalonikis",
-      "awayTeam": "Niki Volos",
-      "homeScore": 2,
-      "awayScore": 0,
-      "status": "Live",
-      "league": "Cup",
-      "time": "71'"
-    },
-    {
-      "homeTeam": "Erzurumspor FK",
-      "awayTeam": "Antalyaspor",
-      "homeScore": 5,
-      "awayScore": 0,
-      "status": "Live",
-      "league": "Türkiye Kupası",
-      "time": "75'"
-    },
-    {
-      "homeTeam": "Aluminium Arak",
-      "awayTeam": "Tractor Sazi",
+      "homeTeam": "Arbroath",
+      "awayTeam": "Inverness CT",
       "homeScore": 0,
       "awayScore": 0,
       "status": "Live",
-      "league": "Persian Gulf Pro League",
+      "league": "Championship",
       "time": "HT"
     },
     {
@@ -368,7 +305,7 @@
       "awayScore": 0,
       "status": "Not Started",
       "league": "Friendlies Clubs",
-      "time": "12:00"
+      "time": "CANC"
     },
     {
       "homeTeam": "Johor Darul Takzim FC",
@@ -443,6 +380,51 @@
       "time": "90'"
     },
     {
+      "homeTeam": "Kitchee U22",
+      "awayTeam": "Kowloon City U22",
+      "homeScore": 3,
+      "awayScore": 1,
+      "status": "FT",
+      "league": "Premier League U22",
+      "time": "90'"
+    },
+    {
+      "homeTeam": "Hatta SC",
+      "awayTeam": "Dubai United",
+      "homeScore": 1,
+      "awayScore": 0,
+      "status": "FT",
+      "league": "Pro League",
+      "time": "90'"
+    },
+    {
+      "homeTeam": "Al-Ittihad Kalba",
+      "awayTeam": "Baniyas SC",
+      "homeScore": 1,
+      "awayScore": 1,
+      "status": "FT",
+      "league": "Pro League",
+      "time": "90'"
+    },
+    {
+      "homeTeam": "Terengganu",
+      "awayTeam": "Kuching FA",
+      "homeScore": 3,
+      "awayScore": 2,
+      "status": "FT",
+      "league": "Super League",
+      "time": "90'"
+    },
+    {
+      "homeTeam": "AS Marsa",
+      "awayTeam": "Club Africain",
+      "homeScore": 0,
+      "awayScore": 1,
+      "status": "FT",
+      "league": "Ligue 1",
+      "time": "90'"
+    },
+    {
       "homeTeam": "Inter Star",
       "awayTeam": "Le Messager Ngozi",
       "homeScore": 2,
@@ -450,13 +432,31 @@
       "status": "FT",
       "league": "Ligue A",
       "time": "90'"
+    },
+    {
+      "homeTeam": "Red Arrows",
+      "awayTeam": "Kabwe Warriors",
+      "homeScore": 1,
+      "awayScore": 0,
+      "status": "FT",
+      "league": "Super League",
+      "time": "90'"
+    },
+    {
+      "homeTeam": "Green Eagles",
+      "awayTeam": "Nkwazi",
+      "homeScore": 0,
+      "awayScore": 0,
+      "status": "Not Started",
+      "league": "Super League",
+      "time": "PST"
     }
   ],
-  "lastUpdated": "2026-12-23T14:32:53.756Z",
+  "lastUpdated": "2026-12-23T20:20:49.983Z",
   "source": "api-football",
   "totalMatches": 50,
-  "liveMatches": 17,
-  "finishedMatches": 32,
-  "upcomingMatches": 1,
+  "liveMatches": 10,
+  "finishedMatches": 38,
+  "upcomingMatches": 2,
   "apiCalls": 2
 }
