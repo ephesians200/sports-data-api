@@ -4,29 +4,29 @@
     {
       "homeTeam": "Waterhouse",
       "awayTeam": "Humble Lions",
-      "homeScore": 1,
+      "homeScore": 6,
       "awayScore": 0,
-      "status": "Live",
+      "status": "FT",
       "league": "Premier League",
-      "time": "36'"
+      "time": "90'"
     },
     {
       "homeTeam": "Venados FC",
       "awayTeam": "Club America",
-      "homeScore": 0,
-      "awayScore": 0,
-      "status": "Not Started",
+      "homeScore": 1,
+      "awayScore": 2,
+      "status": "FT",
       "league": "Friendlies Clubs",
-      "time": "01:00"
+      "time": "90'"
     },
     {
       "homeTeam": "LD Alajuelense",
       "awayTeam": "CS Cartagines",
-      "homeScore": 0,
+      "homeScore": 1,
       "awayScore": 0,
-      "status": "Not Started",
+      "status": "FT",
       "league": "Primera División",
-      "time": "02:00"
+      "time": "90'"
     },
     {
       "homeTeam": "Pusamania Borneo",
@@ -362,15 +362,6 @@
       "time": "15:00"
     },
     {
-      "homeTeam": "Simba",
-      "awayTeam": "Mbeya City",
-      "homeScore": 0,
-      "awayScore": 0,
-      "status": "Not Started",
-      "league": "Ligi kuu Bara",
-      "time": "15:15"
-    },
-    {
       "homeTeam": "Al Talaba",
       "awayTeam": "Erbil",
       "homeScore": 0,
@@ -450,13 +441,22 @@
       "status": "Not Started",
       "league": "Türkiye Kupası",
       "time": "16:00"
+    },
+    {
+      "homeTeam": "Bakaridjan",
+      "awayTeam": "CS Bamako",
+      "homeScore": 0,
+      "awayScore": 0,
+      "status": "Not Started",
+      "league": "Première Division",
+      "time": "16:00"
     }
   ],
-  "lastUpdated": "2026-12-24T00:35:06.532Z",
+  "lastUpdated": "2026-12-24T06:56:11.423Z",
   "source": "api-football",
   "totalMatches": 50,
-  "liveMatches": 1,
-  "finishedMatches": 0,
-  "upcomingMatches": 49,
+  "liveMatches": 0,
+  "finishedMatches": 3,
+  "upcomingMatches": 47,
   "apiCalls": 2
 }
