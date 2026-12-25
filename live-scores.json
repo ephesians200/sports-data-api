@@ -2,15 +2,6 @@
   "success": true,
   "matches": [
     {
-      "homeTeam": "Gendrim",
-      "awayTeam": "Nouakchott King's",
-      "homeScore": 1,
-      "awayScore": 0,
-      "status": "Live",
-      "league": "Premier League",
-      "time": "9'"
-    },
-    {
       "homeTeam": "Wofoo Tai Po",
       "awayTeam": "Eastern",
       "homeScore": 2,
@@ -450,13 +441,22 @@
       "status": "FT",
       "league": "Ligue 1",
       "time": "90'"
+    },
+    {
+      "homeTeam": "Stade Tunisien",
+      "awayTeam": "Jeunesse Sportive Omrane",
+      "homeScore": 1,
+      "awayScore": 0,
+      "status": "FT",
+      "league": "Ligue 1",
+      "time": "90'"
     }
   ],
-  "lastUpdated": "2026-12-25T19:59:28.245Z",
+  "lastUpdated": "2026-12-25T23:45:58.970Z",
   "source": "api-football",
   "totalMatches": 50,
-  "liveMatches": 1,
-  "finishedMatches": 47,
+  "liveMatches": 0,
+  "finishedMatches": 48,
   "upcomingMatches": 1,
   "apiCalls": 2
 }
