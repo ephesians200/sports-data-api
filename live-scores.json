@@ -5,73 +5,73 @@
       "homeTeam": "Warriors",
       "awayTeam": "Kowloon City",
       "homeScore": 0,
-      "awayScore": 0,
-      "status": "Not Started",
+      "awayScore": 1,
+      "status": "FT",
       "league": "Senior Shield",
-      "time": "07:00"
+      "time": "90'"
     },
     {
       "homeTeam": "Kirivong Sok Sen Chey",
       "awayTeam": "Dangkor Senchey",
-      "homeScore": 0,
+      "homeScore": 2,
       "awayScore": 0,
-      "status": "Not Started",
+      "status": "FT",
       "league": "C-League",
-      "time": "08:30"
+      "time": "90'"
     },
     {
       "homeTeam": "Bali United",
       "awayTeam": "Persebaya Surabaya",
-      "homeScore": 0,
+      "homeScore": 4,
       "awayScore": 0,
-      "status": "Not Started",
+      "status": "FT",
       "league": "Liga 1",
-      "time": "08:30"
+      "time": "90'"
     },
     {
       "homeTeam": "Java United",
       "awayTeam": "Dewa United",
       "homeScore": 0,
-      "awayScore": 0,
-      "status": "Not Started",
+      "awayScore": 5,
+      "status": "FT",
       "league": "Liga 1",
-      "time": "08:30"
+      "time": "90'"
     },
     {
       "homeTeam": "City Club",
       "awayTeam": "Abahani",
-      "homeScore": 0,
-      "awayScore": 0,
-      "status": "Not Started",
+      "homeScore": 2,
+      "awayScore": 1,
+      "status": "FT",
       "league": "Premier League",
-      "time": "08:30"
+      "time": "90'"
     },
     {
       "homeTeam": "Fakirerpool",
       "awayTeam": "Brothers Union",
-      "homeScore": 0,
+      "homeScore": 2,
       "awayScore": 0,
-      "status": "Not Started",
+      "status": "FT",
       "league": "Premier League",
-      "time": "08:30"
+      "time": "90'"
     },
     {
       "homeTeam": "Rahmatgonj MFS",
       "awayTeam": "Fortis",
       "homeScore": 0,
       "awayScore": 0,
-      "status": "Not Started",
+      "status": "FT",
       "league": "Premier League",
-      "time": "08:30"
+      "time": "90'"
     },
     {
       "homeTeam": "Western Sydney Wanderers",
       "awayTeam": "Newcastle Jets",
-      "homeScore": 0,
-      "awayScore": 0,
-      "status": "Not Started",
+      "homeScore": 4,
+      "awayScore": 2,
+      "status": "FT",
       "league": "A-League",
-      "time": "08:40"
+      "time": "90'"
     },
     {
       "homeTeam": "Caerau (Ely)",
@@ -125,7 +125,7 @@
       "awayScore": 0,
       "status": "Not Started",
       "league": "Premier League",
-      "time": "11:00"
+      "time": "PST"
     },
     {
       "homeTeam": "Prachuap",
@@ -224,15 +224,6 @@
       "awayScore": 0,
       "status": "Not Started",
       "league": "Premier League",
-      "time": "12:00"
-    },
-    {
-      "homeTeam": "FC Mk de Kinshasa",
-      "awayTeam": "Maniema Union",
-      "homeScore": 0,
-      "awayScore": 0,
-      "status": "Not Started",
-      "league": "Ligue 1",
       "time": "12:00"
     },
     {
@@ -450,13 +441,22 @@
       "status": "Not Started",
       "league": "Sultan Cup",
       "time": "12:45"
+    },
+    {
+      "homeTeam": "Al Entesar",
+      "awayTeam": "Qilwah",
+      "homeScore": 0,
+      "awayScore": 0,
+      "status": "Not Started",
+      "league": "Division 2",
+      "time": "12:50"
     }
   ],
-  "lastUpdated": "2026-12-26T03:59:14.301Z",
+  "lastUpdated": "2026-12-26T10:51:12.769Z",
   "source": "api-football",
   "totalMatches": 50,
   "liveMatches": 0,
-  "finishedMatches": 0,
-  "upcomingMatches": 50,
+  "finishedMatches": 8,
+  "upcomingMatches": 42,
   "apiCalls": 2
 }
