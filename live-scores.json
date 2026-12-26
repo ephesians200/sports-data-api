@@ -2,461 +2,461 @@
   "success": true,
   "matches": [
     {
-      "homeTeam": "Avellino",
-      "awayTeam": "Juve Stabia",
-      "homeScore": 1,
-      "awayScore": 0,
+      "homeTeam": "Newcastle",
+      "awayTeam": "Manchester City",
+      "homeScore": 0,
+      "awayScore": 1,
       "status": "Live",
-      "league": "Serie B",
-      "time": "27'"
+      "league": "Premier League",
+      "time": "35'"
     },
     {
-      "homeTeam": "Zakho",
-      "awayTeam": "Duhok",
-      "homeScore": 1,
-      "awayScore": 0,
-      "status": "Live",
-      "league": "Iraqi League",
-      "time": "12'"
-    },
-    {
-      "homeTeam": "UTS Rabat",
-      "awayTeam": "CR Khemis Zemamra",
+      "homeTeam": "CODM Meknès",
+      "awayTeam": "Maghreb Fès",
       "homeScore": 0,
       "awayScore": 0,
       "status": "Live",
       "league": "Botola Pro",
-      "time": "43'"
+      "time": "33'"
     },
     {
-      "homeTeam": "US Bougouba",
-      "awayTeam": "Binga",
-      "homeScore": 0,
-      "awayScore": 3,
-      "status": "Live",
-      "league": "Première Division",
-      "time": "42'"
-    },
-    {
-      "homeTeam": "ASKO",
-      "awayTeam": "USFAS Bamako",
-      "homeScore": 0,
-      "awayScore": 0,
-      "status": "Live",
-      "league": "Première Division",
-      "time": "44'"
-    },
-    {
-      "homeTeam": "Diambars",
-      "awayTeam": "DSC",
-      "homeScore": 0,
-      "awayScore": 0,
-      "status": "Live",
-      "league": "Ligue 1",
-      "time": "14'"
-    },
-    {
-      "homeTeam": "Essamaye",
-      "awayTeam": "HLM",
-      "homeScore": 0,
-      "awayScore": 0,
-      "status": "Live",
-      "league": "Ligue 1",
-      "time": "13'"
-    },
-    {
-      "homeTeam": "Wally Daan",
-      "awayTeam": "Teungueth",
-      "homeScore": 0,
-      "awayScore": 0,
-      "status": "Live",
-      "league": "Ligue 1",
-      "time": "11'"
-    },
-    {
-      "homeTeam": "Celtic",
-      "awayTeam": "Motherwell",
-      "homeScore": 0,
-      "awayScore": 1,
-      "status": "Live",
-      "league": "Premiership",
-      "time": "88'"
-    },
-    {
-      "homeTeam": "Dundee",
-      "awayTeam": "ST Mirren",
-      "homeScore": 3,
-      "awayScore": 2,
-      "status": "Live",
-      "league": "Premiership",
-      "time": "86'"
-    },
-    {
-      "homeTeam": "Falkirk",
-      "awayTeam": "Dundee Utd",
-      "homeScore": 1,
-      "awayScore": 1,
-      "status": "Live",
-      "league": "Premiership",
-      "time": "86'"
-    },
-    {
-      "homeTeam": "ST Johnstone",
-      "awayTeam": "Aberdeen",
-      "homeScore": 2,
-      "awayScore": 3,
-      "status": "Live",
-      "league": "Premiership",
-      "time": "84'"
-    },
-    {
-      "homeTeam": "Dunfermline",
-      "awayTeam": "Raith Rovers",
-      "homeScore": 1,
-      "awayScore": 0,
-      "status": "Live",
-      "league": "Championship",
-      "time": "80'"
-    },
-    {
-      "homeTeam": "Livingston",
-      "awayTeam": "Stenhousemuir",
-      "homeScore": 3,
-      "awayScore": 2,
-      "status": "Live",
-      "league": "Championship",
-      "time": "84'"
-    },
-    {
-      "homeTeam": "Partick",
-      "awayTeam": "Queen's Park",
-      "homeScore": 3,
-      "awayScore": 1,
-      "status": "Live",
-      "league": "Championship",
-      "time": "88'"
-    },
-    {
-      "homeTeam": "Cove Rangers",
-      "awayTeam": "Peterhead",
-      "homeScore": 1,
-      "awayScore": 2,
-      "status": "Live",
-      "league": "League One",
-      "time": "89'"
-    },
-    {
-      "homeTeam": "East Kilbride",
-      "awayTeam": "Queen of the South",
-      "homeScore": 7,
-      "awayScore": 0,
-      "status": "Live",
-      "league": "League One",
-      "time": "86'"
-    },
-    {
-      "homeTeam": "Hamilton Academical",
-      "awayTeam": "Airdrie United",
-      "homeScore": 1,
-      "awayScore": 1,
-      "status": "Live",
-      "league": "League One",
-      "time": "84'"
-    },
-    {
-      "homeTeam": "Everton",
-      "awayTeam": "Sunderland",
-      "homeScore": 0,
-      "awayScore": 2,
-      "status": "Live",
-      "league": "Premier League",
-      "time": "85'"
-    },
-    {
-      "homeTeam": "Fulham",
-      "awayTeam": "Brighton",
-      "homeScore": 0,
-      "awayScore": 3,
-      "status": "Live",
-      "league": "Premier League",
-      "time": "85'"
-    },
-    {
-      "homeTeam": "Ipswich",
-      "awayTeam": "Brentford",
-      "homeScore": 0,
-      "awayScore": 0,
-      "status": "Live",
-      "league": "Premier League",
-      "time": "85'"
-    },
-    {
-      "homeTeam": "Tottenham",
-      "awayTeam": "Bournemouth",
+      "homeTeam": "Nouadhibou",
+      "awayTeam": "Armée",
       "homeScore": 1,
       "awayScore": 0,
       "status": "Live",
       "league": "Premier League",
-      "time": "87'"
+      "time": "45'"
     },
     {
-      "homeTeam": "Dumbarton",
-      "awayTeam": "Clyde",
-      "homeScore": 1,
-      "awayScore": 1,
-      "status": "Live",
-      "league": "League Two",
-      "time": "88'"
-    },
-    {
-      "homeTeam": "Kelty Hearts",
-      "awayTeam": "Stirling Albion",
+      "homeTeam": "RAAL La Louvière",
+      "awayTeam": "SK Beveren",
       "homeScore": 0,
       "awayScore": 0,
-      "status": "Live",
-      "league": "League Two",
-      "time": "86'"
-    },
-    {
-      "homeTeam": "Spartans",
-      "awayTeam": "Edinburgh City",
-      "homeScore": 2,
-      "awayScore": 1,
-      "status": "Live",
-      "league": "League Two",
-      "time": "78'"
-    },
-    {
-      "homeTeam": "Kortrijk",
-      "awayTeam": "Cercle Brugge",
-      "homeScore": 0,
-      "awayScore": 1,
       "status": "Live",
       "league": "Jupiler Pro League",
-      "time": "79'"
+      "time": "HT"
     },
     {
-      "homeTeam": "Bangor",
-      "awayTeam": "Limavady United",
+      "homeTeam": "Standard Liege",
+      "awayTeam": "Union St. Gilloise",
+      "homeScore": 0,
+      "awayScore": 0,
+      "status": "Live",
+      "league": "Jupiler Pro League",
+      "time": "HT"
+    },
+    {
+      "homeTeam": "Warriors",
+      "awayTeam": "Kowloon City",
+      "homeScore": 0,
+      "awayScore": 1,
+      "status": "FT",
+      "league": "Senior Shield",
+      "time": "90'"
+    },
+    {
+      "homeTeam": "Kirivong Sok Sen Chey",
+      "awayTeam": "Dangkor Senchey",
+      "homeScore": 2,
+      "awayScore": 0,
+      "status": "FT",
+      "league": "C-League",
+      "time": "90'"
+    },
+    {
+      "homeTeam": "Bali United",
+      "awayTeam": "Persebaya Surabaya",
       "homeScore": 4,
-      "awayScore": 1,
-      "status": "Live",
-      "league": "Premiership",
-      "time": "85'"
-    },
-    {
-      "homeTeam": "Coleraine FC",
-      "awayTeam": "Ballymena United",
-      "homeScore": 2,
-      "awayScore": 2,
-      "status": "Live",
-      "league": "Premiership",
-      "time": "87'"
-    },
-    {
-      "homeTeam": "Crusaders FC",
-      "awayTeam": "Cliftonville FC",
-      "homeScore": 3,
       "awayScore": 0,
-      "status": "Live",
-      "league": "Premiership",
-      "time": "88'"
+      "status": "FT",
+      "league": "Liga 1",
+      "time": "90'"
     },
     {
-      "homeTeam": "Dungannon Swifts",
-      "awayTeam": "Portadown",
-      "homeScore": 2,
-      "awayScore": 0,
-      "status": "Live",
-      "league": "Premiership",
-      "time": "86'"
-    },
-    {
-      "homeTeam": "Glentoran",
-      "awayTeam": "Linfield",
-      "homeScore": 1,
-      "awayScore": 0,
-      "status": "Live",
-      "league": "Premiership",
-      "time": "87'"
-    },
-    {
-      "homeTeam": "Larne",
-      "awayTeam": "Carrick Rangers",
-      "homeScore": 2,
-      "awayScore": 1,
-      "status": "Live",
-      "league": "Premiership",
-      "time": "85'"
-    },
-    {
-      "homeTeam": "Blackburn",
-      "awayTeam": "Birmingham",
+      "homeTeam": "Java United",
+      "awayTeam": "Dewa United",
       "homeScore": 0,
-      "awayScore": 2,
-      "status": "Live",
-      "league": "Championship",
-      "time": "85'"
+      "awayScore": 5,
+      "status": "FT",
+      "league": "Liga 1",
+      "time": "90'"
     },
     {
-      "homeTeam": "Cardiff",
-      "awayTeam": "Millwall",
-      "homeScore": 0,
-      "awayScore": 1,
-      "status": "Live",
-      "league": "Championship",
-      "time": "86'"
-    },
-    {
-      "homeTeam": "Charlton",
-      "awayTeam": "Southampton",
+      "homeTeam": "City Club",
+      "awayTeam": "Abahani",
       "homeScore": 2,
       "awayScore": 1,
-      "status": "Live",
-      "league": "Championship",
-      "time": "83'"
+      "status": "FT",
+      "league": "Premier League",
+      "time": "90'"
     },
     {
-      "homeTeam": "Lincoln",
-      "awayTeam": "West Brom",
+      "homeTeam": "Fakirerpool",
+      "awayTeam": "Brothers Union",
+      "homeScore": 2,
+      "awayScore": 0,
+      "status": "FT",
+      "league": "Premier League",
+      "time": "90'"
+    },
+    {
+      "homeTeam": "Rahmatgonj MFS",
+      "awayTeam": "Fortis",
       "homeScore": 0,
       "awayScore": 0,
-      "status": "Live",
-      "league": "Championship",
-      "time": "86'"
+      "status": "FT",
+      "league": "Premier League",
+      "time": "90'"
     },
     {
-      "homeTeam": "Portsmouth",
-      "awayTeam": "Watford",
+      "homeTeam": "Western Sydney Wanderers",
+      "awayTeam": "Newcastle Jets",
       "homeScore": 4,
       "awayScore": 2,
-      "status": "Live",
-      "league": "Championship",
-      "time": "85'"
+      "status": "FT",
+      "league": "A-League",
+      "time": "90'"
     },
     {
-      "homeTeam": "Preston",
-      "awayTeam": "Derby",
-      "homeScore": 0,
+      "homeTeam": "Caerau (Ely)",
+      "awayTeam": "Cardiff Draconians",
+      "homeScore": 4,
       "awayScore": 1,
-      "status": "Live",
-      "league": "Championship",
-      "time": "83'"
+      "status": "FT",
+      "league": "FAW Championship",
+      "time": "90'"
     },
     {
-      "homeTeam": "QPR",
-      "awayTeam": "Bristol City",
-      "homeScore": 1,
-      "awayScore": 0,
-      "status": "Live",
-      "league": "Championship",
-      "time": "88'"
-    },
-    {
-      "homeTeam": "Stoke City",
-      "awayTeam": "Wrexham",
-      "homeScore": 1,
-      "awayScore": 2,
-      "status": "Live",
-      "league": "Championship",
-      "time": "85'"
-    },
-    {
-      "homeTeam": "West Ham",
-      "awayTeam": "Norwich",
-      "homeScore": 1,
-      "awayScore": 1,
-      "status": "Live",
-      "league": "Championship",
-      "time": "82'"
-    },
-    {
-      "homeTeam": "Wolves",
-      "awayTeam": "Swansea",
-      "homeScore": 2,
-      "awayScore": 1,
-      "status": "Live",
-      "league": "Championship",
-      "time": "86'"
-    },
-    {
-      "homeTeam": "Barnet",
-      "awayTeam": "Colchester",
-      "homeScore": 2,
-      "awayScore": 0,
-      "status": "Live",
-      "league": "League Two",
-      "time": "87'"
-    },
-    {
-      "homeTeam": "Bristol Rovers",
-      "awayTeam": "Walsall",
-      "homeScore": 1,
-      "awayScore": 2,
-      "status": "Live",
-      "league": "League Two",
-      "time": "83'"
-    },
-    {
-      "homeTeam": "Cheltenham",
-      "awayTeam": "Port Vale",
-      "homeScore": 1,
-      "awayScore": 1,
-      "status": "Live",
-      "league": "League Two",
-      "time": "86'"
-    },
-    {
-      "homeTeam": "Chesterfield",
-      "awayTeam": "Northampton",
+      "homeTeam": "Buriram United",
+      "awayTeam": "Bangkok United",
       "homeScore": 3,
       "awayScore": 0,
-      "status": "Live",
-      "league": "League Two",
-      "time": "86'"
+      "status": "FT",
+      "league": "Thai League 1",
+      "time": "90'"
     },
     {
-      "homeTeam": "Crawley Town",
-      "awayTeam": "Gillingham",
+      "homeTeam": "Phrae United",
+      "awayTeam": "Chiangmai United",
       "homeScore": 2,
-      "awayScore": 2,
-      "status": "Live",
-      "league": "League Two",
-      "time": "85'"
+      "awayScore": 1,
+      "status": "FT",
+      "league": "Thai League 2",
+      "time": "90'"
     },
     {
-      "homeTeam": "Exeter City",
-      "awayTeam": "Newport County",
+      "homeTeam": "National Defense",
+      "awayTeam": "Svay Rieng",
+      "homeScore": 1,
+      "awayScore": 4,
+      "status": "FT",
+      "league": "C-League",
+      "time": "90'"
+    },
+    {
+      "homeTeam": "Qamishli",
+      "awayTeam": "Tishreen",
+      "homeScore": 0,
+      "awayScore": 3,
+      "status": "FT",
+      "league": "Premier League",
+      "time": "90'"
+    },
+    {
+      "homeTeam": "Jaish",
+      "awayTeam": "Homs Al Fidaa",
+      "homeScore": 1,
+      "awayScore": 4,
+      "status": "FT",
+      "league": "Premier League",
+      "time": "90'"
+    },
+    {
+      "homeTeam": "Prachuap",
+      "awayTeam": "Ayutthaya FC",
+      "homeScore": 3,
+      "awayScore": 1,
+      "status": "FT",
+      "league": "Thai League 1",
+      "time": "90'"
+    },
+    {
+      "homeTeam": "Kanchanaburi",
+      "awayTeam": "Nong Bua Pitchaya",
+      "homeScore": 1,
+      "awayScore": 2,
+      "status": "FT",
+      "league": "Thai League 2",
+      "time": "90'"
+    },
+    {
+      "homeTeam": "Barry Town",
+      "awayTeam": "Penybont",
       "homeScore": 0,
       "awayScore": 2,
-      "status": "Live",
-      "league": "League Two",
-      "time": "87'"
+      "status": "FT",
+      "league": "Premier League",
+      "time": "90'"
     },
     {
-      "homeTeam": "Fleetwood Town",
-      "awayTeam": "Crewe",
+      "homeTeam": "Port FC",
+      "awayTeam": "Uthai Thani",
+      "homeScore": 0,
+      "awayScore": 1,
+      "status": "FT",
+      "league": "Thai League 1",
+      "time": "90'"
+    },
+    {
+      "homeTeam": "Muangthong United",
+      "awayTeam": "Chanthaburi",
       "homeScore": 1,
       "awayScore": 1,
-      "status": "Live",
-      "league": "League Two",
-      "time": "57'"
+      "status": "FT",
+      "league": "Thai League 2",
+      "time": "90'"
     },
     {
-      "homeTeam": "Oldham",
-      "awayTeam": "York",
-      "homeScore": 5,
+      "homeTeam": "Garudayaksa",
+      "awayTeam": "Isenmulang Kalteng",
+      "homeScore": 0,
       "awayScore": 1,
-      "status": "Live",
-      "league": "League Two",
-      "time": "84'"
+      "status": "FT",
+      "league": "Liga 1",
+      "time": "90'"
+    },
+    {
+      "homeTeam": "Persijap",
+      "awayTeam": "PSM Makassar",
+      "homeScore": 1,
+      "awayScore": 2,
+      "status": "FT",
+      "league": "Liga 1",
+      "time": "90'"
+    },
+    {
+      "homeTeam": "PSS Sleman",
+      "awayTeam": "Persija",
+      "homeScore": 2,
+      "awayScore": 2,
+      "status": "FT",
+      "league": "Liga 1",
+      "time": "90'"
+    },
+    {
+      "homeTeam": "Goztepe U19",
+      "awayTeam": "Corum U19",
+      "homeScore": 4,
+      "awayScore": 1,
+      "status": "FT",
+      "league": "U19 league",
+      "time": "90'"
+    },
+    {
+      "homeTeam": "Al Jubail",
+      "awayTeam": "Al Shoalah",
+      "homeScore": 1,
+      "awayScore": 3,
+      "status": "FT",
+      "league": "Division 2",
+      "time": "90'"
+    },
+    {
+      "homeTeam": "Sheger Ketema",
+      "awayTeam": "Welwalo Adigrat Uni",
+      "homeScore": 0,
+      "awayScore": 1,
+      "status": "FT",
+      "league": "Premier League",
+      "time": "90'"
+    },
+    {
+      "homeTeam": "Ho Chi Minh",
+      "awayTeam": "Bình Phước",
+      "homeScore": 0,
+      "awayScore": 3,
+      "status": "FT",
+      "league": "V.League 1",
+      "time": "90'"
+    },
+    {
+      "homeTeam": "Al-Washm",
+      "awayTeam": "Al-Kawkab",
+      "homeScore": 1,
+      "awayScore": 1,
+      "status": "FT",
+      "league": "Division 2",
+      "time": "90'"
+    },
+    {
+      "homeTeam": "Al Arabi SC",
+      "awayTeam": "Al Rawdhah",
+      "homeScore": 2,
+      "awayScore": 1,
+      "status": "FT",
+      "league": "Division 2",
+      "time": "90'"
+    },
+    {
+      "homeTeam": "Al Loa",
+      "awayTeam": "Jubbah",
+      "homeScore": 2,
+      "awayScore": 1,
+      "status": "FT",
+      "league": "Division 2",
+      "time": "90'"
+    },
+    {
+      "homeTeam": "Aston Villa",
+      "awayTeam": "Leeds",
+      "homeScore": 2,
+      "awayScore": 0,
+      "status": "FT",
+      "league": "Premier League",
+      "time": "90'"
+    },
+    {
+      "homeTeam": "Club Brugge KV",
+      "awayTeam": "Charleroi",
+      "homeScore": 2,
+      "awayScore": 2,
+      "status": "FT",
+      "league": "Jupiler Pro League",
+      "time": "90'"
+    },
+    {
+      "homeTeam": "Bolton",
+      "awayTeam": "Burnley",
+      "homeScore": 2,
+      "awayScore": 1,
+      "status": "FT",
+      "league": "Championship",
+      "time": "90'"
+    },
+    {
+      "homeTeam": "Sheffield Utd",
+      "awayTeam": "Middlesbrough",
+      "homeScore": 1,
+      "awayScore": 0,
+      "status": "FT",
+      "league": "Championship",
+      "time": "90'"
+    },
+    {
+      "homeTeam": "Aldershot Town",
+      "awayTeam": "Woking",
+      "homeScore": 1,
+      "awayScore": 2,
+      "status": "FT",
+      "league": "National League",
+      "time": "90'"
+    },
+    {
+      "homeTeam": "Eastleigh",
+      "awayTeam": "Worthing",
+      "homeScore": 1,
+      "awayScore": 0,
+      "status": "FT",
+      "league": "National League",
+      "time": "90'"
+    },
+    {
+      "homeTeam": "Hebburn Town",
+      "awayTeam": "South Shields",
+      "homeScore": 0,
+      "awayScore": 2,
+      "status": "FT",
+      "league": "National League - North",
+      "time": "90'"
+    },
+    {
+      "homeTeam": "Chiangrai United",
+      "awayTeam": "Rayong FC",
+      "homeScore": 1,
+      "awayScore": 0,
+      "status": "FT",
+      "league": "Thai League 1",
+      "time": "90'"
+    },
+    {
+      "homeTeam": "Muang Loei United",
+      "awayTeam": "Mahasarakham United",
+      "homeScore": 1,
+      "awayScore": 2,
+      "status": "FT",
+      "league": "Thai League 2",
+      "time": "90'"
+    },
+    {
+      "homeTeam": "Besa Kavajë",
+      "awayTeam": "FK Kukesi",
+      "homeScore": 4,
+      "awayScore": 2,
+      "status": "FT",
+      "league": "1st Division",
+      "time": "90'"
+    },
+    {
+      "homeTeam": "Burreli",
+      "awayTeam": "Iliria Fushë-Krujë",
+      "homeScore": 0,
+      "awayScore": 1,
+      "status": "FT",
+      "league": "1st Division",
+      "time": "90'"
+    },
+    {
+      "homeTeam": "Bylis",
+      "awayTeam": "Korabi Peshkopi",
+      "homeScore": 2,
+      "awayScore": 0,
+      "status": "FT",
+      "league": "1st Division",
+      "time": "90'"
+    },
+    {
+      "homeTeam": "Kastrioti Krujë",
+      "awayTeam": "Besëlidhja Lezhë",
+      "homeScore": 0,
+      "awayScore": 1,
+      "status": "FT",
+      "league": "1st Division",
+      "time": "90'"
+    },
+    {
+      "homeTeam": "Sopoti Librazhd",
+      "awayTeam": "Pogradeci",
+      "homeScore": 0,
+      "awayScore": 1,
+      "status": "FT",
+      "league": "1st Division",
+      "time": "90'"
+    },
+    {
+      "homeTeam": "Mekelakeya",
+      "awayTeam": "Hadiya Hosaena",
+      "homeScore": 1,
+      "awayScore": 1,
+      "status": "FT",
+      "league": "Premier League",
+      "time": "90'"
+    },
+    {
+      "homeTeam": "Jerash",
+      "awayTeam": "Al Sharq",
+      "homeScore": 2,
+      "awayScore": 0,
+      "status": "FT",
+      "league": "Division 2",
+      "time": "90'"
     }
   ],
-  "lastUpdated": "2026-12-26T16:44:08.009Z",
+  "lastUpdated": "2026-12-26T20:35:12.791Z",
   "source": "api-football",
   "totalMatches": 50,
-  "liveMatches": 50,
-  "finishedMatches": 0,
+  "liveMatches": 5,
+  "finishedMatches": 45,
   "upcomingMatches": 0,
   "apiCalls": 2
 }
