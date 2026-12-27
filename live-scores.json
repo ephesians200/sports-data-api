@@ -2,58 +2,58 @@
   "success": true,
   "matches": [
     {
-      "homeTeam": "CS Cartagines",
-      "awayTeam": "LD Alajuelense",
+      "homeTeam": "Adelaide United W",
+      "awayTeam": "Central Coast Mariners W",
       "homeScore": 0,
       "awayScore": 0,
-      "status": "Not Started",
-      "league": "Primera División",
-      "time": "02:00"
-    },
-    {
-      "homeTeam": "Kashiwa Reysol",
-      "awayTeam": "Gamba Osaka",
-      "homeScore": 0,
-      "awayScore": 0,
-      "status": "Not Started",
-      "league": "Emperor Cup",
-      "time": "04:10"
-    },
-    {
-      "homeTeam": "Melbourne City W",
-      "awayTeam": "Sydney FC W",
-      "homeScore": 0,
-      "awayScore": 0,
-      "status": "Not Started",
+      "status": "Live",
       "league": "A-League Women",
-      "time": "04:15"
+      "time": "21'"
     },
     {
       "homeTeam": "Kitchee U22",
       "awayTeam": "Southern District U22",
       "homeScore": 0,
-      "awayScore": 0,
-      "status": "Not Started",
+      "awayScore": 1,
+      "status": "Live",
       "league": "Premier League U22",
-      "time": "05:30"
-    },
-    {
-      "homeTeam": "Adelaide United W",
-      "awayTeam": "Central Coast Mariners W",
-      "homeScore": 0,
-      "awayScore": 0,
-      "status": "Not Started",
-      "league": "A-League Women",
-      "time": "05:50"
+      "time": "42'"
     },
     {
       "homeTeam": "Kashima",
       "awayTeam": "Yokohama FC",
       "homeScore": 0,
       "awayScore": 0,
-      "status": "Not Started",
+      "status": "Live",
       "league": "Emperor Cup",
-      "time": "06:05"
+      "time": "5'"
+    },
+    {
+      "homeTeam": "CS Cartagines",
+      "awayTeam": "LD Alajuelense",
+      "homeScore": 3,
+      "awayScore": 0,
+      "status": "FT",
+      "league": "Primera División",
+      "time": "90'"
+    },
+    {
+      "homeTeam": "Kashiwa Reysol",
+      "awayTeam": "Gamba Osaka",
+      "homeScore": 1,
+      "awayScore": 3,
+      "status": "FT",
+      "league": "Emperor Cup",
+      "time": "90'"
+    },
+    {
+      "homeTeam": "Melbourne City W",
+      "awayTeam": "Sydney FC W",
+      "homeScore": 5,
+      "awayScore": 0,
+      "status": "FT",
+      "league": "A-League Women",
+      "time": "90'"
     },
     {
       "homeTeam": "Melbourne City",
@@ -452,11 +452,11 @@
       "time": "13:00"
     }
   ],
-  "lastUpdated": "2026-12-27T00:15:56.732Z",
+  "lastUpdated": "2026-12-27T06:12:51.760Z",
   "source": "api-football",
   "totalMatches": 50,
-  "liveMatches": 0,
-  "finishedMatches": 0,
-  "upcomingMatches": 50,
+  "liveMatches": 3,
+  "finishedMatches": 3,
+  "upcomingMatches": 44,
   "apiCalls": 2
 }
