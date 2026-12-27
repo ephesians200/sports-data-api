@@ -2,94 +2,13 @@
   "success": true,
   "matches": [
     {
-      "homeTeam": "KV Mechelen",
-      "awayTeam": "Zulte Waregem",
+      "homeTeam": "Central",
+      "awayTeam": "La Horquetta Rangers",
       "homeScore": 0,
       "awayScore": 0,
       "status": "Live",
-      "league": "Jupiler Pro League",
-      "time": "23'"
-    },
-    {
-      "homeTeam": "Felgueiras 1932",
-      "awayTeam": "Academica",
-      "homeScore": 1,
-      "awayScore": 1,
-      "status": "Live",
-      "league": "Segunda Liga",
-      "time": "40'"
-    },
-    {
-      "homeTeam": "Sampdoria",
-      "awayTeam": "Hellas Verona",
-      "homeScore": 0,
-      "awayScore": 0,
-      "status": "Live",
-      "league": "Serie B",
-      "time": "7'"
-    },
-    {
-      "homeTeam": "Pyramids FC",
-      "awayTeam": "Zamalek SC",
-      "homeScore": 1,
-      "awayScore": 0,
-      "status": "Live",
-      "league": "Premier League",
-      "time": "37'"
-    },
-    {
-      "homeTeam": "Hapoel Tel Aviv",
-      "awayTeam": "Maccabi Tel Aviv",
-      "homeScore": 1,
-      "awayScore": 0,
-      "status": "Live",
-      "league": "State Cup",
-      "time": "39'"
-    },
-    {
-      "homeTeam": "Widad Témara",
-      "awayTeam": "Ittihad Tanger",
-      "homeScore": 0,
-      "awayScore": 0,
-      "status": "Live",
-      "league": "Botola Pro",
-      "time": "37'"
-    },
-    {
-      "homeTeam": "Wydad AC",
-      "awayTeam": "Hassania Agadir",
-      "homeScore": 0,
-      "awayScore": 1,
-      "status": "Live",
-      "league": "Botola Pro",
-      "time": "37'"
-    },
-    {
-      "homeTeam": "Gent",
-      "awayTeam": "Antwerp",
-      "homeScore": 1,
-      "awayScore": 0,
-      "status": "Live",
-      "league": "Jupiler Pro League",
-      "time": "49'"
-    },
-    {
-      "homeTeam": "Egnatia Rrogozhinë",
-      "awayTeam": "Dinamo Tirana",
-      "homeScore": 1,
-      "awayScore": 1,
-      "status": "Live",
-      "league": "Super Cup",
-      "time": "50'"
-    },
-    {
-      "homeTeam": "Jaraaf",
-      "awayTeam": "Génération Foot",
-      "homeScore": 1,
-      "awayScore": 0,
-      "status": "Live",
-      "league": "Ligue 1",
-      "time": "72'"
+      "league": "Pro League",
+      "time": "44'"
     },
     {
       "homeTeam": "CS Cartagines",
@@ -450,13 +369,94 @@
       "status": "FT",
       "league": "Super League",
       "time": "90'"
+    },
+    {
+      "homeTeam": "Mutondo Stars",
+      "awayTeam": "ZESCO United",
+      "homeScore": 0,
+      "awayScore": 3,
+      "status": "FT",
+      "league": "Super League",
+      "time": "90'"
+    },
+    {
+      "homeTeam": "Amagaju",
+      "awayTeam": "Rayon Sports",
+      "homeScore": 1,
+      "awayScore": 4,
+      "status": "FT",
+      "league": "National Soccer League",
+      "time": "90'"
+    },
+    {
+      "homeTeam": "AS Kigali",
+      "awayTeam": "Police",
+      "homeScore": 2,
+      "awayScore": 1,
+      "status": "FT",
+      "league": "National Soccer League",
+      "time": "90'"
+    },
+    {
+      "homeTeam": "Etoile de l'Est",
+      "awayTeam": "Gasogi United",
+      "homeScore": 1,
+      "awayScore": 0,
+      "status": "FT",
+      "league": "National Soccer League",
+      "time": "90'"
+    },
+    {
+      "homeTeam": "Al-Gharafa",
+      "awayTeam": "Al Ahli Doha",
+      "homeScore": 1,
+      "awayScore": 3,
+      "status": "FT",
+      "league": "QSL Cup",
+      "time": "90'"
+    },
+    {
+      "homeTeam": "Blessing",
+      "awayTeam": "TP Mazembe",
+      "homeScore": 0,
+      "awayScore": 1,
+      "status": "FT",
+      "league": "Ligue 1",
+      "time": "90'"
+    },
+    {
+      "homeTeam": "Al Ittihad",
+      "awayTeam": "Homs Al Fidaa",
+      "homeScore": 0,
+      "awayScore": 0,
+      "status": "Not Started",
+      "league": "Premier League",
+      "time": "13:00"
+    },
+    {
+      "homeTeam": "Al Karama",
+      "awayTeam": "Horriya",
+      "homeScore": 0,
+      "awayScore": 0,
+      "status": "Not Started",
+      "league": "Premier League",
+      "time": "13:00"
+    },
+    {
+      "homeTeam": "Al Wahda",
+      "awayTeam": "Al Nawaeir",
+      "homeScore": 0,
+      "awayScore": 0,
+      "status": "Not Started",
+      "league": "Premier League",
+      "time": "13:00"
     }
   ],
-  "lastUpdated": "2026-12-27T18:39:36.342Z",
+  "lastUpdated": "2026-12-27T22:43:42.935Z",
   "source": "api-football",
   "totalMatches": 50,
-  "liveMatches": 10,
-  "finishedMatches": 40,
-  "upcomingMatches": 0,
+  "liveMatches": 1,
+  "finishedMatches": 46,
+  "upcomingMatches": 3,
   "apiCalls": 2
 }
