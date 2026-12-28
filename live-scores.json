@@ -4,11 +4,11 @@
     {
       "homeTeam": "Carnbee/Mt. Pleasant",
       "awayTeam": "Phoenix",
-      "homeScore": 0,
-      "awayScore": 0,
-      "status": "Not Started",
+      "homeScore": 1,
+      "awayScore": 1,
+      "status": "FT",
       "league": "Pro League",
-      "time": "24:00"
+      "time": "90'"
     },
     {
       "homeTeam": "Defence Force",
@@ -26,7 +26,7 @@
       "awayScore": 0,
       "status": "Not Started",
       "league": "Premier Division",
-      "time": "24:00"
+      "time": "PST"
     },
     {
       "homeTeam": "Montego Bay United",
@@ -40,29 +40,29 @@
     {
       "homeTeam": "Western Sydney Wanderers W",
       "awayTeam": "Canberra United W",
-      "homeScore": 0,
-      "awayScore": 0,
-      "status": "Not Started",
+      "homeScore": 1,
+      "awayScore": 2,
+      "status": "FT",
       "league": "A-League Women",
-      "time": "06:00"
+      "time": "90'"
     },
     {
       "homeTeam": "Sydney",
       "awayTeam": "Macarthur",
-      "homeScore": 0,
-      "awayScore": 0,
-      "status": "Not Started",
+      "homeScore": 1,
+      "awayScore": 1,
+      "status": "FT",
       "league": "A-League",
-      "time": "08:00"
+      "time": "90'"
     },
     {
       "homeTeam": "Arema FC",
       "awayTeam": "Persita",
-      "homeScore": 0,
+      "homeScore": 1,
       "awayScore": 0,
-      "status": "Not Started",
+      "status": "FT",
       "league": "Liga 1",
-      "time": "08:30"
+      "time": "90'"
     },
     {
       "homeTeam": "Shatin U22",
@@ -89,6 +89,15 @@
       "awayScore": 0,
       "status": "Not Started",
       "league": "Liga 1",
+      "time": "12:00"
+    },
+    {
+      "homeTeam": "Iraq U20",
+      "awayTeam": "Iran U20",
+      "homeScore": 0,
+      "awayScore": 0,
+      "status": "Not Started",
+      "league": "Friendlies",
       "time": "12:00"
     },
     {
@@ -170,7 +179,16 @@
       "awayScore": 0,
       "status": "Not Started",
       "league": "Sudani Premier League",
-      "time": "13:00"
+      "time": "13:15"
+    },
+    {
+      "homeTeam": "Dabrosa Halfa",
+      "awayTeam": "Al Merrikh El Girba",
+      "homeScore": 0,
+      "awayScore": 0,
+      "status": "Not Started",
+      "league": "Sudani Premier League",
+      "time": "13:15"
     },
     {
       "homeTeam": "Olympic Azzaweya",
@@ -189,33 +207,6 @@
       "status": "Not Started",
       "league": "NPFL",
       "time": "14:00"
-    },
-    {
-      "homeTeam": "Al Taqadom",
-      "awayTeam": "Al Merreikh Port Sudan",
-      "homeScore": 0,
-      "awayScore": 0,
-      "status": "Not Started",
-      "league": "Sudani Premier League",
-      "time": "14:00"
-    },
-    {
-      "homeTeam": "Dabrosa Halfa",
-      "awayTeam": "Al Merrikh El Girba",
-      "homeScore": 0,
-      "awayScore": 0,
-      "status": "Not Started",
-      "league": "Sudani Premier League",
-      "time": "14:00"
-    },
-    {
-      "homeTeam": "Katsina United",
-      "awayTeam": "Bendel Insurance",
-      "homeScore": 0,
-      "awayScore": 0,
-      "status": "Not Started",
-      "league": "NPFL",
-      "time": "14:30"
     },
     {
       "homeTeam": "Al Anwar",
@@ -450,13 +441,22 @@
       "status": "Not Started",
       "league": "National League - South",
       "time": "15:00"
+    },
+    {
+      "homeTeam": "Dagenham & Redbridge",
+      "awayTeam": "Maidstone Utd",
+      "homeScore": 0,
+      "awayScore": 0,
+      "status": "Not Started",
+      "league": "National League - South",
+      "time": "15:00"
     }
   ],
-  "lastUpdated": "2026-12-28T02:33:44.738Z",
+  "lastUpdated": "2026-12-28T10:40:42.529Z",
   "source": "api-football",
   "totalMatches": 50,
   "liveMatches": 0,
-  "finishedMatches": 2,
-  "upcomingMatches": 48,
+  "finishedMatches": 6,
+  "upcomingMatches": 44,
   "apiCalls": 2
 }
