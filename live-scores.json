@@ -2,49 +2,103 @@
   "success": true,
   "matches": [
     {
-      "homeTeam": "Entebbe UPPC",
-      "awayTeam": "SC Villa",
+      "homeTeam": "Unisport Bafang",
+      "awayTeam": "Colombe",
       "homeScore": 0,
       "awayScore": 0,
+      "status": "Live",
+      "league": "Elite One",
+      "time": "37'"
+    },
+    {
+      "homeTeam": "Ypiranga-RS",
+      "awayTeam": "São Luiz",
+      "homeScore": 0,
+      "awayScore": 0,
+      "status": "Live",
+      "league": "Friendlies Clubs",
+      "time": "1'"
+    },
+    {
+      "homeTeam": "Aston Villa",
+      "awayTeam": "Liverpool",
+      "homeScore": 2,
+      "awayScore": 2,
       "status": "Live",
       "league": "Premier League",
-      "time": "39'"
+      "time": "64'"
     },
     {
-      "homeTeam": "Al Seeb",
-      "awayTeam": "Al-Shabab",
+      "homeTeam": "Ipswich",
+      "awayTeam": "Chelsea",
       "homeScore": 0,
-      "awayScore": 0,
+      "awayScore": 2,
       "status": "Live",
-      "league": "Professional League",
-      "time": "25'"
+      "league": "Premier League",
+      "time": "72'"
     },
     {
-      "homeTeam": "Stade Renard",
-      "awayTeam": "Aigle Royal de Moungo",
+      "homeTeam": "Estoril",
+      "awayTeam": "Alverca",
+      "homeScore": 1,
+      "awayScore": 1,
+      "status": "Live",
+      "league": "Primeira Liga",
+      "time": "70'"
+    },
+    {
+      "homeTeam": "Lusitânia Lourosa",
+      "awayTeam": "União de Leiria",
+      "homeScore": 1,
+      "awayScore": 3,
+      "status": "Live",
+      "league": "Segunda Liga",
+      "time": "71'"
+    },
+    {
+      "homeTeam": "Renaissance Berkane",
+      "awayTeam": "FUS Rabat",
       "homeScore": 1,
       "awayScore": 0,
       "status": "Live",
-      "league": "Elite One",
-      "time": "52'"
+      "league": "Botola Pro",
+      "time": "85'"
     },
     {
-      "homeTeam": "Al-Adalah",
-      "awayTeam": "Al Zulfi",
+      "homeTeam": "Difaa EL Jadida",
+      "awayTeam": "Maghreb Fès",
       "homeScore": 0,
       "awayScore": 0,
       "status": "Live",
-      "league": "Division 1",
-      "time": "HT"
+      "league": "Botola Pro",
+      "time": "85'"
     },
     {
-      "homeTeam": "PWD Bamenda",
-      "awayTeam": "Victoria United",
-      "homeScore": 3,
+      "homeTeam": "Police",
+      "awayTeam": "Nouadhibou",
+      "homeScore": 1,
       "awayScore": 1,
       "status": "Live",
-      "league": "Elite One",
-      "time": "HT"
+      "league": "Premier League",
+      "time": "90'"
+    },
+    {
+      "homeTeam": "Dunbeholden",
+      "awayTeam": "Montego Bay United",
+      "homeScore": 2,
+      "awayScore": 2,
+      "status": "Live",
+      "league": "Premier League",
+      "time": "81'"
+    },
+    {
+      "homeTeam": "Humble Lions",
+      "awayTeam": "Treasure Beach",
+      "homeScore": 1,
+      "awayScore": 1,
+      "status": "Live",
+      "league": "Premier League",
+      "time": "75'"
     },
     {
       "homeTeam": "Point Fortin",
@@ -227,15 +281,6 @@
       "time": "90'"
     },
     {
-      "homeTeam": "Damac",
-      "awayTeam": "Al Jabalain",
-      "homeScore": 0,
-      "awayScore": 0,
-      "status": "Not Started",
-      "league": "Division 1",
-      "time": "PST"
-    },
-    {
       "homeTeam": "Oman Club",
       "awayTeam": "Ibri",
       "homeScore": 0,
@@ -383,10 +428,10 @@
       "homeTeam": "Juventude",
       "awayTeam": "Hercílio Luz",
       "homeScore": 0,
-      "awayScore": 0,
-      "status": "Not Started",
+      "awayScore": 2,
+      "status": "FT",
       "league": "Friendlies Clubs",
-      "time": "13:00"
+      "time": "90'"
     },
     {
       "homeTeam": "Al Minaa Basra",
@@ -405,58 +450,13 @@
       "status": "FT",
       "league": "Iraqi League",
       "time": "90'"
-    },
-    {
-      "homeTeam": "JSK",
-      "awayTeam": "FC Mk de Kinshasa",
-      "homeScore": 0,
-      "awayScore": 0,
-      "status": "Not Started",
-      "league": "Ligue 1",
-      "time": "14:00"
-    },
-    {
-      "homeTeam": "CARA Brazzaville",
-      "awayTeam": "Otôho d'Oyo",
-      "homeScore": 0,
-      "awayScore": 0,
-      "status": "Not Started",
-      "league": "Ligue 1",
-      "time": "15:00"
-    },
-    {
-      "homeTeam": "Club America",
-      "awayTeam": "Santos Laguna",
-      "homeScore": 0,
-      "awayScore": 0,
-      "status": "Not Started",
-      "league": "Friendlies Clubs",
-      "time": "15:00"
-    },
-    {
-      "homeTeam": "Al-Jazira",
-      "awayTeam": "Baniyas SC",
-      "homeScore": 0,
-      "awayScore": 0,
-      "status": "Not Started",
-      "league": "Pro League",
-      "time": "15:45"
-    },
-    {
-      "homeTeam": "Young Africans",
-      "awayTeam": "Azam",
-      "homeScore": 0,
-      "awayScore": 0,
-      "status": "Not Started",
-      "league": "Ligi kuu Bara",
-      "time": "16:00"
     }
   ],
-  "lastUpdated": "2026-12-30T15:41:25.706Z",
+  "lastUpdated": "2026-12-30T21:44:37.295Z",
   "source": "api-football",
   "totalMatches": 50,
-  "liveMatches": 5,
-  "finishedMatches": 34,
-  "upcomingMatches": 11,
+  "liveMatches": 11,
+  "finishedMatches": 35,
+  "upcomingMatches": 4,
   "apiCalls": 2
 }
