@@ -2,22 +2,22 @@
   "success": true,
   "matches": [
     {
-      "homeTeam": "Point Fortin",
-      "awayTeam": "Cunupia",
-      "homeScore": 2,
-      "awayScore": 2,
-      "status": "Live",
-      "league": "Pro League",
-      "time": "45'"
-    },
-    {
       "homeTeam": "Brisbane Roar FC W",
       "awayTeam": "Perth Glory FC W",
       "homeScore": 0,
       "awayScore": 0,
-      "status": "Not Started",
+      "status": "Live",
       "league": "A-League Women",
-      "time": "05:50"
+      "time": "80'"
+    },
+    {
+      "homeTeam": "Point Fortin",
+      "awayTeam": "Cunupia",
+      "homeScore": 4,
+      "awayScore": 5,
+      "status": "FT",
+      "league": "Pro League",
+      "time": "90'"
     },
     {
       "homeTeam": "Ayutthaya PK",
@@ -260,7 +260,7 @@
       "awayScore": 0,
       "status": "Not Started",
       "league": "Super League",
-      "time": "PST"
+      "time": "13:00"
     },
     {
       "homeTeam": "Al Hilal Omdurman",
@@ -452,11 +452,11 @@
       "time": "16:00"
     }
   ],
-  "lastUpdated": "2026-12-30T00:54:32.000Z",
+  "lastUpdated": "2026-12-30T07:30:39.648Z",
   "source": "api-football",
   "totalMatches": 50,
   "liveMatches": 1,
-  "finishedMatches": 0,
-  "upcomingMatches": 49,
+  "finishedMatches": 1,
+  "upcomingMatches": 48,
   "apiCalls": 2
 }
