@@ -2,78 +2,6 @@
   "success": true,
   "matches": [
     {
-      "homeTeam": "Al-Ittihad FC",
-      "awayTeam": "Al Taawon",
-      "homeScore": 1,
-      "awayScore": 0,
-      "status": "Live",
-      "league": "Pro League",
-      "time": "36'"
-    },
-    {
-      "homeTeam": "Beitar Nahariya",
-      "awayTeam": "Maccabi Nujeidat Ahmed",
-      "homeScore": 1,
-      "awayScore": 0,
-      "status": "Live",
-      "league": "Liga Alef",
-      "time": "36'"
-    },
-    {
-      "homeTeam": "Nouakchott Academie",
-      "awayTeam": "AC Douane",
-      "homeScore": 2,
-      "awayScore": 0,
-      "status": "Live",
-      "league": "Premier League",
-      "time": "38'"
-    },
-    {
-      "homeTeam": "Hapoel Tirat HaCarmel",
-      "awayTeam": "Hapoel Migdal HaEmek",
-      "homeScore": 1,
-      "awayScore": 3,
-      "status": "Live",
-      "league": "Liga Alef",
-      "time": "79'"
-    },
-    {
-      "homeTeam": "Dimona",
-      "awayTeam": "Maccabi Ashdod",
-      "homeScore": 5,
-      "awayScore": 0,
-      "status": "Live",
-      "league": "Liga Alef",
-      "time": "80'"
-    },
-    {
-      "homeTeam": "Hapoel Herzliya",
-      "awayTeam": "Kfar Saba 1928",
-      "homeScore": 4,
-      "awayScore": 0,
-      "status": "Live",
-      "league": "Liga Alef",
-      "time": "76'"
-    },
-    {
-      "homeTeam": "Naft Maysan",
-      "awayTeam": "Karbala",
-      "homeScore": 2,
-      "awayScore": 1,
-      "status": "Live",
-      "league": "Iraqi League",
-      "time": "75'"
-    },
-    {
-      "homeTeam": "Ironi Beit Shemesh",
-      "awayTeam": "Hapoel Marmorek",
-      "homeScore": 1,
-      "awayScore": 0,
-      "status": "Live",
-      "league": "Liga Alef",
-      "time": "66'"
-    },
-    {
       "homeTeam": "Waterhouse",
       "awayTeam": "Chapelton",
       "homeScore": 6,
@@ -400,11 +328,11 @@
     {
       "homeTeam": "Al Shomooa SC",
       "awayTeam": "Assabah SC",
-      "homeScore": 0,
-      "awayScore": 0,
-      "status": "Not Started",
+      "homeScore": 1,
+      "awayScore": 1,
+      "status": "FT",
       "league": "Premier League",
-      "time": "15:30"
+      "time": "90'"
     },
     {
       "homeTeam": "CS Constantine",
@@ -416,22 +344,94 @@
       "time": "PST"
     },
     {
+      "homeTeam": "Hapoel Tirat HaCarmel",
+      "awayTeam": "Hapoel Migdal HaEmek",
+      "homeScore": 1,
+      "awayScore": 4,
+      "status": "FT",
+      "league": "Liga Alef",
+      "time": "90'"
+    },
+    {
+      "homeTeam": "Dimona",
+      "awayTeam": "Maccabi Ashdod",
+      "homeScore": 6,
+      "awayScore": 1,
+      "status": "FT",
+      "league": "Liga Alef",
+      "time": "90'"
+    },
+    {
+      "homeTeam": "Hapoel Herzliya",
+      "awayTeam": "Kfar Saba 1928",
+      "homeScore": 4,
+      "awayScore": 0,
+      "status": "FT",
+      "league": "Liga Alef",
+      "time": "90'"
+    },
+    {
+      "homeTeam": "Naft Maysan",
+      "awayTeam": "Karbala",
+      "homeScore": 2,
+      "awayScore": 2,
+      "status": "FT",
+      "league": "Iraqi League",
+      "time": "90'"
+    },
+    {
       "homeTeam": "Al Hilal",
       "awayTeam": "Al Ahli Benghazi",
       "homeScore": 0,
-      "awayScore": 0,
-      "status": "Not Started",
+      "awayScore": 1,
+      "status": "FT",
       "league": "Premier League",
-      "time": "16:00"
+      "time": "90'"
     },
     {
       "homeTeam": "N'Zidane",
       "awayTeam": "Kédia",
       "homeScore": 0,
       "awayScore": 0,
-      "status": "Not Started",
+      "status": "FT",
       "league": "Premier League",
-      "time": "16:00"
+      "time": "90'"
+    },
+    {
+      "homeTeam": "Ironi Beit Shemesh",
+      "awayTeam": "Hapoel Marmorek",
+      "homeScore": 1,
+      "awayScore": 0,
+      "status": "FT",
+      "league": "Liga Alef",
+      "time": "90'"
+    },
+    {
+      "homeTeam": "Al-Ittihad FC",
+      "awayTeam": "Al Taawon",
+      "homeScore": 2,
+      "awayScore": 2,
+      "status": "FT",
+      "league": "Pro League",
+      "time": "90'"
+    },
+    {
+      "homeTeam": "Beitar Nahariya",
+      "awayTeam": "Maccabi Nujeidat Ahmed",
+      "homeScore": 2,
+      "awayScore": 0,
+      "status": "FT",
+      "league": "Liga Alef",
+      "time": "90'"
+    },
+    {
+      "homeTeam": "Nouakchott Academie",
+      "awayTeam": "AC Douane",
+      "homeScore": 3,
+      "awayScore": 1,
+      "status": "FT",
+      "league": "Premier League",
+      "time": "90'"
     },
     {
       "homeTeam": "JKT Tanzania",
@@ -446,17 +446,17 @@
       "homeTeam": "Gendrim",
       "awayTeam": "SNIM",
       "homeScore": 0,
-      "awayScore": 0,
-      "status": "Not Started",
+      "awayScore": 1,
+      "status": "FT",
       "league": "Premier League",
-      "time": "19:50"
+      "time": "90'"
     }
   ],
-  "lastUpdated": "2026-12-31T17:38:20.910Z",
+  "lastUpdated": "2026-12-31T22:59:36.109Z",
   "source": "api-football",
   "totalMatches": 50,
-  "liveMatches": 8,
-  "finishedMatches": 31,
-  "upcomingMatches": 11,
+  "liveMatches": 0,
+  "finishedMatches": 43,
+  "upcomingMatches": 7,
   "apiCalls": 2
 }
