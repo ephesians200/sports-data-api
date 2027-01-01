@@ -2,67 +2,121 @@
   "success": true,
   "matches": [
     {
-      "homeTeam": "Auckland",
-      "awayTeam": "Adelaide United",
+      "homeTeam": "Tira",
+      "awayTeam": "Maccabi K. Ata Bialik",
+      "homeScore": 1,
+      "awayScore": 2,
+      "status": "Live",
+      "league": "Liga Alef",
+      "time": "78'"
+    },
+    {
+      "homeTeam": "Hapoel Nazareth Illit",
+      "awayTeam": "Ironi Nesher",
       "homeScore": 0,
       "awayScore": 0,
-      "status": "Not Started",
+      "status": "Live",
+      "league": "Liga Alef",
+      "time": "72'"
+    },
+    {
+      "homeTeam": "Hapoel Hadera",
+      "awayTeam": "Holon Yermiyahu",
+      "homeScore": 1,
+      "awayScore": 1,
+      "status": "Live",
+      "league": "Liga Alef",
+      "time": "81'"
+    },
+    {
+      "homeTeam": "Hapoel Ironi Karmiel",
+      "awayTeam": "Hapoel Ironi Arraba",
+      "homeScore": 2,
+      "awayScore": 0,
+      "status": "Live",
+      "league": "Liga Alef",
+      "time": "HT"
+    },
+    {
+      "homeTeam": "Ironi Baka El Garbiya",
+      "awayTeam": "Hapoel Bnei Musmus",
+      "homeScore": 0,
+      "awayScore": 3,
+      "status": "Live",
+      "league": "Liga Alef",
+      "time": "HT"
+    },
+    {
+      "homeTeam": "Tzeirey Tamra",
+      "awayTeam": "Maccabi Neve Sha'anan",
+      "homeScore": 0,
+      "awayScore": 0,
+      "status": "Live",
+      "league": "Liga Alef",
+      "time": "HT"
+    },
+    {
+      "homeTeam": "Auckland",
+      "awayTeam": "Adelaide United",
+      "homeScore": 1,
+      "awayScore": 2,
+      "status": "FT",
       "league": "A-League",
-      "time": "04:00"
+      "time": "90'"
     },
     {
       "homeTeam": "Kashima",
       "awayTeam": "Gamba Osaka",
       "homeScore": 0,
       "awayScore": 0,
-      "status": "Not Started",
+      "status": "FT",
       "league": "Emperor Cup",
-      "time": "04:45"
+      "time": "90'"
     },
     {
       "homeTeam": "Newcastle Jets FC W",
       "awayTeam": "Wellington Phoenix W",
-      "homeScore": 0,
-      "awayScore": 0,
-      "status": "Not Started",
+      "homeScore": 1,
+      "awayScore": 2,
+      "status": "FT",
       "league": "A-League Women",
-      "time": "06:00"
+      "time": "90'"
     },
     {
       "homeTeam": "North District",
       "awayTeam": "Eastern",
-      "homeScore": 0,
+      "homeScore": 1,
       "awayScore": 0,
-      "status": "Not Started",
+      "status": "FT",
       "league": "Premier League",
-      "time": "07:00"
+      "time": "90'"
     },
     {
       "homeTeam": "Western Sydney Wanderers",
       "awayTeam": "Macarthur",
-      "homeScore": 0,
-      "awayScore": 0,
-      "status": "Not Started",
+      "homeScore": 3,
+      "awayScore": 1,
+      "status": "FT",
       "league": "A-League",
-      "time": "08:00"
+      "time": "90'"
     },
     {
       "homeTeam": "Arambagh",
       "awayTeam": "PWD Sports Club",
-      "homeScore": 0,
-      "awayScore": 0,
-      "status": "Not Started",
+      "homeScore": 1,
+      "awayScore": 1,
+      "status": "FT",
       "league": "Premier League",
-      "time": "08:30"
+      "time": "90'"
     },
     {
       "homeTeam": "Bangladesh Police",
       "awayTeam": "Bashundhara Kings",
-      "homeScore": 0,
+      "homeScore": 1,
       "awayScore": 0,
-      "status": "Not Started",
+      "status": "FT",
       "league": "Premier League",
-      "time": "08:30"
+      "time": "90'"
     },
     {
       "homeTeam": "Fakirerpool",
@@ -76,74 +130,29 @@
     {
       "homeTeam": "Mohammedan Dhaka",
       "awayTeam": "Brothers Union",
-      "homeScore": 0,
-      "awayScore": 0,
-      "status": "Not Started",
+      "homeScore": 4,
+      "awayScore": 1,
+      "status": "FT",
       "league": "Premier League",
-      "time": "08:30"
+      "time": "90'"
     },
     {
       "homeTeam": "Sagaing United",
       "awayTeam": "Yangon United",
-      "homeScore": 0,
-      "awayScore": 0,
-      "status": "Not Started",
+      "homeScore": 1,
+      "awayScore": 6,
+      "status": "FT",
       "league": "National League",
-      "time": "09:00"
+      "time": "90'"
     },
     {
       "homeTeam": "Hapoel Azor",
       "awayTeam": "Nordia Jerusalem",
-      "homeScore": 0,
-      "awayScore": 0,
-      "status": "Not Started",
+      "homeScore": 1,
+      "awayScore": 1,
+      "status": "FT",
       "league": "Liga Alef",
-      "time": "10:00"
-    },
-    {
-      "homeTeam": "Hapoel Hadera",
-      "awayTeam": "Holon Yermiyahu",
-      "homeScore": 0,
-      "awayScore": 0,
-      "status": "Not Started",
-      "league": "Liga Alef",
-      "time": "10:20"
-    },
-    {
-      "homeTeam": "Tira",
-      "awayTeam": "Maccabi K. Ata Bialik",
-      "homeScore": 0,
-      "awayScore": 0,
-      "status": "Not Started",
-      "league": "Liga Alef",
-      "time": "10:25"
-    },
-    {
-      "homeTeam": "Hapoel Nazareth Illit",
-      "awayTeam": "Ironi Nesher",
-      "homeScore": 0,
-      "awayScore": 0,
-      "status": "Not Started",
-      "league": "Liga Alef",
-      "time": "10:30"
-    },
-    {
-      "homeTeam": "Hapoel Ironi Karmiel",
-      "awayTeam": "Hapoel Ironi Arraba",
-      "homeScore": 0,
-      "awayScore": 0,
-      "status": "Not Started",
-      "league": "Liga Alef",
-      "time": "11:00"
-    },
-    {
-      "homeTeam": "Tzeirey Tamra",
-      "awayTeam": "Maccabi Neve Sha'anan",
-      "homeScore": 0,
-      "awayScore": 0,
-      "status": "Not Started",
-      "league": "Liga Alef",
-      "time": "11:00"
+      "time": "90'"
     },
     {
       "homeTeam": "Al Safa",
@@ -441,22 +450,13 @@
       "status": "Not Started",
       "league": "Premier League",
       "time": "14:30"
-    },
-    {
-      "homeTeam": "Penybont",
-      "awayTeam": "Cambrian & Clydach",
-      "homeScore": 0,
-      "awayScore": 0,
-      "status": "Not Started",
-      "league": "Premier League",
-      "time": "14:30"
     }
   ],
-  "lastUpdated": "2027-01-01T03:36:52.694Z",
+  "lastUpdated": "2027-01-01T12:00:28.407Z",
   "source": "api-football",
   "totalMatches": 50,
-  "liveMatches": 0,
-  "finishedMatches": 0,
-  "upcomingMatches": 50,
+  "liveMatches": 6,
+  "finishedMatches": 10,
+  "upcomingMatches": 34,
   "apiCalls": 2
 }
