@@ -2,49 +2,49 @@
   "success": true,
   "matches": [
     {
-      "homeTeam": "Wellington Phoenix",
-      "awayTeam": "Newcastle Jets",
-      "homeScore": 0,
-      "awayScore": 0,
-      "status": "Not Started",
-      "league": "A-League",
-      "time": "04:00"
-    },
-    {
-      "homeTeam": "Sydney FC W",
-      "awayTeam": "Brisbane Roar FC W",
-      "homeScore": 0,
-      "awayScore": 0,
-      "status": "Not Started",
-      "league": "A-League Women",
-      "time": "05:50"
-    },
-    {
-      "homeTeam": "Canberra United W",
-      "awayTeam": "Melbourne Victory W",
-      "homeScore": 0,
-      "awayScore": 0,
-      "status": "Not Started",
-      "league": "A-League Women",
-      "time": "06:00"
-    },
-    {
       "homeTeam": "Eastern District",
       "awayTeam": "Warriors",
       "homeScore": 0,
       "awayScore": 0,
-      "status": "Not Started",
+      "status": "Live",
       "league": "Premier League",
-      "time": "07:00"
+      "time": "HT"
     },
     {
       "homeTeam": "Western Sydney Wanderers W",
       "awayTeam": "Adelaide United W",
       "homeScore": 0,
-      "awayScore": 0,
-      "status": "Not Started",
+      "awayScore": 1,
+      "status": "Live",
       "league": "A-League Women",
-      "time": "07:00"
+      "time": "HT"
+    },
+    {
+      "homeTeam": "Wellington Phoenix",
+      "awayTeam": "Newcastle Jets",
+      "homeScore": 2,
+      "awayScore": 3,
+      "status": "FT",
+      "league": "A-League",
+      "time": "90'"
+    },
+    {
+      "homeTeam": "Sydney FC W",
+      "awayTeam": "Brisbane Roar FC W",
+      "homeScore": 1,
+      "awayScore": 1,
+      "status": "FT",
+      "league": "A-League Women",
+      "time": "90'"
+    },
+    {
+      "homeTeam": "Canberra United W",
+      "awayTeam": "Melbourne Victory W",
+      "homeScore": 2,
+      "awayScore": 0,
+      "status": "FT",
+      "league": "A-League Women",
+      "time": "90'"
     },
     {
       "homeTeam": "Abahani",
@@ -452,11 +452,11 @@
       "time": "12:55"
     }
   ],
-  "lastUpdated": "2027-01-02T01:23:53.460Z",
+  "lastUpdated": "2027-01-02T07:59:24.570Z",
   "source": "api-football",
   "totalMatches": 50,
-  "liveMatches": 0,
-  "finishedMatches": 0,
-  "upcomingMatches": 50,
+  "liveMatches": 2,
+  "finishedMatches": 3,
+  "upcomingMatches": 45,
   "apiCalls": 2
 }
